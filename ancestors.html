@@ -133,7 +133,7 @@
   </aside>
   <section id="graphPanel" class="panel" aria-label="祖先家系図">
     <div id="graphToolbar"><div class="graphTitle"><h2 id="graphTitle">祖先家系図</h2><span id="badge" role="status" aria-live="polite">読込中…</span></div>
-      <div class="captureControls"><select id="captureScope" aria-label="画像保存の範囲" disabled><option value="full">家系図全体</option><option value="viewport">表示範囲</option></select><button id="savePng" type="button" disabled>↓ PNG保存</button></div>
+      <div class="captureControls"><select id="captureScope" aria-label="画像保存の範囲" disabled><option value="full">家系図全体</option><option value="viewport">表示範囲のみ</option></select><button id="savePng" type="button" disabled>画像を保存</button></div>
     </div>
     <div id="graphCanvas">
       <div id="cy"></div>
@@ -182,10 +182,10 @@
       const part = renderedLabel.replace(/[^\p{L}\p{N}_-]+/gu,'_').slice(0,60) || '品種';
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = url; a.download = '祖先家系図_' + part + '_' + renderedDepth + '代前_' + (full?'全体':'表示範囲') + '.png';
+      a.href = url; a.download = '祖先の家系図_' + part + '_' + renderedDepth + '代前_' + (full?'全体':'表示範囲') + '.png';
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(()=>URL.revokeObjectURL(url),60000);
-      notice.textContent = 'PNG保存を開始しました';
+      notice.textContent = '画像保存を開始しました';
     } catch(err) { notice.textContent = '画像の保存に失敗しました。表示範囲に切り替えてお試しください。'; console.error(err); }
   }
   function zoomGraph(factor) {

@@ -621,6 +621,14 @@
   }
   @media(prefers-reduced-motion:reduce){#app button,#siteHeader button,#mobileTabs button{transition:none}}
 
+  
+  #app .graphToolbar{flex-wrap:wrap;gap:6px 10px}
+  #app #saveMainPng{padding:8px 11px;border:1px solid #ebcadb;background:#fff7fa;color:#9d174d;font-size:12px;font-weight:750;border-radius:9px;white-space:nowrap;margin-left:auto}
+  #app #saveMainPng:hover:not(:disabled){background:#fbe3ef}
+  #app #saveMainPng:disabled{opacity:.45;cursor:not-allowed}
+  #mainPngNotice{font-size:11px;color:#9d174d}
+  #mainPngNotice:empty{display:none}
+  @media(max-width:900px){#app #saveMainPng{padding:7px 9px;font-size:11px}.graphToolbar{gap:5px}}
   </style>
 </head>
 
@@ -712,6 +720,7 @@
             <button id="btnDagre" type="button" title="親子関係を階層で表示">Dagre</button>
           </div>
         </div>
+        <button id="saveMainPng" type="button" title="現在の表示範囲をPNG画像として保存" disabled>↓ PNG保存</button>
       </div>
       <div id="graphStage">
         <div id="cy"></div>
@@ -757,7 +766,7 @@
           <span><i class="legendStroke father"></i>父 → 子</span>
           <span><i class="legendStroke unknown"></i>不明親</span>
         </div>
-        <span class="graphHint">ドラッグで移動・拡大縮小</span>
+        <span class="graphHint">ドラッグで移動・拡大縮小</span><span id="mainPngNotice" role="status" aria-live="polite"></span>
       </div>
     </section>
 
@@ -899,6 +908,8 @@ function setWelcomeStatus(state){
   const el = document.getElementById('welcomeStatus');
   if(!el) return;
   el.dataset.state = state;
+  const pngButton=document.getElementById('saveMainPng');
+  if(pngButton)pngButton.disabled=state!=='ready'||layoutBusy;
   el.textContent = state === 'ready' ? '✓ 家系図の準備ができました' :
     state === 'error' ? '読み込みに問題が発生しました。家系図画面をご確認ください。' :
     '家系図を準備しています…';
@@ -931,6 +942,21 @@ function initWelcomeGuide(){
   document.getElementById('btnHelpGraph')?.addEventListener('click',()=>openGuide(false));
   document.getElementById('btnHelpMobile')?.addEventListener('click',()=>openGuide(false));
   if(!skipNext) openGuide(true);
+}
+
+function saveMainGraphPng(){
+  if(!cy || layoutBusy || !cy.nodes().length || document.getElementById('saveMainPng').disabled) return;
+  const notice = document.getElementById('mainPngNotice');
+  try {
+    const blob = cy.png({output:'blob',bg:'#ffffff',full:false,maxWidth:4096,maxHeight:4096});
+    if(!(blob instanceof Blob) || !blob.size) throw new Error('PNGを生成できませんでした');
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href=url; a.download='いちご品種家系図_表示範囲.png';
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),60000);
+    notice.textContent='PNG保存を開始しました';
+  }catch(err){notice.textContent='画像の保存に失敗しました';console.error(err);}
 }
 
 function showCyLoading(msg){
@@ -1520,6 +1546,8 @@ function finishLayoutView(){
 }
 function setLayoutBusy(busy){
   layoutBusy = busy;
+  const pngButton=document.getElementById('saveMainPng');
+  if(pngButton)pngButton.disabled=busy||document.getElementById('welcomeStatus')?.dataset.state!=='ready';
   document.getElementById('btnCose').disabled = busy;
   document.getElementById('btnDagre').disabled = busy;
 }
@@ -1875,6 +1903,7 @@ async function loadElements(){
 }
 
 initWelcomeGuide();
+document.getElementById("saveMainPng").addEventListener("click",saveMainGraphPng);
 loadTop3();
 loadElements();
 </script>

@@ -600,7 +600,7 @@
 
 <script>
 
- // 座標JSON対応版（preset-v1）
+ // 座標JSON対応版（preset-v1 / 実ノード照合修正）
  // ★初期フォーカス候補（品種名ラベルで指定）
     const initialFocusLabels = [
       'とちおとめ',
@@ -1146,7 +1146,6 @@ const LAYOUT_VERSION = 'preset-v1';
 const currentProfile = () => isMobileNow() ? 'mobile' : 'desktop';
 const positionFilename = profile => 'positions-' + profile + '.json';
 let graphSignature = '';
-let graphNodeIds = [];
 let layoutBusy = false;
 const publishedRequests = new Map();
 
@@ -1168,26 +1167,39 @@ function computeGraphSignature(elements){
   return (h >>> 0).toString(36) + '-' + elements.length;
 }
 
-function getGraphNodeIds(elements){
-  return elements.filter(e => e.group === 'nodes' ||
-    (e.group !== 'edges' && e.data?.source == null && e.data?.target == null))
-    .map(e => String(e.data.id));
+// 生のJSONではなく、Cytoscapeが実際に作成したノードを基準に判定する。
+function hasValidPosition(positions,id){
+  return Object.prototype.hasOwnProperty.call(positions,id) &&
+    Number.isFinite(positions[id]?.x) && Number.isFinite(positions[id]?.y);
 }
-
-function validatePublished(doc, profile){
+function validateActualPositions(positions){
+  const nodes = cy.nodes();
+  const missing = [];
+  nodes.forEach(n=>{
+    if(!hasValidPosition(positions,n.id())) missing.push(n.id());
+  });
+  const savedCount = Object.keys(positions).length;
+  if(missing.length){
+    throw new Error('必要な座標が不足または不正: ' + missing.length +
+      '件 (表示ノード=' + nodes.length + ', 保存座標=' + savedCount +
+      ', 不足IDの例=' + missing.slice(0,8).join(', ') + ')');
+  }
+  if(savedCount !== nodes.length){
+    console.info('全表示ノードの座標を確認しました。余分な座標は無視します。表示ノード=' +
+      nodes.length + ', 保存座標=' + savedCount);
+  }
+  return positions;
+}
+function validatePublished(doc,profile){
   if(!doc || doc.version !== LAYOUT_VERSION) throw new Error('座標JSONのバージョン不一致');
   if(doc.signature !== graphSignature) throw new Error('elements.json と座標JSONのデータ不一致');
   if(doc.profile !== profile) throw new Error('PC・スマホの区分不一致');
   const positions = doc.positions;
-  if(!positions || typeof positions !== 'object' || Array.isArray(positions) ||
-     Object.keys(positions).length !== graphNodeIds.length) throw new Error('座標の件数不一致');
-  for(const id of graphNodeIds){
-    if(!Object.prototype.hasOwnProperty.call(positions, id) ||
-       !Number.isFinite(positions[id]?.x) || !Number.isFinite(positions[id]?.y)){
-      throw new Error('座標が不足または不正: ' + id);
-    }
+  if(!positions || typeof positions !== 'object' || Array.isArray(positions)){
+    throw new Error('座標JSONの形式が不正');
   }
-  return positions;
+  // 初期化前は形式・署名のみ検証し、初期化後に本物のノードIDで照合する。
+  return cy ? validateActualPositions(positions) : positions;
 }
 
 // ページ内では同じ座標JSONを再取得しない。通信・JSONの異常時は通常配置へ。
@@ -1301,8 +1313,8 @@ function initCy(elements, initialPositions, initialProfile){
     container: document.getElementById('cy'),
     elements: initialPositions ? elements.map(e => {
       const id = String(e.data?.id);
-      if(e.group !== 'edges' && e.data?.source == null && e.data?.target == null &&
-         Object.prototype.hasOwnProperty.call(initialPositions,id)){
+      if((e.group === 'nodes' || (e.group !== 'edges' && e.data?.source == null && e.data?.target == null)) &&
+         hasValidPosition(initialPositions,id)){
         return {...e, position:{x:initialPositions[id].x,y:initialPositions[id].y}};
       }
       return e;
@@ -1436,8 +1448,18 @@ layout: { name: 'preset', fit: false }
 
 setActiveLayout('btnCose');
 if(initialPositions){
-  // preset が初期座標を直接使用するため、CoSE計算は一切行わない
+  try {
+    validateActualPositions(initialPositions);
+    // 実ノードすべてへ座標を適用（元データ内の重複や分類差に対応）。
+    cy.batch(()=>cy.nodes().positions(n=>initialPositions[n.id()]));
+  } catch(err){
+    console.warn('事前計算済み座標を使用できません: '+positionFilename(initialProfile),err.message);
+    initialPositions = null;
+  }
+}
+if(initialPositions){
   markLayoutSource('preset', initialProfile);
+  console.info('表示ノード数:', cy.nodes().length, '保存座標数:', Object.keys(initialPositions).length);
   finishLayoutView();
   hideCyLoading();
 }else{
@@ -1532,7 +1554,6 @@ async function loadElements(){
     const elements = await res.json();
     if(!Array.isArray(elements)) throw new Error('elements.json が配列ではありません');
     graphSignature = computeGraphSignature(elements);
-    graphNodeIds = getGraphNodeIds(elements);
 
     await positionsRequest;
     // 取得中に画面幅が変わった場合、現在の画面に合う座標ファイルを利用

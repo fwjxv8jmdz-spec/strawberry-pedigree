@@ -600,6 +600,7 @@
 
 <script>
 
+ // 座標JSON対応版（preset-v1）
  // ★初期フォーカス候補（品種名ラベルで指定）
     const initialFocusLabels = [
       'とちおとめ',
@@ -613,10 +614,10 @@
       if(!arr || !arr.length) return null;
     
       const key = 'initialFocusIndex';
-      const cur = parseInt(localStorage.getItem(key) ?? '0', 10);
+      let cur = 0; try { cur = parseInt(localStorage.getItem(key) ?? '0', 10); } catch {}
       const idx = Number.isFinite(cur) ? (cur % arr.length) : 0;
     
-      localStorage.setItem(key, String(idx + 1));
+      try { localStorage.setItem(key, String(idx + 1)); } catch {}
       return arr[idx];
     }
 
@@ -1140,79 +1141,146 @@ function updateListAndHighlights() {
   renderCultivarList(sorted, `${sorted.length} 品種 (${filterLabel()})`);
 }
 
-function runLayout(mode){
-  if(!cy) return;
-  cy.stop();
+/* ===== 事前計算済み座標 (generate-positions.html と互換) ===== */
+const LAYOUT_VERSION = 'preset-v1';
+const currentProfile = () => isMobileNow() ? 'mobile' : 'desktop';
+const positionFilename = profile => 'positions-' + profile + '.json';
+let graphSignature = '';
+let graphNodeIds = [];
+let layoutBusy = false;
+const publishedRequests = new Map();
 
-  const isM = isMobileNow();
-
-  showCyLoading(mode === 'dagre'
-    ? '数十秒かかることがあります'
-    : '数十秒かかることがあります'
-  );
-
-  // フェイルセーフ：layoutstopが来ない場合に解除
-  const failSafeTimer = setTimeout(() => {
-    hideCyLoading();
-    console.warn('layoutstopが来ないためフェイルセーフで解除');
-  }, 30000);
-
-  let opts;
-  if(mode === 'dagre'){
-    opts = {
-      name: 'dagre',
-      rankDir: 'LR',
-      nodeSep: isM ? 40 : 20,
-      edgeSep: isM ? 10 : 5,
-      rankSep: isM ? 140 : 90,
-      padding: 30,
-      nodeDimensionsIncludeLabels: true,
-      animate: false
-    };
-  }else{
-    opts = {
-      name: 'cose',
-      padding: 30,
-      animate: false,
-      randomize: false,
-      avoidOverlap: true,
-      avoidOverlapPadding: isM ? 60 : 30,
-      nodeOverlap: 40,
-      nodeRepulsion: isM ? 40000 : 24000,
-      idealEdgeLength: isM ? 420 : 280,
-      componentSpacing: isM ? 220 : 180,
-      numIter: 1200
-    };
+function computeGraphSignature(elements){
+  // ノード・エッジの構造とラベルを含む軽量ハッシュ
+  let h = 2166136261;
+  const feed = (v) => {
+    const str = String(v ?? '');
+    for(let i=0;i<str.length;i++){
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+  };
+  for(const e of elements){
+    const d = e.data || {};
+    feed(d.id); feed(d.source); feed(d.target); feed(d.label);
+    feed(d.year); feed(d.placeholder); feed(d.role);
   }
-
-  // ★ここがポイント：まず描画を通してからlayout.run()
-  requestAnimationFrame(() => {
-    setTimeout(() => {
-      const layout = cy.layout(opts);
-
-layout.on('layoutstop', () => {
-  clearTimeout(failSafeTimer);
-  hideCyLoading();
-
-  // ★まず軽く fit（最低限の安定）
-  cy.fit(undefined, isM ? 20 : 6);
-
-  // ★候補ノードへフォーカス（見つからなければそのまま）
-  const ok = focusInitialNode();
-  if(!ok){
-    // フォールバック：候補が見つからない場合は普通のfit
-    cy.fit(undefined, isM ? 30 : 10);
-  }
-});
-
-
-
-      layout.run();
-    }, 0);
-  });
+  return (h >>> 0).toString(36) + '-' + elements.length;
 }
 
+function getGraphNodeIds(elements){
+  return elements.filter(e => e.group === 'nodes' ||
+    (e.group !== 'edges' && e.data?.source == null && e.data?.target == null))
+    .map(e => String(e.data.id));
+}
 
+function validatePublished(doc, profile){
+  if(!doc || doc.version !== LAYOUT_VERSION) throw new Error('座標JSONのバージョン不一致');
+  if(doc.signature !== graphSignature) throw new Error('elements.json と座標JSONのデータ不一致');
+  if(doc.profile !== profile) throw new Error('PC・スマホの区分不一致');
+  const positions = doc.positions;
+  if(!positions || typeof positions !== 'object' || Array.isArray(positions) ||
+     Object.keys(positions).length !== graphNodeIds.length) throw new Error('座標の件数不一致');
+  for(const id of graphNodeIds){
+    if(!Object.prototype.hasOwnProperty.call(positions, id) ||
+       !Number.isFinite(positions[id]?.x) || !Number.isFinite(positions[id]?.y)){
+      throw new Error('座標が不足または不正: ' + id);
+    }
+  }
+  return positions;
+}
+
+// ページ内では同じ座標JSONを再取得しない。通信・JSONの異常時は通常配置へ。
+function requestPublished(profile){
+  if(!publishedRequests.has(profile)){
+    publishedRequests.set(profile, (async()=>{
+      const controller = new AbortController();
+      const timer = setTimeout(()=>controller.abort(), 10000);
+      try {
+        const res = await fetch(positionFilename(profile), {cache:'no-cache', signal:controller.signal});
+        if(!res.ok) throw new Error('HTTP ' + res.status);
+        return await res.json();
+      } finally { clearTimeout(timer); }
+    })().catch(err=>{
+      console.warn('事前計算済み座標の取得失敗: '+positionFilename(profile), err);
+      return null;
+    }));
+  }
+  return publishedRequests.get(profile);
+}
+async function getPublishedPositions(profile){
+  const doc = await requestPublished(profile);
+  if(!doc) return null;
+  try { return validatePublished(doc,profile); }
+  catch(err){
+    console.warn('事前計算済み座標を使用できません: '+positionFilename(profile),err.message);
+    return null;
+  }
+}
+
+function markLayoutSource(source, profile){
+  const el = document.getElementById('cy');
+  el.dataset.layoutSource = source;
+  if(source === 'preset') console.info('事前計算済み座標を使用: ' + positionFilename(profile));
+  else console.info('レイアウト計算を実行: ' + source);
+}
+function finishLayoutView(){
+  cy.resize();
+  const isM = isMobileNow();
+  cy.fit(undefined, isM ? 20 : 6);
+  const ok = focusInitialNode();
+  if(!ok) cy.fit(undefined, isM ? 30 : 10);
+}
+function setLayoutBusy(busy){
+  layoutBusy = busy;
+  document.getElementById('btnCose').disabled = busy;
+  document.getElementById('btnDagre').disabled = busy;
+}
+
+// CoSEボタンでは保存済みの配置に戻す。Dagreは従来どおり計算する。
+async function runLayout(mode){
+  if(!cy || layoutBusy) return;
+  setLayoutBusy(true);
+  setActiveLayout(mode === 'dagre' ? 'btnDagre' : 'btnCose');
+  cy.stop();
+  showCyLoading('系統図を配置しています。しばらくお待ちください。');
+  try {
+    const profile = currentProfile();
+    if(mode === 'cose'){
+      const positions = await getPublishedPositions(profile);
+      if(positions){
+        cy.batch(()=>cy.nodes().positions(n=>positions[n.id()]));
+        markLayoutSource('preset',profile);
+        finishLayoutView();
+        return;
+      }
+    }
+    const isM = isMobileNow();
+    // 座標未配置時のみ、軽量なCoSEへフォールバック
+    const opts = mode === 'dagre' ? {
+      name:'dagre', rankDir:'LR', nodeSep:isM ? 40 : 20, edgeSep:isM ? 10 : 5,
+      rankSep:isM ? 140 : 90, padding:30, nodeDimensionsIncludeLabels:true, animate:false
+    } : {
+      name:'cose', padding:30, animate:false, randomize:true,
+      avoidOverlap:true, avoidOverlapPadding:isM ? 35 : 20, nodeOverlap:40,
+      nodeRepulsion:isM ? 18000 : 12000, idealEdgeLength:isM ? 280 : 200,
+      componentSpacing:isM ? 160 : 130, numIter:220
+    };
+    markLayoutSource(mode, profile);
+    await new Promise(resolve=>requestAnimationFrame(()=>setTimeout(resolve,0)));
+    const layout = cy.layout(opts);
+    await new Promise((resolve,reject)=>{
+      try { layout.one('layoutstop',resolve); layout.run(); }
+      catch(err) { reject(err); }
+    });
+    finishLayoutView();
+  } catch(err) {
+    console.error('レイアウト処理エラー',err);
+  } finally {
+    hideCyLoading();
+    setLayoutBusy(false);
+  }
+}
 
 function setActiveLayout(btnId){
   document.getElementById('btnCose').classList.toggle('active', btnId === 'btnCose');
@@ -1227,11 +1295,18 @@ function setActiveFilter(btnId){
 }
 
 /* ===== init cy ===== */
-function initCy(elements){
+function initCy(elements, initialPositions, initialProfile){
   showCyLoading('系統図を配置しています。しばらくお待ちください。');
   cy = cytoscape({
     container: document.getElementById('cy'),
-    elements,
+    elements: initialPositions ? elements.map(e => {
+      const id = String(e.data?.id);
+      if(e.group !== 'edges' && e.data?.source == null && e.data?.target == null &&
+         Object.prototype.hasOwnProperty.call(initialPositions,id)){
+        return {...e, position:{x:initialPositions[id].x,y:initialPositions[id].y}};
+      }
+      return e;
+    }) : elements,
     style: [
       {
         selector: 'node',
@@ -1294,16 +1369,7 @@ function initCy(elements){
       { selector: '.faded', style: { 'opacity': 0.15 } },
       { selector: '.highlight', style: { 'border-width': 3, 'border-color': '#FB7185' } }
     ],
-layout: { name: 'preset' } 
-  });
-
-  // classes from data
-  cy.batch(() => {
-    cy.nodes().forEach(n => {
-      const d = n.data();
-      if (d.year !== undefined && d.year !== null && d.year !== '') n.addClass('registered');
-      if (d.placeholder === true) n.addClass('isPlaceholder');
-    });
+layout: { name: 'preset', fit: false } 
   });
 
   // classes from data
@@ -1352,8 +1418,8 @@ layout: { name: 'preset' }
   document.getElementById('f_reg').addEventListener('click', () => { listFilter='reg'; setActiveFilter('f_reg'); updateListAndHighlights(); });
   document.getElementById('f_orphan').addEventListener('click', () => { listFilter='orphan'; setActiveFilter('f_orphan'); updateListAndHighlights(); });
 
-  document.getElementById('btnCose').addEventListener('click', () => { setActiveLayout('btnCose'); runLayout('cose'); });
-  document.getElementById('btnDagre').addEventListener('click', () => { setActiveLayout('btnDagre'); runLayout('dagre'); });
+  document.getElementById('btnCose').addEventListener('click', () => runLayout('cose'));
+  document.getElementById('btnDagre').addEventListener('click', () => runLayout('dagre'));
 
   /* ★ 修正③：ハイライト解除ボタン */
   const btnClearHL = document.getElementById('btnClearHL');
@@ -1369,7 +1435,15 @@ layout: { name: 'preset' }
   updateListAndHighlights();
 
 setActiveLayout('btnCose');
-requestAnimationFrame(() => runLayout('cose'));
+if(initialPositions){
+  // preset が初期座標を直接使用するため、CoSE計算は一切行わない
+  markLayoutSource('preset', initialProfile);
+  finishLayoutView();
+  hideCyLoading();
+}else{
+  // ファイルが未配置・古い場合でも閲覧機能を停止させない
+  runLayout('cose');
+}
 
 
 
@@ -1449,12 +1523,22 @@ async function loadElements(){
     initZoomButtons();
     initPanButtons();
 
-    const url = "elements.json?ts=" + Date.now();
-    const res = await fetch(url, { cache: "no-store" });
-    if(!res.ok) throw new Error(`HTTP ${res.status}`);
+    showCyLoading('品種データと配置済み座標を読み込んでいます。');
+    let profile = currentProfile();
+    // 品種データと対応する座標JSONを並行取得
+    const positionsRequest = requestPublished(profile);
+    const res = await fetch('elements.json', {cache:'no-cache'});
+    if(!res.ok) throw new Error('elements.json: HTTP ' + res.status);
     const elements = await res.json();
+    if(!Array.isArray(elements)) throw new Error('elements.json が配列ではありません');
+    graphSignature = computeGraphSignature(elements);
+    graphNodeIds = getGraphNodeIds(elements);
 
-    initCy(elements);
+    await positionsRequest;
+    // 取得中に画面幅が変わった場合、現在の画面に合う座標ファイルを利用
+    profile = currentProfile();
+    const initialPositions = await getPublishedPositions(profile);
+    initCy(elements, initialPositions, profile);
   }catch(err){
     badge.textContent = '読み込み失敗';
     wrap.innerHTML = `<div class="emptyRow">読み込み失敗：${esc(err.message)}<br>（elements.json が root にあるか確認）</div>`;
@@ -1468,7 +1552,7 @@ async function loadElements(){
   if(!el) return;
 
   try{
-    const res = await fetch('top3.json?ts=' + Date.now(), { cache: 'no-store' });
+    const res = await fetch('top3.json', { cache:'no-cache' });
     if(!res.ok) throw new Error(`HTTP ${res.status}`);
 
     const data = await res.json();

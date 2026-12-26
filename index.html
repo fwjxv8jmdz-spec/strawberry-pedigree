@@ -720,7 +720,7 @@
             <button id="btnDagre" type="button" title="親子関係を階層で表示">Dagre</button>
           </div>
         </div>
-        <button id="saveMainPng" type="button" title="現在の表示範囲をPNG画像として保存" disabled>↓ PNG保存</button>
+        <button id="saveMainPng" type="button" title="現在の表示範囲をPNG画像として保存" disabled>表示範囲を画像保存</button>
       </div>
       <div id="graphStage">
         <div id="cy"></div>
@@ -952,10 +952,10 @@ function saveMainGraphPng(){
     if(!(blob instanceof Blob) || !blob.size) throw new Error('PNGを生成できませんでした');
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
-    a.href=url; a.download='いちご品種家系図_表示範囲.png';
+    a.href=url; a.download='いちご品種家系図.png';
     document.body.appendChild(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(url),60000);
-    notice.textContent='PNG保存を開始しました';
+    notice.textContent='画像保存を開始しました';
   }catch(err){notice.textContent='画像の保存に失敗しました';console.error(err);}
 }
 

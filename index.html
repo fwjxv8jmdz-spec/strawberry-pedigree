@@ -477,6 +477,150 @@
     .welcomeBody{padding-bottom:13px}
   }
 
+  
+  /* ===== 家系図ワークスペース ===== */
+  body{background:#f9f4f6;color:#392630;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+  #siteHeader{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 20px;background:#fff;border-bottom:1px solid #eedde5;flex:0 0 auto;min-width:0}
+  .siteBrand{display:flex;align-items:center;gap:12px;min-width:0}
+  .siteBrand img{width:46px;height:46px;object-fit:contain;flex:0 0 auto}
+  .siteBrand h1{font-size:21px;color:#831843;font-weight:800;letter-spacing:.01em;line-height:1.25;margin:0}
+  .siteBrand p{font-size:11px;color:#a65b7b;margin:3px 0 0;letter-spacing:.055em}
+  .headerActions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+  #btnHelpGraph{position:static;display:inline-flex;align-items:center;gap:7px;font-size:13px;padding:8px 14px;box-shadow:none;background:#fff7fa;border-color:#ebcadb;color:#9d174d}
+  .helpMark{display:inline-grid;place-items:center;border:1px solid currentColor;border-radius:50%;width:17px;height:17px;font-size:11px}
+  #app{box-sizing:border-box;flex:1;min-height:0;height:auto;grid-template-columns:minmax(240px,288px) minmax(0,1fr) minmax(238px,296px);gap:12px;padding:12px 16px 6px;overflow:hidden;align-items:stretch}
+  #left,#right,#cyWrap{min-width:0;min-height:0;box-sizing:border-box;border:1px solid #eadbe2;border-radius:16px;background:white;box-shadow:0 3px 14px #6d294909}
+  #left,#right{padding:16px;display:flex;flex-direction:column;gap:14px;overflow:auto;scrollbar-width:thin;scrollbar-color:#ddb5c9 transparent}
+  .panelHeading{flex:0 0 auto;padding-bottom:10px;border-bottom:1px solid #f1e5eb}
+  #app .panelHeading h2,.graphToolbar h2{margin:0;color:#831843;font-size:17px;font-weight:800;line-height:1.3}
+  #app h3{font-size:13px;color:#693d51;font-weight:750;margin:0}
+  #app .muted{font-size:12px;line-height:1.65;color:#7e6572}
+  #app .h{color:#743c57}
+  #app .box{background:#fff;border-color:#efdee7;border-radius:12px;margin:0;padding:12px}
+  #app a,#deskFooter a{color:#9d174d;text-underline-offset:3px}
+  #app button,#siteHeader button,#mobileTabs button{font-family:inherit;transition:background .12s,border-color .12s}
+  #app button:focus-visible,#siteHeader button:focus-visible,#mobileTabs button:focus-visible,#app input:focus-visible,#app summary:focus-visible{outline:3px solid #f2a4c6;outline-offset:2px}
+  .searchField{flex:0 0 auto}
+  .searchField label{display:block;color:#684354;font-size:12px;font-weight:700;margin:0 0 7px}
+  .searchInputWrap{position:relative}
+  .searchIcon{position:absolute;left:13px;top:50%;transform:translateY(-55%);width:11px;height:11px;border:2px solid #a35e80;border-radius:50%;pointer-events:none}
+  .searchIcon:after{content:"";position:absolute;width:6px;height:2px;background:#a35e80;transform:rotate(45deg);left:9px;top:10px}
+  #q{width:100%;box-sizing:border-box;font-size:14px;padding:12px 10px 12px 36px;border:1px solid #e8cfdc;background:#fffbfd;border-radius:10px;color:#4a263b}
+  #q::placeholder{color:#a38b98;font-size:12px}
+  .cultivarPanel{flex:1 0 268px;min-height:268px;display:flex;flex-direction:column;gap:8px}
+  .cultivarPanel .listHeader{align-items:center;margin:0;flex:0 0 auto;flex-wrap:wrap}
+  #app .pill{font-size:10px;background:#fdf0f6;border-color:#f2d3e4;color:#9d174d;padding:4px 7px}
+  #app .seg{padding:3px;gap:2px;margin:0;border-radius:10px;background:#f9eff4;flex:0 0 auto}
+  #app .seg button{font-weight:650;color:#7d5066;background:transparent;border:1px solid transparent;border-radius:8px;font-size:11px;white-space:nowrap;padding:8px 4px}
+  #app .seg button.active{background:white;border-color:#efd2e2;color:#9d174d;box-shadow:0 1px 4px #8318430d}
+  .listHint{font-size:11px;color:#927889;margin:0}
+  #listWrap{flex:1;min-height:115px;max-height:none;overflow:auto;border:1px solid #eddee5;border-radius:10px;scrollbar-width:thin;scrollbar-color:#e2bbcf transparent}
+  #listWrap table{min-width:0;width:100%;table-layout:fixed}
+  #listWrap th{background:#f9f3f6;font-weight:750;color:#80546b;padding:10px 7px;font-size:11px;border-bottom:1px solid #eddee5}
+  #listWrap td{padding:10px 7px;border-bottom:1px solid #f4eaf0;font-size:12px;overflow-wrap:anywhere;color:#513548;line-height:1.45}
+  #listWrap td:first-child{color:#722345;font-weight:650}
+  #listWrap td.td-muted{color:#8d7484;font-size:11px}
+  #listWrap tbody tr:hover{background:#fdf0f6}
+  #listWrap tbody tr:active{background:#fbe3ef}
+  .filterHelp{font-size:11px;color:#8b7180;flex:0 0 auto}
+  .filterHelp summary{cursor:pointer;color:#9d174d}
+  .filterHelp ul{padding-left:16px;margin:6px 0 0;line-height:1.6}
+  .popularPanel{flex:0 0 auto;border-top:1px solid #f1e5eb;padding-top:12px}
+  .popularPanel h3{margin-bottom:7px!important}
+  #top3{display:grid;gap:4px}
+  .rankRow{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:7px;align-items:center;padding:4px 0}
+  .rankNo{height:22px;border-radius:7px;background:#f8e6ef;color:#a33165;display:grid;place-items:center;font-size:11px;font-weight:750}
+  .rankRow:first-child .rankNo{background:#f1d2e3;color:#831843}
+  .rankRow b{font-size:12px;font-weight:650;color:#694054;overflow-wrap:anywhere}
+  .rankCount{color:#987b8b;font-size:11px;font-variant-numeric:tabular-nums}
+  #cyWrap{display:flex;flex-direction:column;height:100%;overflow:hidden}
+  .graphToolbar{min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 15px;border-bottom:1px solid #efdee7;background:#fff;flex:0 0 auto}
+  .graphLayout{display:flex;align-items:center;gap:8px}
+  .layoutLabel{font-size:11px;color:#947387;white-space:nowrap}
+  #app .graphLayout .layoutBtns{display:flex;gap:2px;margin:0;padding:3px;background:#f9eff4;border-radius:9px}
+  #app .graphLayout .layoutBtns button{font-size:12px;padding:7px 12px;line-height:1;border:1px solid transparent;border-radius:7px;color:#82566e;background:transparent;font-weight:650;white-space:nowrap}
+  #app .graphLayout .layoutBtns button.active{background:white;border-color:#ebc9dc;color:#9d174d;box-shadow:0 1px 3px #8318430d}
+  #app .graphLayout .layoutBtns button:disabled{opacity:.55;cursor:wait}
+  #graphStage{position:relative;flex:1;min-height:0;min-width:0;overflow:hidden;background-color:#fffdfd;background-image:radial-gradient(circle,#eddce5 0.8px,transparent 1px);background-size:22px 22px}
+  #cy{position:absolute;inset:0;width:100%;height:100%}
+  #cyLoading{background:#fff7fbeb;backdrop-filter:none}
+  #cyLoading .loaderBox{border-color:#eed4e0;color:#831843}
+  #cyLoading .loaderTitle{color:#831843}
+  .graphLegend{flex:0 0 auto;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 14px;background:#fff;border-top:1px solid #efdee7;color:#7e6271;font-size:11px;flex-wrap:wrap}
+  .legendItems{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+  .legendItems span{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+  .legendStroke{display:block;width:20px;height:0;border-top:3px solid #D1B0C2;border-radius:2px}
+  .legendStroke.father{border-top-color:#B0C1D1}
+  .legendStroke.unknown{border-top:2px dashed #b7b7b7}
+  .graphHint{font-size:10px;color:#9a8290}
+  #floatCtrl{display:flex;flex-direction:row;align-items:flex-end;gap:8px;right:12px;bottom:12px}
+  #floatCtrl .zcol{gap:4px}
+  #floatCtrl .fbtn,#btnClearHL{box-sizing:border-box;width:36px;height:36px;padding:0;border:1px solid #ead5e1;background:#ffffff;color:#86536e;border-radius:9px;box-shadow:0 2px 7px #78345212;font-size:16px}
+  #floatCtrl .fbtn:hover,#btnClearHL:hover{background:#fcebf4;border-color:#e6b8cf;color:#831843}
+  #floatCtrl .fbtn small,#btnClearHL small{font-size:11px;font-weight:750}
+  #floatCtrl .dpad{grid-template-columns:36px 36px 36px;grid-template-rows:36px 36px 36px;gap:3px}
+  #floatCtrl .dpad .blank{width:36px;height:36px}
+  #floatCtrl .dpad .arrow{font-size:12px}
+  #detail{flex:0 0 auto;min-width:0;overflow-wrap:anywhere}
+  .detailEmpty{min-height:176px;border:1px dashed #e7c6d8;border-radius:13px;background:#fff8fb;padding:20px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;color:#82566e;box-sizing:border-box}
+  .detailEmptyIcon{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#f8e1ed;color:#a33165;font-size:24px;font-weight:750;margin-bottom:3px}
+  .detailEmpty strong{font-size:14px;color:#831843}
+  .detailEmpty p{font-size:12px;line-height:1.6;max-width:220px;margin:0;color:#8b6a7d}
+  #app .detailCard{padding:14px;background:#fff;border:1px solid #efd4e2}
+  .detailName{font-size:19px;line-height:1.45;color:#831843;font-weight:800;padding-bottom:9px;margin-bottom:10px;border-bottom:1px solid #f1e1e9;overflow-wrap:anywhere}
+  #detail .detailCard>div:not(.detailName){font-size:12px;color:#5c4051;margin-bottom:5px;line-height:1.65}
+  #detail .detailCard b{color:#905d78;font-weight:750}
+  #detail .parentInfo{padding:6px 8px;border-radius:7px;background:#fff1f7;border-left:3px solid #d1b0c2}
+  #detail .fatherInfo{border-left-color:#b0c1d1;background:#f2f6fa}
+  #detail .detailCard a{overflow-wrap:anywhere}
+  #btnAncestors{flex:0 0 auto;background:#be185d;color:white;border:1px solid #be185d;border-radius:11px;font-size:13px;padding:12px;font-weight:750;width:100%}
+  #btnAncestors:hover{background:#9d174d}
+  .rightSecondary{margin-top:auto;display:grid;gap:10px}
+  .rightSecondary .box{background:#fffbfd!important}
+  .rightSecondary .h,.supportCard summary{font-size:12px;color:#7b4b65;font-weight:750}
+  .supportCard summary{cursor:pointer}
+  .supportCard[open] summary{margin-bottom:8px}
+  .rightSecondary li{margin-bottom:3px}
+  footer#deskFooter{position:static;align-self:flex-end;flex:0 0 auto;background:transparent;color:#a18494;font-size:10px;padding:3px 20px 7px;border:0;margin:0}
+  @media(min-width:901px) and (max-width:1120px){
+    #app{grid-template-columns:224px minmax(0,1fr) 226px;gap:9px;padding-left:10px;padding-right:10px}
+    #left,#right{padding:12px}
+    .graphToolbar{padding:11px}
+    .layoutLabel,.graphHint{display:none}
+  }
+  @media(max-width:900px){
+    #siteHeader{padding:8px 14px;min-height:0}
+    .siteBrand{gap:8px}
+    .siteBrand img{width:38px;height:38px}
+    .siteBrand h1{font-size:17px}
+    .siteBrand p{font-size:10px;margin-top:1px}
+    #btnHelpGraph{display:none}
+    #app{display:flex;flex:1;min-height:0;height:auto;padding:8px;gap:0;overflow:hidden}
+    #left,#right,#cyWrap{display:none;width:100%;height:100%;min-height:0}
+    body.tab-left #left,body.tab-cy #cyWrap,body.tab-right #right{display:flex}
+    #left,#right{padding:15px;border-radius:13px;overflow:auto}
+    #cyWrap{border-radius:13px;padding:0}
+    .graphToolbar{padding:9px 12px;gap:8px}
+    .graphToolbar h2{font-size:15px}
+    .layoutLabel{display:none}
+    #app .graphLayout .layoutBtns button{padding:8px 10px}
+    #q{font-size:16px}
+    .cultivarPanel{min-height:245px;flex:1 0 245px}
+    #listWrap td,#listWrap th{font-size:12px;padding:10px 7px}
+    #floatCtrl{right:9px;bottom:9px}
+    #floatCtrl .dpad{grid-template-columns:36px 36px 36px;grid-template-rows:36px 36px 36px;gap:3px}
+    .graphLegend{padding:8px 10px;font-size:10px}
+    .legendItems{gap:9px}
+    .graphHint{display:none}
+    #mobileTabs{position:static;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));flex:0 0 auto;gap:4px;padding:7px 9px calc(7px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #eedde5;backdrop-filter:none}
+    #mobileTabs button{width:100%;padding:10px 4px;font-size:13px;border-radius:10px;background:white;color:#90647a;border:1px solid transparent;font-weight:650;white-space:nowrap}
+    #mobileTabs button.active{color:#9d174d;background:#fbe6f0;border-color:#f0d1e1;font-weight:800}
+    #mobileTabs #btnHelpMobile{border-color:#eed5e2;padding:10px 4px;font-size:12px}
+    footer#deskFooter{display:none}
+    .rightSecondary{margin-top:0}
+  }
+  @media(prefers-reduced-motion:reduce){#app button,#siteHeader button,#mobileTabs button{transition:none}}
+
   </style>
 </head>
 
@@ -502,55 +646,75 @@
     </div>
   </dialog>
 
-  <div id="app">
+  <header id="siteHeader">
+    <div class="siteBrand">
+      <img src="icon.svg" alt="" width="46" height="46">
+      <div>
+        <h1>いちご品種 家系図</h1>
+        <p lang="en">Strawberry Pedigree</p>
+      </div>
+    </div>
+    <div class="headerActions">
+      <button type="button" id="btnHelpGraph" aria-haspopup="dialog" aria-controls="welcomeGuide"><span class="helpMark" aria-hidden="true">?</span> 使い方</button>
+    </div>
+  </header>
+
+  <div id="app" role="main">
     <!-- LEFT -->
-    <div id="left">
-      <h1 style="font-size:16px; margin:0 0 8px;">いちご 品種家系図</h1>
-
-      <div class="muted" style="margin:0 0 10px;">
-        いちご品種の家系図を可視化したサイトです。品種名や登録者で検索し、母・父・子の関係や品種登録情報を確認できます。
+    <aside id="left" aria-label="品種検索">
+      <div class="panelHeading">
+        <h2>品種を探す</h2>
       </div>
-      
-      <div class="box">
-      <div class="h" style="margin:0 0 6px;">よく見られている品種</div>
-      <div id="top3" class="muted">読み込み中…</div>
-      </div>
-      
-      <div class="h">検索</div>
-      <input id="q" type="text" placeholder="品種名 / 登録者で検索（例：とちおとめ、栃木県）" />
-      
-      <div class="box">
-        <div class="listHeader">
-          <div class="h" style="margin:0;">品種リスト</div>
-          <span id="listBadge" class="pill">準備中…</span>
+      <div class="searchField">
+        <label for="q">品種名・登録者</label>
+        <div class="searchInputWrap">
+          <span class="searchIcon" aria-hidden="true"></span>
+          <input id="q" type="text" placeholder="とちおとめ、栃木県など" autocomplete="off">
         </div>
-
-        <div class="muted" style="margin:0 0 6px;">行をクリックするとその品種へ移動します。</div>
-
-        <div class="seg" role="tablist" aria-label="品種リスト フィルタ">
+      </div>
+      <section class="cultivarPanel">
+        <div class="listHeader">
+          <h3>品種リスト</h3>
+          <span id="listBadge" class="pill" aria-live="polite">準備中…</span>
+        </div>
+        <div class="seg" role="group" aria-label="品種リスト フィルタ">
           <button id="f_all" class="active" type="button">全品種</button>
           <button id="f_reg" type="button">登録品種</button>
           <button id="f_orphan" type="button">親が不明</button>
         </div>
-
+        <p class="listHint">行を選択すると、その品種へ移動します。</p>
         <div id="listWrap">
           <div class="emptyRow">elements.json 読み込み中…</div>
         </div>
-
-        <div class="muted" style="margin-top:8px;">
-          <ul style="padding-left:16px; margin:6px 0;">
-            <li>全品種: 本家系図に含まれるすべての品種</li>
-            <li>登録品種: 農林水産省による登録を受けた品種</li>
-            <li>親が不明: 情報を募集しています。</li>
+        <details class="filterHelp">
+          <summary>フィルターの説明</summary>
+          <ul>
+            <li>全品種：本家系図に含まれるすべての品種</li>
+            <li>登録品種：農林水産省による登録を受けた品種</li>
+            <li>親が不明：情報を募集しています。</li>
           </ul>
-        </div>
-      </div>
-    </div>
+        </details>
+      </section>
+      <section class="popularPanel">
+        <h3>よく見られている品種</h3>
+        <div id="top3" class="muted">読み込み中…</div>
+      </section>
+    </aside>
 
     <!-- GRAPH -->
-    <div id="cyWrap">
-      <div id="cy"></div>
-      <button type="button" id="btnHelpGraph" aria-haspopup="dialog" aria-controls="welcomeGuide">？ 使い方</button>
+    <section id="cyWrap" aria-label="家系図">
+      <div class="graphToolbar">
+        <h2>家系図</h2>
+        <div class="graphLayout">
+          <span class="layoutLabel">表示形式</span>
+          <div class="layoutBtns" role="group" aria-label="レイアウト">
+            <button id="btnCose" class="active" type="button" title="交配関係をネットワークで表示">CoSE</button>
+            <button id="btnDagre" type="button" title="親子関係を階層で表示">Dagre</button>
+          </div>
+        </div>
+      </div>
+      <div id="graphStage">
+        <div id="cy"></div>
 
       <div id="cyLoading" aria-live="polite">
 <div class="loaderBox">
@@ -564,39 +728,50 @@
       <!-- floating controls (mobile only) -->
       <div id="floatCtrl" class="onlyMobile" aria-label="floating controls">
         <div class="zcol" aria-label="zoom">
-          <div class="fbtn" id="btnZoomIn" title="拡大">＋</div>
-          <div class="fbtn" id="btnZoomOut" title="縮小">－</div>
-          <div class="fbtn" id="btnFit" title="全体表示"><small>fit</small></div>
+          <button type="button" aria-label="拡大" class="fbtn" id="btnZoomIn" title="拡大">＋</button>
+          <button type="button" aria-label="縮小" class="fbtn" id="btnZoomOut" title="縮小">－</button>
+          <button type="button" aria-label="全体表示" class="fbtn" id="btnFit" title="全体表示"><small>全体</small></button>
 
           <!-- ★ 追加：ハイライト解除（ハイライト中のみ表示） -->
-          <div id="btnClearHL" title="ハイライト解除"><small>CLR</small></div>
+          <button type="button" aria-label="ハイライト解除" id="btnClearHL" title="ハイライト解除"><small>CLR</small></button>
         </div>
 
         <div class="dpad" aria-label="pan controls">
           <div class="blank"></div>
-          <div class="fbtn arrow" id="panUp" title="上へ">▲</div>
+          <button type="button" aria-label="上へ移動" class="fbtn arrow" id="panUp" title="上へ">▲</button>
           <div class="blank"></div>
 
-          <div class="fbtn arrow" id="panLeft" title="左へ">◀</div>
-          <div class="fbtn center" id="panCenter" title="中央へ"><small>center</small></div>
-          <div class="fbtn arrow" id="panRight" title="右へ">▶</div>
+          <button type="button" aria-label="左へ移動" class="fbtn arrow" id="panLeft" title="左へ">◀</button>
+          <button type="button" aria-label="中央へ" class="fbtn center" id="panCenter" title="中央へ"><small>中央</small></button>
+          <button type="button" aria-label="右へ移動" class="fbtn arrow" id="panRight" title="右へ">▶</button>
 
           <div class="blank"></div>
-          <div class="fbtn arrow" id="panDown" title="下へ">▼</div>
+          <button type="button" aria-label="下へ移動" class="fbtn arrow" id="panDown" title="下へ">▼</button>
           <div class="blank"></div>
         </div>
       </div>
-    </div>
+      </div>
+      <div class="graphLegend" aria-label="凡例">
+        <div class="legendItems">
+          <span><i class="legendStroke mother"></i>母 → 子</span>
+          <span><i class="legendStroke father"></i>父 → 子</span>
+          <span><i class="legendStroke unknown"></i>不明親</span>
+        </div>
+        <span class="graphHint">ドラッグで移動・拡大縮小</span>
+      </div>
+    </section>
 
     <!-- RIGHT -->
-    <div id="right">
-      <button id="btnAncestors" style="width: 100%; margin-bottom: 12px; border-color: var(--pink-300); color: var(--wine); font-weight: 800; display: none;">
-      祖先のみ表示
-      </button>
-      <div class="h">詳細</div>
-      <div id="detail" class="muted">品種名をクリックすると情報が表示されます。</div>
+    <aside id="right" aria-label="品種詳細">
+      <div class="panelHeading">
+        <h2>品種情報</h2>
+      </div>
+      <div id="detail" class="muted" aria-live="polite">
+        <div class="detailEmpty"><span class="detailEmptyIcon" aria-hidden="true">↔</span><strong>品種を選択</strong><p>家系図または品種リストから選ぶと、親子関係や品種登録情報がここに表示されます。</p></div>
+      </div>
+      <button id="btnAncestors" type="button" style="display:none">祖先のみ表示 <span aria-hidden="true">↗</span></button>
 
-
+      <div class="rightSecondary">
       <div class="box">
         <div class="h" style="margin:0 0 6px;">利用条件・免責</div>
         <div class="muted">
@@ -610,16 +785,8 @@
         </div>
       </div>
 
-      <div class="box">
-        <div class="h" style="margin:0 0 6px;">レイアウト</div>
-        <div class="layoutBtns">
-          <button id="btnCose" class="active" type="button">CoSE</button>
-          <button id="btnDagre" type="button">Dagre</button>
-        </div>
-      </div>
-
-      <div class="box">
-        <div class="h" style="margin:0 0 6px;">問い合わせフォーム・製作者について</div>
+<details class="box supportCard">
+        <summary>問い合わせ・製作者について</summary>
         <div class="muted">
           情報提供、誤情報の指摘、追加してほしい品種のリクエストなどを歓迎しています。ぜひ、リンク先のGoogleフォームにてお知らせください。
           お問い合わせフォームでは、確認・返信の目的で連絡先をお預かりする場合があります。詳細はフォーム内の個人情報の取り扱いをご確認ください。
@@ -639,23 +806,17 @@
             </li>
           </ul>
         </div>
-      </div>
+      </details>
 
-      <div class="box">
-        <div class="h" style="margin:0 0 6px;">凡例</div>
-        <div><span class="tag">母 → 子</span> 赤色</div>
-        <div><span class="tag">父 → 子</span> 青色</div>
-        <div class="muted" style="margin-top:6px;">品種名をドラッグして配置変更・ピンチで拡大縮小できます。</div>
-      </div>
-
-      <!-- mobile: author block shown inside detail tab too -->
+<!-- mobile: author block shown inside detail tab too -->
       <div class="box onlyMobile">
         <div class="muted" style="font-size:12px;">
           © 2025 Takumi Fujiki.
           <a href="https://fwjxv8jmdz-spec.github.io/strawberry-pedigree/README.html" target="_blank" rel="noopener noreferrer">利用上の注意</a>
         </div>
       </div>
-    </div>
+      </div>
+    </aside>
   </div>
 
   <!-- Mobile bottom tabs -->
@@ -1015,7 +1176,7 @@ function setDetail(n){
   const btnAnc = document.getElementById('btnAncestors');
   if(!n){
     document.getElementById('detail').innerHTML =
-      '<span class="muted">品種名をクリックすると詳細が表示されます。</span>';
+      '<div class="detailEmpty"><span class="detailEmptyIcon" aria-hidden="true">↔</span><strong>品種を選択</strong><p>家系図または品種リストから選ぶと、親子関係や品種登録情報がここに表示されます。</p></div>';
     if(btnAnc) btnAnc.style.display = 'none'; // 品種未選択なら隠す
     return;
   }
@@ -1056,8 +1217,8 @@ function setDetail(n){
   const outgoers = n.outgoers('edge');
   const children = outgoers.targets().map(x => x.data('label'));
 
-  const motherHtml = mothers.length ? `<div><b>母</b>：${uniq(mothers).map(esc).join(', ')}</div>` : '';
-  const fatherHtml = fathers.length ? `<div><b>父</b>：${uniq(fathers).map(esc).join(', ')}</div>` : '';
+  const motherHtml = mothers.length ? `<div class="parentInfo motherInfo"><b>母</b>：${uniq(mothers).map(esc).join(', ')}</div>` : '';
+  const fatherHtml = fathers.length ? `<div class="parentInfo fatherInfo"><b>父</b>：${uniq(fathers).map(esc).join(', ')}</div>` : '';
   const unknownHtml = unknowns.length ? `<div><b>不明親</b>：${uniq(unknowns).map(esc).join(', ')}</div>` : '';
   const childHtml = children.length ? `<div style="margin-top:8px;"><b>子</b><div>${uniq(children).map(esc).join(', ')}</div></div>` : '';
 
@@ -1069,8 +1230,8 @@ function setDetail(n){
   const ph = (d.placeholder === true) ? `<div class="muted" style="margin-top:6px;">※この品種情報は未登録です。</div>` : '';
 
   document.getElementById('detail').innerHTML = `
-    <div class="box">
-      <div class="h" style="margin:0 0 6px;">${esc(d.label)}</div>
+    <div class="box detailCard">
+      <div class="detailName">${esc(d.label)}</div>
       ${year}
       ${inst}
       ${motherHtml}
@@ -1705,7 +1866,7 @@ async function loadElements(){
     el.innerHTML = data.map((row, i) => {
       const name = esc(row.name ?? '');
       const count = esc(row.count ?? '');
-      return `<div style="margin:4px 0;">${i + 1}. <b>${name}</b> (${count})</div>`;
+      return `<div class="rankRow"><span class="rankNo">${i+1}</span><b>${name}</b><span class="rankCount">${count}</span></div>`;
     }).join('');
   }catch(err){
     el.textContent = 'ランキングを読み込めませんでした。';

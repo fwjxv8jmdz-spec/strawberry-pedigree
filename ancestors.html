@@ -2,9 +2,29 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8" />
+  <meta name="pedigree-build" content="ogp-credit-v1">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>いちご品種 家系図（祖先のみ表示） | Strawberry Pedigree</title>
   <meta name="description" content="品種名と世代数を指定して、その品種の祖先だけを表示します。青線：父本, 赤線：母本" />
+
+  <!-- OGP / X link preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="いちご品種 家系図（祖先のみ表示） | Strawberry Pedigree">
+  <meta property="og:description" content="品種名と世代数を指定し、選んだいちご品種の祖先と交配関係を家系図でたどれます。">
+  <meta property="og:url" content="https://fwjxv8jmdz-spec.github.io/strawberry-pedigree/ancestors.html">
+  <meta property="og:site_name" content="Strawberry Pedigree">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://fwjxv8jmdz-spec.github.io/strawberry-pedigree/ogp-final.png">
+  <meta property="og:image:secure_url" content="https://fwjxv8jmdz-spec.github.io/strawberry-pedigree/ogp-final.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="650">
+  <meta property="og:image:alt" content="いちごのロゴ、いちご品種 家系図のタイトル、とちおとめを中心とする家系図">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="いちご品種 家系図（祖先のみ表示） | Strawberry Pedigree">
+  <meta name="twitter:description" content="品種名と世代数を指定し、選んだいちご品種の祖先と交配関係を家系図でたどれます。">
+  <meta name="twitter:image" content="https://fwjxv8jmdz-spec.github.io/strawberry-pedigree/ogp-final.png">
+  <meta name="twitter:image:alt" content="いちごのロゴ、いちご品種 家系図のタイトル、とちおとめを中心とする家系図">
 
   <!-- favicon -->
   <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -104,65 +124,15 @@
   @media(max-width:360px){.siteBrand h1{font-size:14px}.siteBrand p{font-size:9px}.backLink{padding:7px 6px}}
   @media(max-width:900px) and (max-height:610px){body{height:auto;min-height:100vh;min-height:100dvh;overflow:auto}#workspace{overflow:visible}#graphCanvas{min-height:300px}}
 
-  /* ===== 共通共有パネル ===== */
-  #btnShare{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #ebcadb;background:#fff7fa;color:#9d174d;border-radius:999px;padding:8px 13px;font:inherit;font-size:13px;font-weight:750;white-space:nowrap;cursor:pointer}
-  #btnShare:hover{background:#fbe6f0}
-  .shareHeaderActions{display:flex;align-items:center;gap:7px;flex:0 0 auto}
-  #shareDialog{position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(426px,calc(100% - 28px));max-width:426px;max-height:calc(100vh - 28px);max-height:calc(100dvh - 28px);overflow:auto;padding:0;border:1px solid #efd2e2;border-radius:20px;background:#fff;color:#831843;box-shadow:0 22px 70px #83184330;font-family:inherit}
-  #shareDialog:not([open]){display:none}
-  #shareDialog::backdrop{background:#56223866}
-  .shareDialogHead{display:flex;align-items:center;justify-content:space-between;padding:19px 20px 14px;border-bottom:1px solid #f1e5eb;background:#fff8fb}
-  .shareDialogHead h2{font-size:17px;font-weight:800;color:#831843;margin:0}
-  #shareClose{display:grid;place-items:center;width:32px;height:32px;border:1px solid #ecd8e4;background:#fff;border-radius:9px;color:#9d174d;padding:0;font-size:21px;cursor:pointer}
-  .shareDialogBody{padding:16px 20px 19px}
-  #shareTitle{font-size:14px;font-weight:700;color:#68374f;margin:0 0 13px;overflow-wrap:anywhere;line-height:1.5}
-  .shareChoices{display:grid;gap:8px}
-  .shareOption{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:11px;justify-content:flex-start;padding:11px 12px;border:1px solid #efdae5;background:#fff;color:#831843;border-radius:11px;text-decoration:none;font:inherit;font-size:14px;font-weight:700;cursor:pointer;text-align:left}
-  .shareOption[hidden]{display:none!important}
-  .shareOption:hover{background:#fff1f7;text-decoration:none}
-  .sharePngPrimary{background:#be185d;color:#fff;border-color:#be185d}
-  .sharePngPrimary:hover{background:#9d174d}
-  .sharePngPrimary .shareSymbol{background:#ffffff26;color:#fff}
-  .shareOption:disabled{opacity:.6;cursor:wait}
-  .sharePngHint{font-size:12px;line-height:1.5;color:#80536d;margin:0 0 4px}
-  .shareSymbol{width:30px;height:30px;display:grid;place-items:center;border-radius:8px;background:#f9e5ef;color:#9d174d;font-size:17px;flex:0 0 auto}
-  .shareSymbol.xSymbol{background:#252126;color:#fff}
-  .shareLinkLabel{display:block;font-size:12px;color:#82566e;font-weight:650;margin:15px 0 6px}
-  .shareUrlRow{display:flex;gap:6px;align-items:stretch}
-  #shareUrl{box-sizing:border-box;flex:1;min-width:0;width:auto;padding:10px;border:1px solid #ecd3e1;border-radius:9px;background:#fff9fc;color:#80536d;font-family:inherit;font-size:12px}
-  #shareCopy{border:1px solid #be185d;background:#be185d;color:#fff;border-radius:9px;padding:9px 12px;font:inherit;font-size:12px;font-weight:750;cursor:pointer;white-space:nowrap}
-  #shareCopy:hover{background:#9d174d}
-  #shareStatus{font-size:12px;line-height:1.5;color:#80536d;min-height:18px;margin:9px 0 0}
-  #shareDialog :is(button,a,input):focus-visible,#btnShare:focus-visible{outline:3px solid #f2a4c6;outline-offset:2px}
-  @media(max-width:900px){#btnShare{padding:8px 10px;font-size:12px}.shareHeaderActions{gap:4px}}
-  @media(max-width:380px){#btnShare{padding:7px 7px;font-size:11px}.shareHeaderActions .backLink{padding:7px 5px;font-size:10px}.shareDialogBody{padding:15px}}
 
   </style>
 </head>
 
 <body>
 
-  <dialog id="shareDialog" aria-labelledby="shareHeading" aria-modal="true">
-    <div class="shareDialogHead"><h2 id="shareHeading">家系図を共有</h2><button id="shareClose" type="button" aria-label="共有画面を閉じる">×</button></div>
-    <div class="shareDialogBody">
-      <p id="shareTitle"></p>
-      <div class="shareChoices">
-        <button id="sharePng" class="shareOption sharePngPrimary" type="button" hidden aria-describedby="sharePngHint"><span class="shareSymbol" aria-hidden="true">▧</span> PNG付きで共有</button>
-        <button id="sharePngSave" class="shareOption" type="button" aria-describedby="sharePngHint"><span class="shareSymbol" aria-hidden="true">↓</span> PNGを保存して添付</button>
-        <p id="sharePngHint" class="sharePngHint">画像保存で選択した範囲（全体／表示範囲）をPNGにします。</p>
-        <a id="shareX" class="shareOption" href="#" target="_blank" rel="noopener noreferrer"><span class="shareSymbol xSymbol" aria-hidden="true">𝕏</span> Xでリンク共有</a>
-        <a id="shareMail" class="shareOption" href="#"><span class="shareSymbol" aria-hidden="true">✉</span> メールでリンク共有</a>
-        <button id="shareNative" class="shareOption" type="button" hidden><span class="shareSymbol" aria-hidden="true">↗</span> その他のアプリでリンク共有</button>
-      </div>
-      <label class="shareLinkLabel" for="shareUrl">共有リンク</label>
-      <div class="shareUrlRow"><input id="shareUrl" type="text" readonly><button id="shareCopy" type="button">コピー</button></div>
-      <p id="shareStatus" role="status" aria-live="polite"></p>
-    </div>
-  </dialog>
-
 <header id="siteHeader">
   <div class="siteBrand"><img src="icon.svg" alt="" width="46" height="46"><div><h1>いちご品種 家系図</h1><p lang="en">Strawberry Pedigree</p></div></div>
-  <div class="shareHeaderActions"><button id="btnShare" type="button" aria-haspopup="dialog" aria-controls="shareDialog"><span aria-hidden="true">↗</span> 共有</button><a class="backLink" href="./">← 家系図に戻る</a></div>
+  <a class="backLink" href="./">← 家系図に戻る</a>
 </header>
 <main id="workspace">
   <aside id="settings" class="panel" aria-label="祖先の表示設定">
@@ -225,7 +195,7 @@
     graphReady = ready;
     for (const id of ['savePng','captureScope','zoomIn','zoomOut','fitGraph']) document.getElementById(id).disabled = !ready;
   }
-  function captureSharePng() {
+  function captureGraphPng() {
     if (!graphReady || !cy || !cy.nodes().length) return null;
     const full = document.getElementById('captureScope').value === 'full';
     const blob = cy.png({output:'blob', bg:'#ffffff', full, maxWidth:4096, maxHeight:4096});
@@ -233,15 +203,24 @@
     const part = renderedLabel.replace(/[^\p{L}\p{N}_-]+/gu,'_').slice(0,60) || '品種';
     return {blob,name:'祖先家系図_' + part + '_' + renderedDepth + '代前_' + (full?'全体':'表示範囲') + '.png'};
   }
-  function saveGraphPng() {
-    const notice = document.getElementById('pngNotice');
-    try {
-      const image=captureSharePng();
-      if(!image)return;
-      downloadSharePng(image);
-      notice.textContent = 'PNG保存を開始しました';
-    } catch(err) { notice.textContent = '画像の保存に失敗しました。表示範囲に切り替えてお試しください。'; console.error(err); }
-  }
+  async function saveGraphPng(){
+  if(pngExportBusy)return;
+  const notice=document.getElementById('pngNotice');
+  try{
+    const image=captureGraphPng();
+    if(!image)return;
+    pngExportBusy=true;
+    notice.textContent='出典付きPNGを作成しています…';
+    let credited=false;
+    try{
+      image.blob=await addGraphCredit(image.blob);
+      credited=true;
+    }catch(err){console.warn('出典欄の追加に失敗しました。元のPNGを保存します。',err);}
+    downloadGraphPng(image);
+    notice.textContent=credited?'出典付きPNG保存を開始しました':'出典欄を追加できなかったため、元のPNGを保存しました';
+  }catch(err){notice.textContent='画像の保存に失敗しました。表示範囲を調整してお試しください。';console.error(err);}
+  finally{pngExportBusy=false;}
+}
   function zoomGraph(factor) {
     if(!graphReady || !cy) return;
     cy.zoom({level:Math.max(0.03,Math.min(4,cy.zoom()*factor)),renderedPosition:{x:cy.width()/2,y:cy.height()/2}});
@@ -486,7 +465,66 @@ function collectAncestors(startId, depthN, includeUnknown) {
   }
 
 
-function downloadSharePng(image){
+
+// PNG保存時だけ出典欄を合成する。ロゴは埋め込みのため追加通信は不要。
+let pngExportBusy=false;
+function loadExportImage(src){
+  return new Promise((resolve,reject)=>{
+    const img=new Image();
+    img.onload=()=>resolve(img);
+    img.onerror=()=>reject(new Error('PNG用画像を読み込めませんでした'));
+    img.src=src;
+  });
+}
+async function addGraphCredit(blob){
+  const graphUrl=URL.createObjectURL(blob);
+  let canvas=null;
+  try{
+    const graph=await loadExportImage(graphUrl);
+    const logo=await loadExportImage('data:image/png;base64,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');
+    const gw=graph.naturalWidth, gh=graph.naturalHeight;
+    if(!gw||!gh)throw new Error('PNGの寸法が不正です');
+    const width=Math.max(720,Math.min(4096,gw));
+    const padding=Math.round(Math.max(16,Math.min(36,width*.026)));
+    const footerHeight=Math.round(Math.max(112,Math.min(188,width*.095)));
+    const scale=Math.min(1,width/gw,(4096-footerHeight)/gh);
+    const graphWidth=Math.max(1,Math.round(gw*scale));
+    const graphHeight=Math.max(1,Math.round(gh*scale));
+    canvas=document.createElement('canvas');
+    canvas.width=width;
+    canvas.height=graphHeight+footerHeight;
+    const ctx=canvas.getContext('2d');
+    if(!ctx)throw new Error('PNG用キャンバスを作成できませんでした');
+    ctx.fillStyle='#ffffff';ctx.fillRect(0,0,width,canvas.height);
+    ctx.drawImage(graph,Math.floor((width-graphWidth)/2),0,graphWidth,graphHeight);
+    ctx.fillStyle='#fff7fa';ctx.fillRect(0,graphHeight,width,footerHeight);
+    ctx.fillStyle='#efd2e2';ctx.fillRect(0,graphHeight,width,2);
+    ctx.fillStyle='#be185d';ctx.fillRect(0,graphHeight,Math.max(5,Math.round(width*.005)),footerHeight);
+    const logoSize=Math.round(footerHeight-2*padding);
+    ctx.drawImage(logo,padding,graphHeight+Math.round((footerHeight-logoSize)/2),logoSize,logoSize);
+    const tx=padding+logoSize+Math.round(padding*.85);
+    const available=width-tx-padding;
+    function drawText(text,size,weight,color,y){
+      const fontFamily='"Noto Sans JP","Hiragino Sans","Yu Gothic",Meiryo,sans-serif';
+      ctx.font=weight+' '+size+'px '+fontFamily;
+      while(size>10&&ctx.measureText(text).width>available){
+        size--;ctx.font=weight+' '+size+'px '+fontFamily;
+      }
+      ctx.fillStyle=color;ctx.textBaseline='middle';
+      ctx.fillText(text,tx,y,available);
+    }
+    drawText('いちご品種 家系図 | Strawberry Pedigree',Math.round(Math.max(23,Math.min(45,width*.028))),700,'#831843',graphHeight+footerHeight*.42);
+    drawText('出典：https://fwjxv8jmdz-spec.github.io/strawberry-pedigree/',Math.round(Math.max(16,Math.min(30,width*.019))),500,'#795369',graphHeight+footerHeight*.70);
+    return await new Promise((resolve,reject)=>{
+      canvas.toBlob(result=>result&&result.size?resolve(result):reject(new Error('出典付きPNGを生成できませんでした')),'image/png');
+    });
+  }finally{
+    URL.revokeObjectURL(graphUrl);
+    if(canvas){canvas.width=0;canvas.height=0;}
+  }
+}
+
+function downloadGraphPng(image){
   const url=URL.createObjectURL(image.blob);
   const a=document.createElement('a');
   try{
@@ -498,124 +536,9 @@ function downloadSharePng(image){
   }
 }
 
-function getPageShareData(){
-  const current=new URL(location.href), url=new URL(current.href);
-  url.search='';url.hash='';
-  const name=current.searchParams.get('name');
-  if(name){
-    url.searchParams.set('name',name);
-    url.searchParams.set('n',String(Math.max(1,Math.min(10,parseInt(current.searchParams.get('n'),10)||4))));
-    url.searchParams.set('u',current.searchParams.get('u')==='1'?'1':'0');
-  }
-  const title=name?name+' の祖先家系図（'+url.searchParams.get('n')+'代前）｜いちご品種 家系図':'いちご品種 祖先家系図｜Strawberry Pedigree';
-  return {title,url:url.toString()};
-}
-
-function initShareDialog(){
-  const el=id=>document.getElementById(id);
-  const dialog=el('shareDialog'), field=el('shareUrl'), status=el('shareStatus');
-  if(!dialog||!field||!status||!el('btnShare'))return;
-  let data=null;
-  const nativeAvailable=typeof navigator!=='undefined' && typeof navigator.share==='function';
-  const nativeBtn=el('shareNative'), pngBtn=el('sharePng'), pngSave=el('sharePngSave');
-  const fileShareAvailable=nativeAvailable && typeof navigator.canShare==='function' && typeof File==='function';
-  nativeBtn.hidden=!nativeAvailable;
-  pngBtn.hidden=!fileShareAvailable;
-  let image=null, sharing=false;
-  const pngHint=el('sharePngHint');
-  const scopeHint=pngHint.textContent;
-  function getImage(){
-    if(!image) image=captureSharePng();
-    if(!image) status.textContent='家系図の表示が完了してからお試しください。';
-    return image;
-  }
-  function saveImage(){
-    try{
-      const captured=getImage();
-      if(!captured)return;
-      downloadSharePng(captured);
-      status.textContent='PNG保存を開始しました。Xやメールの作成画面で保存した画像を添付してください。';
-    }catch(err){
-      status.textContent='PNGの作成・保存に失敗しました。家系図の表示範囲を調整してお試しください。';
-      console.error(err);
-    }
-  }
-  pngSave.addEventListener('click',saveImage);
-  pngBtn.addEventListener('click',async()=>{
-    if(!data||!fileShareAvailable||sharing)return;
-    try{
-      const captured=getImage();
-      if(!captured)return;
-      const file=new File([captured.blob],captured.name,{type:'image/png'});
-      if(!navigator.canShare({files:[file]})){
-        pngBtn.hidden=true;
-        pngHint.textContent=scopeHint+' この端末では画像の直接共有ができません。保存したPNGを添付してください。';
-        status.textContent='「PNGを保存して添付」をお試しください。';
-        return;
-      }
-      sharing=true;pngBtn.disabled=true;nativeBtn.disabled=true;status.textContent='';
-      // await の前に共有APIを呼び出し、クリックのユーザー操作を維持する。
-      await navigator.share({files:[file],title:data.title,text:data.url});
-      status.textContent='PNGを共有先に渡しました。';
-    }catch(err){
-      if(err?.name!=='AbortError'){
-        status.textContent=image?'画像の直接共有ができませんでした。もう一度試すか、PNGを保存して添付してください。':'PNGの作成に失敗しました。表示範囲を調整してお試しください。';
-        console.warn(err);
-      }
-    }finally{sharing=false;pngBtn.disabled=false;nativeBtn.disabled=false;}
-  });
-  function openShare(){
-    data=getPageShareData();
-    image=null;
-    pngBtn.hidden=!fileShareAvailable;
-    pngHint.textContent=scopeHint+(fileShareAvailable?' 対応アプリには画像とリンクを渡せます。':' 画像を保存してから共有先に添付してください。');
-    el('shareTitle').textContent=data.title;
-    field.value=data.url;status.textContent='';
-    const x=new URL('https://twitter.com/intent/tweet');
-    x.searchParams.set('text',data.title);
-    x.searchParams.set('url',data.url);
-    el('shareX').href=x.toString();
-    el('shareMail').href='mailto:?subject='+encodeURIComponent(data.title)+'&body='+encodeURIComponent(data.title+'\n\n'+data.url);
-    if(nativeAvailable && typeof navigator.canShare==='function'){
-      try{nativeBtn.hidden=!navigator.canShare(data);}catch{nativeBtn.hidden=true;}
-    }
-    if(!dialog.open){
-      if(typeof dialog.showModal==='function')dialog.showModal();
-      else dialog.setAttribute('open','');
-    }
-  }
-  el('btnShare').addEventListener('click',openShare);
-  el('shareClose').addEventListener('click',()=>{
-    if(typeof dialog.close==='function')dialog.close();
-    else dialog.removeAttribute('open');
-  });
-  el('shareCopy').addEventListener('click',async()=>{
-    if(!data)return;
-    try{
-      if(typeof navigator!=='undefined' && navigator.clipboard && typeof navigator.clipboard.writeText==='function'){
-        await navigator.clipboard.writeText(data.url);
-        status.textContent='リンクをコピーしました';return;
-      }
-    }catch{}
-    // Clipboard APIが利用できない場合に手動コピーも可能にする
-    field.focus();field.select();field.setSelectionRange?.(0,field.value.length);
-    let copied=false;
-    try{if(typeof document.execCommand==='function')copied=document.execCommand('copy');}catch{}
-    status.textContent=copied?'リンクをコピーしました':'リンクを選択しました。コピーしてください。';
-  });
-  nativeBtn.addEventListener('click',async()=>{
-    if(!data||!nativeAvailable||sharing)return;
-    try{
-      await navigator.share(data);
-      status.textContent='共有メニューを開きました';
-    }catch(err){
-      if(err?.name!=='AbortError')status.textContent='共有メニューを開けませんでした。X・メール・コピーをお試しください。';
-    }
-  });
-}
 
   window.addEventListener('DOMContentLoaded', () => {
-    initShareDialog();
+
     document.getElementById('run').addEventListener('click', run);
     document.getElementById('savePng').addEventListener('click',saveGraphPng);
     document.getElementById('zoomIn').addEventListener('click',()=>zoomGraph(1.2));

@@ -12193,6 +12193,18 @@
   },
   {
     "data": {
+      "id": "86_189_cartres_father",
+      "label": "86_189",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
       "id": "cartuno",
       "label": "Cartuno",
       "year": 1992,
@@ -12349,8 +12361,8 @@
   },
   {
     "data": {
-      "id": "Sweet Charlie",
-      "label": "sweet charlie",
+      "id": "sweet charlie",
+      "label": "Sweet Charlie",
       "year": "",
       "institute": "",
       "notes": "",
@@ -12361,8 +12373,8 @@
   },
   {
     "data": {
-      "id": "Dorit",
-      "label": "dorit",
+      "id": "dorit",
+      "label": "Dorit",
       "year": "",
       "institute": "",
       "notes": "",
@@ -12583,7 +12595,175 @@
       "institute": "",
       "notes": "",
       "sources": "",
-      "db_registration_date": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "redcrop",
+      "label": "Redcrop",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "vermillion",
+      "label": "Vermillion",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "maine 55",
+      "label": "Maine 55",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "monmouth",
+      "label": "Monmouth",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "orland",
+      "label": "Orland",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "plentiful",
+      "label": "Plentiful",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "puget beauty",
+      "label": "Puget Beauty",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "agassiz",
+      "label": "Agassiz",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "cavalier",
+      "label": "Cavalier",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "guardsman",
+      "label": "Guardsman",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "juspa",
+      "label": "Juspa",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "fulton",
+      "label": "Fulton",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "midway",
+      "label": "Midway",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "revada",
+      "label": "Revada",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
       "placeholder": false
     }
   },
@@ -12603,18 +12783,6 @@
     "data": {
       "id": "08a05_07",
       "label": "08a05_07",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "86_189_cartres_father",
-      "label": "86_189_cartres_father",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13225,6 +13393,18 @@
   },
   {
     "data": {
+      "id": "US_Oreg. 1765",
+      "label": "US_Oreg. 1765",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "WSU 1945",
       "label": "WSU 1945",
       "year": "",
@@ -13309,6 +13489,18 @@
   },
   {
     "data": {
+      "id": "british sovereign",
+      "label": "british sovereign",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "cambridge vigour",
       "label": "cambridge vigour",
       "year": "",
@@ -13345,8 +13537,8 @@
   },
   {
     "data": {
-      "id": "dorit",
-      "label": "dorit",
+      "id": "claribel",
+      "label": "claribel",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13537,18 +13729,6 @@
   },
   {
     "data": {
-      "id": "guardsman",
-      "label": "guardsman",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "helgoland",
       "label": "helgoland",
       "year": "",
@@ -13587,18 +13767,6 @@
     "data": {
       "id": "joe",
       "label": "joe",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "juspa",
-      "label": "juspa",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13753,18 +13921,6 @@
   },
   {
     "data": {
-      "id": "puget beauty",
-      "label": "puget beauty",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "rachel",
       "label": "rachel",
       "year": "",
@@ -13791,18 +13947,6 @@
     "data": {
       "id": "rapella",
       "label": "rapella",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "redcrop",
-      "label": "redcrop",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13885,8 +14029,8 @@
   },
   {
     "data": {
-      "id": "sunangel",
-      "label": "sunangel",
+      "id": "starbright",
+      "label": "starbright",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13897,8 +14041,8 @@
   },
   {
     "data": {
-      "id": "sweet charlie",
-      "label": "sweet charlie",
+      "id": "sunangel",
+      "label": "sunangel",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -14114,6 +14258,18 @@
   {
     "data": {
       "id": "unknown_father__86_184_cartuno_mother",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__86_189_cartres_father",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15830,6 +15986,18 @@
   {
     "data": {
       "id": "unknown_mother__86_184_cartuno_mother",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__86_189_cartres_father",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -25353,7 +25521,7 @@
   },
   {
     "data": {
-      "source": "fairfax",
+      "source": "aberdeen",
       "target": "pathfinder",
       "role": "father",
       "source_id": "Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
@@ -33457,6 +33625,22 @@
   },
   {
     "data": {
+      "source": "unknown_mother__86_189_cartres_father",
+      "target": "86_189_cartres_father",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__86_189_cartres_father",
+      "target": "86_189_cartres_father",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
       "source": "86_184_cartuno_mother",
       "target": "cartuno",
       "role": "mother",
@@ -33650,7 +33834,7 @@
   {
     "data": {
       "source": "FL 80_456",
-      "target": "Sweet Charlie",
+      "target": "sweet charlie",
       "role": "mother",
       "source_id": "https://journals.ashs.org/view/journals/hortsci/32/6/article-p1132.xml"
     }
@@ -33658,7 +33842,7 @@
   {
     "data": {
       "source": "pajaro",
-      "target": "Sweet Charlie",
+      "target": "sweet charlie",
       "role": "father",
       "source_id": "https://journals.ashs.org/view/journals/hortsci/32/6/article-p1132.xml"
     }
@@ -33666,7 +33850,7 @@
   {
     "data": {
       "source": "dover A",
-      "target": "Dorit",
+      "target": "dorit",
       "role": "mother",
       "source_id": "https://patents.google.com/patent/USPP7869P/en"
     }
@@ -33674,7 +33858,7 @@
   {
     "data": {
       "source": "nurit",
-      "target": "Dorit",
+      "target": "dorit",
       "role": "father",
       "source_id": "https://patents.google.com/patent/USPP7869P/en"
     }
@@ -33965,6 +34149,230 @@
       "target": "stelemaster",
       "role": "father",
       "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology 152"
+    }
+  },
+  {
+    "data": {
+      "source": "aberdeen",
+      "target": "redcrop",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "redcrop",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "redstar",
+      "target": "vermillion",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "pathfinder",
+      "target": "vermillion",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "maine 55",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "aberdeen",
+      "target": "maine 55",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "aberdeen",
+      "target": "monmouth",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "monmouth",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "aberdeen",
+      "target": "orland",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "orland",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "redstar",
+      "target": "plentiful",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "pathfinder",
+      "target": "plentiful",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "US_Oreg. 1765",
+      "target": "puget beauty",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "sparkle",
+      "target": "puget beauty",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "pathfinder",
+      "target": "agassiz",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "british sovereign",
+      "target": "agassiz",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "valentine",
+      "target": "cavalier",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "sparkle",
+      "target": "cavalier",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "claribel",
+      "target": "guardsman",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "sparkle",
+      "target": "guardsman",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "jucunda",
+      "target": "juspa",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "sparkle",
+      "target": "juspa",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "starbright",
+      "target": "fulton",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "pathfinder",
+      "target": "fulton",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "dixieland",
+      "target": "midway",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "temple",
+      "target": "midway",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "ada herzberg",
+      "target": "revada",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "auchincruive climax",
+      "target": "revada",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
     }
   }
 ]

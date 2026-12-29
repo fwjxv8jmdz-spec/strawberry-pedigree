@@ -1705,13 +1705,25 @@
   },
   {
     "data": {
-      "id": "akika",
+      "id": "syuka",
       "label": "秋香",
       "year": "",
       "institute": "",
-      "notes": "静岡農試育成とのこと(佐藤, 1986; https://www.pref.kanagawa.jp/documents/27386/532051.pdf)。情報を募集しています。",
+      "notes": "読みは「しゅうか」",
       "sources": "",
       "db_registration_date": "2025/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "hottawanda",
+      "label": "堀田ワンダー",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/28",
       "placeholder": false
     }
   },
@@ -3793,11 +3805,35 @@
   },
   {
     "data": {
-      "id": "himeiku",
+      "id": "himesodachi",
       "label": "媛育",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています。",
+      "notes": "読みは「ひめそだち」",
+      "sources": "",
+      "db_registration_date": "2025/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "hogyoku_hokowase_himesodachi_mother",
+      "label": "芳玉×宝交早生",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2025/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "harunoka_hokowase_himesodachi_father",
+      "label": "はるのか×宝交早生",
+      "year": "",
+      "institute": "",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2025/12/27",
       "placeholder": false
@@ -3869,7 +3905,7 @@
       "label": "芳玉",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています。",
+      "notes": "福羽の自然交配実生",
       "sources": "",
       "db_registration_date": "2025/12/29",
       "placeholder": false
@@ -4781,9 +4817,33 @@
       "label": "久留米55号",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています。",
+      "notes": "",
       "sources": "",
-      "db_registration_date": "2025/12/27",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "toyonoka_terunoka_kurume55go_father",
+      "label": "とよのか×てるのか",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "kurume59go",
+      "label": "久留米59号",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/27",
       "placeholder": false
     }
   },
@@ -4853,9 +4913,21 @@
       "label": "旭宝",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています。",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2025/12/25",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "surugaace",
+      "label": "するがエース",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/28",
       "placeholder": false
     }
   },
@@ -5129,7 +5201,7 @@
       "label": "明宝",
       "year": "",
       "institute": "",
-      "notes": "アクセスできず。",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2025/12/26",
       "placeholder": false
@@ -5453,7 +5525,7 @@
       "label": "盛岡26号",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています。",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2025/12/26",
       "placeholder": false
@@ -5477,9 +5549,21 @@
       "label": "盛岡30号",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています。",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2025/12/26",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "9300e_morioka30go_father",
+      "label": "9300e",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/28",
       "placeholder": false
     }
   },
@@ -5609,9 +5693,21 @@
       "label": "なつじろう",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています。",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2025/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "7ko15_57",
+      "label": "7交15-57",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/28",
       "placeholder": false
     }
   },
@@ -7145,7 +7241,7 @@
       "label": "秀紅",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています。",
+      "notes": "読みは「しゅうこう」。韓国育成の「秀紅（Suhong）」とは別。",
       "sources": "",
       "db_registration_date": "2025/12/30",
       "placeholder": false
@@ -7289,9 +7385,33 @@
       "label": "栃木21号",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています。",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2025/12/25",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "tochigi24go",
+      "label": "栃木24号",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "tochigi25go",
+      "label": "栃木25号",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "",
       "placeholder": false
     }
   },
@@ -7361,9 +7481,33 @@
       "label": "栃木素材2号",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています。",
+      "notes": "",
       "sources": "",
-      "db_registration_date": "2025/12/25",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "00_16_2_tochigisozai2go_mother",
+      "label": "00_16_2",
+      "year": "",
+      "institute": "",
+      "notes": "栃木県育成系統",
+      "sources": "",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "kurume58go",
+      "label": "久留米58号",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/27",
       "placeholder": false
     }
   },
@@ -7901,7 +8045,7 @@
       "label": "うずしお",
       "year": "",
       "institute": "",
-      "notes": "情報を募集しています",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2025/12/27",
       "placeholder": false
@@ -9497,7 +9641,7 @@
       "label": "EM834",
       "year": "",
       "institute": "",
-      "notes": "先祖に次の品種を含む: ‘Cardinal’, ‘Honeoye’, ‘Selva’, ‘Alice’, ‘Eros’",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2026/4/11",
       "placeholder": false
@@ -9509,9 +9653,33 @@
       "label": "EM1033",
       "year": "",
       "institute": "",
-      "notes": "先祖に次の品種を含む: ‘Cardinal’, ‘Honeoye’, ‘Selva’, ‘Alice’, ‘Eros’",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2026/4/11",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "ken muir",
+      "label": "Ken Muir",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "EM1696",
+      "label": "EM1696",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/27",
       "placeholder": false
     }
   },
@@ -11965,6 +12133,138 @@
   },
   {
     "data": {
+      "id": "Se11_11",
+      "label": "Se11_11",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "11268_01",
+      "label": "11268_01",
+      "year": "",
+      "institute": "",
+      "notes": "Doulgas, こいのか, Empireの多元交配系統",
+      "sources": "",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "tudnew",
+      "label": "Tudnew",
+      "year": 1999,
+      "institute": "",
+      "notes": "",
+      "sources": "USPP10960P(https://patents.google.com/patent/USPP10960P)",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "cartres",
+      "label": "Cartres",
+      "year": 1992,
+      "institute": "",
+      "notes": "",
+      "sources": "PP8622(https://patents.justia.com/patent/PP8622)",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "cartuno",
+      "label": "Cartuno",
+      "year": 1992,
+      "institute": "",
+      "notes": "",
+      "sources": "https://patents.justia.com/patent/PP8623",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "elsanta",
+      "label": "Elsanta",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "eros",
+      "label": "Eros",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "omuraaka",
+      "label": "大村朱",
+      "year": "",
+      "institute": "",
+      "notes": "読みは「おおむらあか」",
+      "sources": "",
+      "db_registration_date": "2026/12/28",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "kitanosachi",
+      "label": "きたのさち",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/28",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "shikinari",
+      "label": "四季成",
+      "year": "",
+      "institute": "",
+      "notes": "堀田ワンダーの親として文献上に出てくる。あくまでも「四季成」という品種名のようである。詳細不明",
+      "sources": "",
+      "db_registration_date": "2026/12/28",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "00_16_2",
+      "label": "00_16_2",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "00_25_1",
       "label": "00_25_1",
       "year": "",
@@ -11989,8 +12289,32 @@
   },
   {
     "data": {
-      "id": "11268_01",
-      "label": "11268_01",
+      "id": "86_061_tudnew_father",
+      "label": "86_061_tudnew_father",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "86_184_cartuno_mother",
+      "label": "86_184_cartuno_mother",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "86_189_cartres_father",
+      "label": "86_189_cartres_father",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -12003,6 +12327,30 @@
     "data": {
       "id": "93_123_06",
       "label": "93_123_06",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "97_77_1",
+      "label": "97_77_1",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "99_33_2",
+      "label": "99_33_2",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -12277,6 +12625,42 @@
   },
   {
     "data": {
+      "id": "EM1267_ken muir_father",
+      "label": "EM1267_ken muir_father",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "EM1326_EM1696_mother",
+      "label": "EM1326_EM1696_mother",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "EM606_EM1033_father",
+      "label": "EM606_EM1033_father",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "F. virginiana glauca (wild, Utah)",
       "label": "F. virginiana glauca (wild, Utah)",
       "year": "",
@@ -12351,6 +12735,18 @@
     "data": {
       "id": "FL 73_2006",
       "label": "FL 73_2006",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "ITA80-52-1",
+      "label": "ITA80-52-1",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -12505,18 +12901,6 @@
   },
   {
     "data": {
-      "id": "Se11_11",
-      "label": "Se11_11",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "TD-8(CC-6 O.P.) frith O.P.)",
       "label": "TD-8(CC-6 O.P.) frith O.P.)",
       "year": "",
@@ -12565,8 +12949,32 @@
   },
   {
     "data": {
+      "id": "alice",
+      "label": "alice",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "allstar",
       "label": "allstar",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "aptos",
+      "label": "aptos",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -12663,18 +13071,6 @@
     "data": {
       "id": "elan",
       "label": "elan",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "elsanta",
-      "label": "elsanta",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -12795,6 +13191,18 @@
     "data": {
       "id": "geneva",
       "label": "geneva",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "gorrela",
+      "label": "gorrela",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -12963,6 +13371,18 @@
     "data": {
       "id": "miner",
       "label": "miner",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "myoho",
+      "label": "myoho",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13225,18 +13645,6 @@
   },
   {
     "data": {
-      "id": "tochigi24go",
-      "label": "tochigi24go",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "toro",
       "label": "toro",
       "year": "",
@@ -13261,7 +13669,31 @@
   },
   {
     "data": {
+      "id": "unknown_father__00_16_2_tochigisozai2go_mother",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_father__03042_08",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__11268_01",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -13621,30 +14053,6 @@
   },
   {
     "data": {
-      "id": "unknown_father__EM1033_elegance_father",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_father__EM834_elegance_mother",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_father__FL 83_1452",
       "label": "不明",
       "year": "",
@@ -13766,18 +14174,6 @@
   {
     "data": {
       "id": "unknown_father__aiberry",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_father__akika",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14161,18 +14557,6 @@
   },
   {
     "data": {
-      "id": "unknown_father__himeiku",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_father__hoffman",
       "label": "不明",
       "year": "",
@@ -14449,31 +14833,7 @@
   },
   {
     "data": {
-      "id": "unknown_father__kurume55go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_father__kurumesokusei3go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_father__kyokuho",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14534,18 +14894,6 @@
   {
     "data": {
       "id": "unknown_father__martondam",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_father__meiho",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14630,42 +14978,6 @@
   {
     "data": {
       "id": "unknown_father__morioka20go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_father__morioka26go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_father__morioka30go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_father__natsujiro",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14857,6 +15169,18 @@
   },
   {
     "data": {
+      "id": "unknown_father__shikinari",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_father__shizuoka4go",
       "label": "不明",
       "year": "",
@@ -14870,18 +15194,6 @@
   {
     "data": {
       "id": "unknown_father__surprise des halles",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_father__syuko",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14917,18 +15229,6 @@
   },
   {
     "data": {
-      "id": "unknown_father__tochigi21go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_father__tochigi26go",
       "label": "不明",
       "year": "",
@@ -14941,31 +15241,7 @@
   },
   {
     "data": {
-      "id": "unknown_father__tochigisozai2go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_father__uberreich",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_father__uzushio",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15049,7 +15325,31 @@
   },
   {
     "data": {
+      "id": "unknown_mother__00_16_2_tochigisozai2go_mother",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_mother__03042_08",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__11268_01",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15397,30 +15697,6 @@
   },
   {
     "data": {
-      "id": "unknown_mother__EM1033_elegance_father",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_mother__EM834_elegance_mother",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_mother__Florida 69_266",
       "label": "不明",
       "year": "",
@@ -15518,18 +15794,6 @@
   {
     "data": {
       "id": "unknown_mother__aiberry",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_mother__akika",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15829,30 +16093,6 @@
   },
   {
     "data": {
-      "id": "unknown_mother__himeiku",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_mother__hogyoku",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_mother__hoko_oishikinari1go_father",
       "label": "不明",
       "year": "",
@@ -16045,18 +16285,6 @@
   },
   {
     "data": {
-      "id": "unknown_mother__kurume55go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_mother__kurumesokusei3go",
       "label": "不明",
       "year": "",
@@ -16070,18 +16298,6 @@
   {
     "data": {
       "id": "unknown_mother__kuwanshie",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_mother__kyokuho",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -16118,18 +16334,6 @@
   {
     "data": {
       "id": "unknown_mother__martondam",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_mother__meiho",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -16202,42 +16406,6 @@
   {
     "data": {
       "id": "unknown_mother__morioka20go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_mother__morioka26go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_mother__morioka30go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_mother__natsujiro",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -16345,6 +16513,18 @@
   },
   {
     "data": {
+      "id": "unknown_mother__shikinari",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_mother__shizuoka4go",
       "label": "不明",
       "year": "",
@@ -16358,18 +16538,6 @@
   {
     "data": {
       "id": "unknown_mother__surprise des halles",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_mother__syuko",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -16405,18 +16573,6 @@
   },
   {
     "data": {
-      "id": "unknown_mother__tochigi21go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_mother__tochigi26go",
       "label": "不明",
       "year": "",
@@ -16429,31 +16585,7 @@
   },
   {
     "data": {
-      "id": "unknown_mother__tochigisozai2go",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_mother__uberreich",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "unknown_mother__uzushio",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -18889,18 +19021,34 @@
   },
   {
     "data": {
-      "source": "unknown_mother__akika",
-      "target": "akika",
+      "source": "hottawanda",
+      "target": "syuka",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://dl.ndl.go.jp/pid/2355478/1/42"
     }
   },
   {
     "data": {
-      "source": "unknown_father__akika",
-      "target": "akika",
+      "source": "benizuru",
+      "target": "syuka",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://dl.ndl.go.jp/pid/2355478/1/42"
+    }
+  },
+  {
+    "data": {
+      "source": "fukuba",
+      "target": "hottawanda",
+      "role": "mother",
+      "source_id": "https://agriknowledge.affrc.go.jp/RN/2010401651.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "shikinari",
+      "target": "hottawanda",
+      "role": "father",
+      "source_id": "https://agriknowledge.affrc.go.jp/RN/2010401651.pdf"
     }
   },
   {
@@ -21673,18 +21821,50 @@
   },
   {
     "data": {
-      "source": "unknown_mother__himeiku",
-      "target": "himeiku",
+      "source": "hogyoku_hokowase_himesodachi_mother",
+      "target": "himesodachi",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/54"
     }
   },
   {
     "data": {
-      "source": "unknown_father__himeiku",
-      "target": "himeiku",
+      "source": "harunoka_hokowase_himesodachi_father",
+      "target": "himesodachi",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/54"
+    }
+  },
+  {
+    "data": {
+      "source": "hogyoku",
+      "target": "hogyoku_hokowase_himesodachi_mother",
+      "role": "mother",
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/54"
+    }
+  },
+  {
+    "data": {
+      "source": "hokowase",
+      "target": "hogyoku_hokowase_himesodachi_mother",
+      "role": "father",
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/54"
+    }
+  },
+  {
+    "data": {
+      "source": "harunoka",
+      "target": "harunoka_hokowase_himesodachi_father",
+      "role": "mother",
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/54"
+    }
+  },
+  {
+    "data": {
+      "source": "hokowase",
+      "target": "harunoka_hokowase_himesodachi_father",
+      "role": "father",
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/54"
     }
   },
   {
@@ -21769,10 +21949,10 @@
   },
   {
     "data": {
-      "source": "unknown_mother__hogyoku",
+      "source": "fukuba",
       "target": "hogyoku",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://www.pref.tokushima.lg.jp/file/attachment/842895.pdf#page=2"
     }
   },
   {
@@ -21780,7 +21960,7 @@
       "source": "unknown_father__hogyoku",
       "target": "hogyoku",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://www.pref.tokushima.lg.jp/file/attachment/842895.pdf#page=2"
     }
   },
   {
@@ -22700,15 +22880,15 @@
       "source": "hokowase",
       "target": "kofuku",
       "role": "mother",
-      "source_id": "登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=204&LANGUAGE=Japanese)"
+      "source_id": "登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=204&LANGUAGE=Japanese)\nhttps://dl.ndl.go.jp/pid/12640401/1/55には、「Mertondaun」と綴ってあるが、Merton Dawnであるとして記録する。読みは「こうふく」"
     }
   },
   {
     "data": {
-      "source": "martondam",
+      "source": "merton dawn",
       "target": "kofuku",
       "role": "father",
-      "source_id": "登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=204&LANGUAGE=Japanese)"
+      "source_id": "登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=204&LANGUAGE=Japanese)\nhttps://dl.ndl.go.jp/pid/12640401/1/55には、「Mertondaun」と綴ってあるが、Merton Dawnであるとして記録する。読みは「こうふく」"
     }
   },
   {
@@ -22761,7 +22941,7 @@
   },
   {
     "data": {
-      "source": "akika",
+      "source": "syuka",
       "target": "koju",
       "role": "mother",
       "source_id": "佐藤(1986; https://www.pref.kanagawa.jp/documents/27386/532051.pdf)"
@@ -22985,18 +23165,50 @@
   },
   {
     "data": {
-      "source": "unknown_mother__kurume55go",
+      "source": "sachinoka",
       "target": "kurume55go",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
     }
   },
   {
     "data": {
-      "source": "unknown_father__kurume55go",
+      "source": "toyonoka_terunoka_kurume55go_father",
       "target": "kurume55go",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "toyonoka",
+      "target": "toyonoka_terunoka_kurume55go_father",
+      "role": "mother",
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "terunoka",
+      "target": "toyonoka_terunoka_kurume55go_father",
+      "role": "father",
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "satsumaotome",
+      "target": "kurume59go",
+      "role": "mother",
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "ichigochukanbohonno1go",
+      "target": "kurume59go",
+      "role": "father",
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
     }
   },
   {
@@ -23081,18 +23293,34 @@
   },
   {
     "data": {
-      "source": "unknown_mother__kyokuho",
+      "source": "kurume103go",
       "target": "kyokuho",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/55"
     }
   },
   {
     "data": {
-      "source": "unknown_father__kyokuho",
+      "source": "hokowase",
       "target": "kyokuho",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/55"
+    }
+  },
+  {
+    "data": {
+      "source": "hogyoku",
+      "target": "surugaace",
+      "role": "mother",
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/55"
+    }
+  },
+  {
+    "data": {
+      "source": "kyokuho",
+      "target": "surugaace",
+      "role": "father",
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/55"
     }
   },
   {
@@ -23433,18 +23661,18 @@
   },
   {
     "data": {
-      "source": "unknown_mother__meiho",
+      "source": "harunoka",
       "target": "meiho",
       "role": "mother",
-      "source_id": "大森ら(1978; https://agriknowledge.affrc.go.jp/RN/2010182887)"
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/55"
     }
   },
   {
     "data": {
-      "source": "unknown_father__meiho",
+      "source": "myoho",
       "target": "meiho",
       "role": "father",
-      "source_id": "大森ら(1978; https://agriknowledge.affrc.go.jp/RN/2010182887)"
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/55"
     }
   },
   {
@@ -23721,7 +23949,7 @@
   },
   {
     "data": {
-      "source": "himeiku",
+      "source": "himesodachi",
       "target": "miyoshi",
       "role": "mother",
       "source_id": "川下(1988; https://agriknowledge.affrc.go.jp/RN/2010400184)"
@@ -23865,18 +24093,18 @@
   },
   {
     "data": {
-      "source": "unknown_mother__morioka26go",
+      "source": "aptos",
       "target": "morioka26go",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://www.jstage.jst.go.jp/article/jsbbs/70/2/70_19116/_pdf/-char/en"
     }
   },
   {
     "data": {
-      "source": "unknown_father__morioka26go",
+      "source": "morioka16go",
       "target": "morioka26go",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://www.jstage.jst.go.jp/article/jsbbs/70/2/70_19116/_pdf/-char/en"
     }
   },
   {
@@ -23897,18 +24125,34 @@
   },
   {
     "data": {
-      "source": "unknown_mother__morioka30go",
+      "source": "chandler",
       "target": "morioka30go",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://www.affrc.maff.go.jp/docs/research_result/norin_number/pdf/h25_straw_berry_23.pdf?utm_source=chatgpt.com#page=1"
     }
   },
   {
     "data": {
-      "source": "unknown_father__morioka30go",
+      "source": "9300e_morioka30go_father",
       "target": "morioka30go",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://www.affrc.maff.go.jp/docs/research_result/norin_number/pdf/h25_straw_berry_23.pdf?utm_source=chatgpt.com#page=1"
+    }
+  },
+  {
+    "data": {
+      "source": "selva",
+      "target": "9300e_morioka30go_father",
+      "role": "mother",
+      "source_id": "https://www.affrc.maff.go.jp/docs/research_result/norin_number/pdf/h25_straw_berry_23.pdf?utm_source=chatgpt.com#page=1"
+    }
+  },
+  {
+    "data": {
+      "source": "berurouge",
+      "target": "9300e_morioka30go_father",
+      "role": "father",
+      "source_id": "https://www.affrc.maff.go.jp/docs/research_result/norin_number/pdf/h25_straw_berry_23.pdf?utm_source=chatgpt.com#page=1"
     }
   },
   {
@@ -24073,18 +24317,34 @@
   },
   {
     "data": {
-      "source": "unknown_mother__natsujiro",
+      "source": "7ko15_57",
       "target": "natsujiro",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://www.hro.or.jp/upload/22894/vegi2.pdf?#page=15"
     }
   },
   {
     "data": {
-      "source": "unknown_father__natsujiro",
+      "source": "HS_138",
       "target": "natsujiro",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://www.hro.or.jp/upload/22894/vegi2.pdf?#page=15"
+    }
+  },
+  {
+    "data": {
+      "source": "toyonoka",
+      "target": "7ko15_57",
+      "role": "mother",
+      "source_id": "https://www.hro.or.jp/upload/15469/41all.pdf#page=88"
+    }
+  },
+  {
+    "data": {
+      "source": "kitaekubo",
+      "target": "7ko15_57",
+      "role": "father",
+      "source_id": "https://www.hro.or.jp/upload/15469/41all.pdf#page=88"
     }
   },
   {
@@ -26121,18 +26381,18 @@
   },
   {
     "data": {
-      "source": "unknown_mother__syuko",
+      "source": "shizutakara",
       "target": "syuko",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://dl.ndl.go.jp/pid/2355259/1/20"
     }
   },
   {
     "data": {
-      "source": "unknown_father__syuko",
+      "source": "haruyoi",
       "target": "syuko",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://dl.ndl.go.jp/pid/2355259/1/20"
     }
   },
   {
@@ -26313,7 +26573,7 @@
   },
   {
     "data": {
-      "source": "unknown_mother__tochigi21go",
+      "source": "99_33_2",
       "target": "tochigi21go",
       "role": "mother",
       "source_id": ""
@@ -26321,8 +26581,40 @@
   },
   {
     "data": {
-      "source": "unknown_father__tochigi21go",
+      "source": "akihime",
       "target": "tochigi21go",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "97_77_1",
+      "target": "tochigi24go",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "tonehoppe",
+      "target": "tochigi24go",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "tochigi24go",
+      "target": "tochigi25go",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "00_25_1",
+      "target": "tochigi25go",
       "role": "father",
       "source_id": ""
     }
@@ -26409,18 +26701,50 @@
   },
   {
     "data": {
-      "source": "unknown_mother__tochigisozai2go",
+      "source": "00_16_2",
       "target": "tochigisozai2go",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
     }
   },
   {
     "data": {
-      "source": "unknown_father__tochigisozai2go",
+      "source": "kurume58go",
       "target": "tochigisozai2go",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__00_16_2_tochigisozai2go_mother",
+      "target": "00_16_2_tochigisozai2go_mother",
+      "role": "mother",
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__00_16_2_tochigisozai2go_mother",
+      "target": "00_16_2_tochigisozai2go_mother",
+      "role": "father",
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "hatsukuni",
+      "target": "kurume58go",
+      "role": "mother",
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "terunoka",
+      "target": "kurume58go",
+      "role": "father",
+      "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
     }
   },
   {
@@ -27129,18 +27453,18 @@
   },
   {
     "data": {
-      "source": "unknown_mother__uzushio",
+      "source": "hogyoku",
       "target": "uzushio",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://www.pref.tokushima.lg.jp/file/attachment/842904.pdf#page=11"
     }
   },
   {
     "data": {
-      "source": "unknown_father__uzushio",
+      "source": "harunoka",
       "target": "uzushio",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://www.pref.tokushima.lg.jp/file/attachment/842904.pdf#page=11"
     }
   },
   {
@@ -29257,34 +29581,66 @@
   },
   {
     "data": {
-      "source": "unknown_mother__EM834_elegance_mother",
+      "source": "honeoye",
       "target": "EM834_elegance_mother",
       "role": "mother",
-      "source_id": "https://www.actahort.org/books/1049/1049_33.htm"
+      "source_id": "https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23"
     }
   },
   {
     "data": {
-      "source": "unknown_father__EM834_elegance_mother",
+      "source": "ITA80-52-1",
       "target": "EM834_elegance_mother",
       "role": "father",
-      "source_id": "https://www.actahort.org/books/1049/1049_33.htm"
+      "source_id": "https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23"
     }
   },
   {
     "data": {
-      "source": "unknown_mother__EM1033_elegance_father",
+      "source": "alice",
       "target": "EM1033_elegance_father",
       "role": "mother",
-      "source_id": "https://www.actahort.org/books/1049/1049_34.htm"
+      "source_id": "https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23"
     }
   },
   {
     "data": {
-      "source": "unknown_father__EM1033_elegance_father",
+      "source": "EM606_EM1033_father",
       "target": "EM1033_elegance_father",
       "role": "father",
-      "source_id": "https://www.actahort.org/books/1049/1049_34.htm"
+      "source_id": "https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23"
+    }
+  },
+  {
+    "data": {
+      "source": "EM834_elegance_mother",
+      "target": "ken muir",
+      "role": "mother",
+      "source_id": "https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "EM1267_ken muir_father",
+      "target": "ken muir",
+      "role": "father",
+      "source_id": "https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "EM1326_EM1696_mother",
+      "target": "EM1696",
+      "role": "mother",
+      "source_id": "https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "EM1033_elegance_father",
+      "target": "EM1696",
+      "role": "father",
+      "source_id": "https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf"
     }
   },
   {
@@ -32549,6 +32905,166 @@
       "target": "hood",
       "role": "father",
       "source_id": "https://oregon-strawberries.org/wp-content/uploads/2018/04/hood-variety-release.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "albion",
+      "target": "Se11_11",
+      "role": "mother",
+      "source_id": "https://jataff.or.jp/books/order/journal/yousi/JATAFFj1301/JATAFFj1301-06.pdf?utm_source=chatgpt.com"
+    }
+  },
+  {
+    "data": {
+      "source": "albion",
+      "target": "Se11_11",
+      "role": "father",
+      "source_id": "https://jataff.or.jp/books/order/journal/yousi/JATAFFj1301/JATAFFj1301-06.pdf?utm_source=chatgpt.com"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__11268_01",
+      "target": "11268_01",
+      "role": "mother",
+      "source_id": "https://jataff.or.jp/books/order/journal/yousi/JATAFFj1301/JATAFFj1301-06.pdf?utm_source=chatgpt.com"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__11268_01",
+      "target": "11268_01",
+      "role": "father",
+      "source_id": "https://jataff.or.jp/books/order/journal/yousi/JATAFFj1301/JATAFFj1301-06.pdf?utm_source=chatgpt.com"
+    }
+  },
+  {
+    "data": {
+      "source": "85_20_arena_mother",
+      "target": "tudnew",
+      "role": "mother",
+      "source_id": "https://patents.google.com/patent/USPP10960P/en"
+    }
+  },
+  {
+    "data": {
+      "source": "86_061_tudnew_father",
+      "target": "tudnew",
+      "role": "father",
+      "source_id": "https://patents.google.com/patent/USPP10960P/en"
+    }
+  },
+  {
+    "data": {
+      "source": "86_175_arena_father",
+      "target": "cartres",
+      "role": "mother",
+      "source_id": "https://patents.justia.com/patent/PP8622"
+    }
+  },
+  {
+    "data": {
+      "source": "86_189_cartres_father",
+      "target": "cartres",
+      "role": "father",
+      "source_id": "https://patents.justia.com/patent/PP8622"
+    }
+  },
+  {
+    "data": {
+      "source": "86_184_cartuno_mother",
+      "target": "cartuno",
+      "role": "mother",
+      "source_id": "https://patents.justia.com/patent/PP8623"
+    }
+  },
+  {
+    "data": {
+      "source": "86_175_arena_father",
+      "target": "cartuno",
+      "role": "father",
+      "source_id": "https://patents.justia.com/patent/PP8623"
+    }
+  },
+  {
+    "data": {
+      "source": "holiday",
+      "target": "elsanta",
+      "role": "mother",
+      "source_id": "https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23"
+    }
+  },
+  {
+    "data": {
+      "source": "gorrela",
+      "target": "elsanta",
+      "role": "father",
+      "source_id": "https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23"
+    }
+  },
+  {
+    "data": {
+      "source": "allstar",
+      "target": "eros",
+      "role": "mother",
+      "source_id": "https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23"
+    }
+  },
+  {
+    "data": {
+      "source": "elsanta",
+      "target": "eros",
+      "role": "father",
+      "source_id": "https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23"
+    }
+  },
+  {
+    "data": {
+      "source": "kurume103go",
+      "target": "omuraaka",
+      "role": "mother",
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/54"
+    }
+  },
+  {
+    "data": {
+      "source": "oishishikinari2go",
+      "target": "omuraaka",
+      "role": "father",
+      "source_id": "https://dl.ndl.go.jp/pid/12640401/1/54"
+    }
+  },
+  {
+    "data": {
+      "source": "kitaekubo",
+      "target": "kitanosachi",
+      "role": "mother",
+      "source_id": "https://www.hro.or.jp/upload/15469/41all.pdf#page=88"
+    }
+  },
+  {
+    "data": {
+      "source": "sachinoka",
+      "target": "kitanosachi",
+      "role": "father",
+      "source_id": "https://www.hro.or.jp/upload/15469/41all.pdf#page=88"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__shikinari",
+      "target": "shikinari",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__shikinari",
+      "target": "shikinari",
+      "role": "father",
+      "source_id": ""
     }
   }
 ]

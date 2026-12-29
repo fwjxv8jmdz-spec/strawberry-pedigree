@@ -145,7 +145,7 @@ akihime_nyoho,章姫×女峰,,,,,2025/12/30,False
 syuka,秋香,,,読みは「しゅうか」,,2025/12/30,False
 hottawanda,堀田ワンダー,,,,,2026/12/28,False
 albion,Albion(UC Albion),2006,"University of California, University of California San Diego UCSD",,https://patents.google.com/patent/USPP16228P3/en,2026/1/1,False
-albriton,Albriton,,,,,2025/12/30,False
+albritton,Albritton,,,,,2025/12/30,False
 amaekubo,あまえくぼ,2024,国立研究開発法人農業・食品産業技術総合研究機構,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=30603&LANGUAGE=Japanese,2025/12/29,False
 amaotome,あまおとめ,2009,愛媛県,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=17391&LANGUAGE=Japanese,2025/12/25,False
 amaterasu,アマテラス,2002,星野光輝(福岡県),,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=10245&LANGUAGE=Japanese,2025/12/31,False
@@ -172,7 +172,7 @@ berumare,ベルマーレ,1996,株式会社トーホク(栃木県),母本は輸�
 berurouge,ベルルージュ,,,"別名: 農林17号, 盛岡23号(https://agriknowledge.affrc.go.jp/RN/4010001322)",,2025/12/26,False
 blakemore,Blakemore,,,,,2025/12/30,False
 brightmore,Brightmore,,,,,2025/12/30,False
-brighton,Brighton,,,,,2025/12/27,False
+brighton,Brighton,,,父母が逆の報告もあり（https://www.vitis-vea.de/volltext/W0%2026%202320.pdf）,,2025/12/27,False
 Cal. 103.22,Cal. 103.22,,,,,2025/12/30,False
 Cal. 143.32,Cal. 143.32,,,,,2025/12/25,False
 Cal. 144.2,Cal. 144.2,,,,,2025/12/30,False
@@ -424,7 +424,6 @@ lulu,Lulu,,,,,2025/12/30,False
 marihime,まりひめ,2010,和歌山県,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=19473&LANGUAGE=Japanese,2025/12/28,False
 marion bell,Marion Bell,,,,,2025/12/30,False
 marshall,Marshall,,,"片親はBubachまたはPresident Wilderではないかという意見がある。偶発実生との意見もある。1890年に生じ, 1893年に発表。",,2025/12/30,False
-martondam,マートンダム,,,情報を募集しています。,Merton Dawnという品種が存在するようであるが、これと同一であるかは不明。,2025/12/30,False
 massey,Massey,,,,,2025/12/30,False
 Md_US_1972,Md_US_1972,,,,,2025/12/30,False
 Md_US_683,Md_US_683,,,,,2025/12/30,False
@@ -806,7 +805,9 @@ elegance,Elegance,,,,,2026/4/11,False
 EM834_elegance_mother,EM834,,,,,2026/4/11,False
 EM1033_elegance_father,EM1033,,,,,2026/4/11,False
 ken muir,Ken Muir,,,,,2026/12/27,False
+EM1267_ken muir_father,EM1267,,,,,2026/12/29,False
 EM1696,EM1696,,,,,2026/12/27,False
+EM1326_EM1696_mother,EM1326,,,,,2026/12/29,False
 vibrant,Vibrant,,,,,2026/4/11,False
 SDBL101,SDBL101,,,イタリアに由来するが系統は不明。,,2026/4/11,False
 EM881_vibrant_father,EM881,,,,,2026/4/11,False
@@ -1017,16 +1018,40 @@ Se11_11,Se11_11,,,,,2026/12/27,False
 tudnew,Tudnew,1999,,,USPP10960P(https://patents.google.com/patent/USPP10960P),2026/12/27,False
 cartres,Cartres,1992,,,PP8622(https://patents.justia.com/patent/PP8622),2026/12/27,False
 cartuno,Cartuno,1992,,,https://patents.justia.com/patent/PP8623,2026/12/27,False
+86_061_tudnew_father,86_061,,,,,2026/12/29,False
+86_184_cartuno_mother,86_184,,,,,2026/12/29,False
+86_175_arena_father,86_175,,,,,2026/12/29,False
 elsanta,Elsanta,,,,,2026/12/27,False
 eros,Eros,,,,,2026/12/27,False
 omuraaka,大村朱,,,読みは「おおむらあか」,,2026/12/28,False
 kitanosachi,きたのさち,,,,,2026/12/28,False
 shikinari,四季成,,,堀田ワンダーの親として文献上に出てくる。あくまでも「四季成」という品種名のようである。詳細不明,,2026/12/28,False
-00_16_2,00_16_2,,,placeholder (parent not yet registered in master),,,True
+aac dynamik,AAC Dynamik,,,,,2026/12/29,False
+FIN005_50,FIN005_50,,,,,2026/12/29,False
+red rio,Red Rio,,,,,2026/12/29,False
+red merlin,Red Merlin,,,,,2026/12/29,False
+Sweet Charlie,sweet charlie,,,,,2026/12/29,False
+Dorit,dorit,,,,,2026/12/29,False
+dover A,Dover A,,,Doverと同一であるかは不明,,2026/12/29,False
+nurit,Nurit,,,,,2026/12/29,False
+aptos,Aptos,,,,,2026/12/29,False
+Cal. 65.63_601,Cal. 65.63_601,,,,,2026/12/29,False
+elvira,Elvira,,,,,2026/12/29,False
+vola,Vola,,,,,2026/12/29,False
+hecker,Hecker,,,,,2026/12/29,False
+Cal. 66.96_101,Cal. 66.96_101,,,子房親は「self」という表記がされており、何の自殖であるかが不明である。,,2026/12/29,False
+northland,Northland,,,,,2026/12/29,False
+burgundy,Burgundy,,,同名の品種が存在し、混同のため親不明とする。,,2026/12/29,False
+scott,Scott,,,,,2026/12/29,False
+vista,Vista,,,,,2026/12/29,False
+tago,Tago,,,,,2026/12/29,False
+bowa,Bowa,,,,,2026/12/29,False
+glasa,Glasa,,,,,2026/12/29,False
+empire,Empire,,,,,2026/12/29,False
+sunrise,Sunrise,,,,,2026/12/29,False
+stelemaster,Stelemaster,,,,,,False
 00_25_1,00_25_1,,,placeholder (parent not yet registered in master),,,True
 08a05_07,08a05_07,,,placeholder (parent not yet registered in master),,,True
-86_061_tudnew_father,86_061_tudnew_father,,,placeholder (parent not yet registered in master),,,True
-86_184_cartuno_mother,86_184_cartuno_mother,,,placeholder (parent not yet registered in master),,,True
 86_189_cartres_father,86_189_cartres_father,,,placeholder (parent not yet registered in master),,,True
 93_123_06,93_123_06,,,placeholder (parent not yet registered in master),,,True
 97_77_1,97_77_1,,,placeholder (parent not yet registered in master),,,True
@@ -1053,8 +1078,6 @@ Cal. BH 14(mixed crosses),Cal. BH 14(mixed crosses),,,placeholder (parent not ye
 Cal. X5.218_605,Cal. X5.218_605,,,placeholder (parent not yet registered in master),,,True
 Cape Mendocino beach strawberry,Cape Mendocino beach strawberry,,,placeholder (parent not yet registered in master),,,True
 DNBL205,DNBL205,,,placeholder (parent not yet registered in master),,,True
-EM1267_ken muir_father,EM1267_ken muir_father,,,placeholder (parent not yet registered in master),,,True
-EM1326_EM1696_mother,EM1326_EM1696_mother,,,placeholder (parent not yet registered in master),,,True
 EM606_EM1033_father,EM606_EM1033_father,,,placeholder (parent not yet registered in master),,,True
 "F. virginiana glauca (wild, Utah)","F. virginiana glauca (wild, Utah)",,,placeholder (parent not yet registered in master),,,True
 F2 of U.S.D.A.253,F2 of U.S.D.A.253,,,placeholder (parent not yet registered in master),,,True
@@ -1070,6 +1093,7 @@ MDUS 2101,MDUS 2101,,,placeholder (parent not yet registered in master),,,True
 MDUS 2712,MDUS 2712,,,placeholder (parent not yet registered in master),,,True
 MDUS 2787,MDUS 2787,,,placeholder (parent not yet registered in master),,,True
 MDUS 3184,MDUS 3184,,,placeholder (parent not yet registered in master),,,True
+Md 683,Md 683,,,placeholder (parent not yet registered in master),,,True
 N.Y. 1221,N.Y. 1221,,,placeholder (parent not yet registered in master),,,True
 ORUS 1077_47,ORUS 1077_47,,,placeholder (parent not yet registered in master),,,True
 ORUS 2315,ORUS 2315,,,placeholder (parent not yet registered in master),,,True
@@ -1077,21 +1101,22 @@ ORUS 2414,ORUS 2414,,,placeholder (parent not yet registered in master),,,True
 ORUS 2853,ORUS 2853,,,placeholder (parent not yet registered in master),,,True
 ORUS 3746,ORUS 3746,,,placeholder (parent not yet registered in master),,,True
 TD-8(CC-6 O.P.) frith O.P.),TD-8(CC-6 O.P.) frith O.P.),,,placeholder (parent not yet registered in master),,,True
+US 4152,US 4152,,,placeholder (parent not yet registered in master),,,True
 US_OR 18,US_OR 18,,,placeholder (parent not yet registered in master),,,True
 WSU 1945,WSU 1945,,,placeholder (parent not yet registered in master),,,True
-albritton,albritton,,,placeholder (parent not yet registered in master),,,True
+Zb. 53. 116,Zb. 53. 116,,,placeholder (parent not yet registered in master),,,True
 alice,alice,,,placeholder (parent not yet registered in master),,,True
 allstar,allstar,,,placeholder (parent not yet registered in master),,,True
-aptos,aptos,,,placeholder (parent not yet registered in master),,,True
 arking,arking,,,placeholder (parent not yet registered in master),,,True
 black prince,black prince,,,placeholder (parent not yet registered in master),,,True
 brazos,brazos,,,placeholder (parent not yet registered in master),,,True
 cambridge vigour,cambridge vigour,,,placeholder (parent not yet registered in master),,,True
 canall,canall,,,placeholder (parent not yet registered in master),,,True
 chilean,chilean,,,placeholder (parent not yet registered in master),,,True
+dorit,dorit,,,placeholder (parent not yet registered in master),,,True
+dresden,dresden,,,placeholder (parent not yet registered in master),,,True
 earlinglow,earlinglow,,,placeholder (parent not yet registered in master),,,True
 elan,elan,,,placeholder (parent not yet registered in master),,,True
-elvira,elvira,,,placeholder (parent not yet registered in master),,,True
 ettersburg,ettersburg,,,placeholder (parent not yet registered in master),,,True
 festivalnaya,festivalnaya,,,placeholder (parent not yet registered in master),,,True
 festivalnaya romashka,festivalnaya romashka,,,placeholder (parent not yet registered in master),,,True
@@ -1116,7 +1141,6 @@ louise,louise,,,placeholder (parent not yet registered in master),,,True
 lucida,lucida,,,placeholder (parent not yet registered in master),,,True
 merrimack,merrimack,,,placeholder (parent not yet registered in master),,,True
 miner,miner,,,placeholder (parent not yet registered in master),,,True
-myoho,myoho,,,placeholder (parent not yet registered in master),,,True
 ogallala,ogallala,,,placeholder (parent not yet registered in master),,,True
 oishishikinari2go,oishishikinari2go,,,placeholder (parent not yet registered in master),,,True
 palmyre,palmyre,,,placeholder (parent not yet registered in master),,,True
@@ -1135,7 +1159,7 @@ salinas,salinas,,,placeholder (parent not yet registered in master),,,True
 scotland BK_46,scotland BK_46,,,placeholder (parent not yet registered in master),,,True
 spotlight,spotlight,,,placeholder (parent not yet registered in master),,,True
 sunangel,sunangel,,,placeholder (parent not yet registered in master),,,True
-sunrise,sunrise,,,placeholder (parent not yet registered in master),,,True
+sweet charlie,sweet charlie,,,placeholder (parent not yet registered in master),,,True
 syurpriz olimpiade,syurpriz olimpiade,,,placeholder (parent not yet registered in master),,,True
 tamella,tamella,,,placeholder (parent not yet registered in master),,,True
 toro,toro,,,placeholder (parent not yet registered in master),,,True
@@ -1150,8 +1174,10 @@ unknown_father__3rd gen. from sharp._parry,不明,,,placeholder (unknown parent)
 unknown_father__85.24_1_lincoln_father,不明,,,placeholder (unknown parent),,,True
 unknown_father__85_20_arena_mother,不明,,,placeholder (unknown parent),,,True
 unknown_father__86_037_aires_mother,不明,,,placeholder (unknown parent),,,True
+unknown_father__86_061_tudnew_father,不明,,,placeholder (unknown parent),,,True
 unknown_father__86_096_aires_father,不明,,,placeholder (unknown parent),,,True
 unknown_father__86_175_arena_father,不明,,,placeholder (unknown parent),,,True
+unknown_father__86_184_cartuno_mother,不明,,,placeholder (unknown parent),,,True
 unknown_father__8821_11,不明,,,placeholder (unknown parent),,,True
 unknown_father__88_011_30_alinta_mother,不明,,,placeholder (unknown parent),,,True
 unknown_father__88_011_30_nonda_mother,不明,,,placeholder (unknown parent),,,True
@@ -1172,6 +1198,9 @@ unknown_father__Cal. 39.117_4,不明,,,placeholder (unknown parent),,,True
 unknown_father__Cal. 39.82_19,不明,,,placeholder (unknown parent),,,True
 unknown_father__Cal. 46.5_1,不明,,,placeholder (unknown parent),,,True
 unknown_father__D8_4_A65_mother,不明,,,placeholder (unknown parent),,,True
+unknown_father__EM1267_ken muir_father,不明,,,placeholder (unknown parent),,,True
+unknown_father__EM1326_EM1696_mother,不明,,,placeholder (unknown parent),,,True
+unknown_father__FIN005_50,不明,,,placeholder (unknown parent),,,True
 unknown_father__FL 83_1452,不明,,,placeholder (unknown parent),,,True
 unknown_father__FL 84_3163,不明,,,placeholder (unknown parent),,,True
 unknown_father__Florida 69_266,不明,,,placeholder (unknown parent),,,True
@@ -1189,9 +1218,10 @@ unknown_father__avant tout,不明,,,placeholder (unknown parent),,,True
 unknown_father__banner,不明,,,placeholder (unknown parent),,,True
 unknown_father__belmont,不明,,,placeholder (unknown parent),,,True
 unknown_father__benitaki,不明,,,placeholder (unknown parent),,,True
-unknown_father__bogota,不明,,,placeholder (unknown parent),,,True
+unknown_father__bowa,不明,,,placeholder (unknown parent),,,True
 unknown_father__british queen,不明,,,placeholder (unknown parent),,,True
 unknown_father__bubach,不明,,,placeholder (unknown parent),,,True
+unknown_father__burgundy,不明,,,placeholder (unknown parent),,,True
 unknown_father__capt. jack,不明,,,placeholder (unknown parent),,,True
 unknown_father__chesapeake,不明,,,placeholder (unknown parent),,,True
 unknown_father__clark,不明,,,placeholder (unknown parent),,,True
@@ -1199,6 +1229,7 @@ unknown_father__clyde,不明,,,placeholder (unknown parent),,,True
 unknown_father__comte de paris,不明,,,placeholder (unknown parent),,,True
 unknown_father__crimson monarch,不明,,,placeholder (unknown parent),,,True
 unknown_father__cumberland triumph,不明,,,placeholder (unknown parent),,,True
+unknown_father__dover A,不明,,,placeholder (unknown parent),,,True
 unknown_father__etter_seedling,不明,,,placeholder (unknown parent),,,True
 unknown_father__f. chiloensis_US_OR 828_mother,不明,,,placeholder (unknown parent),,,True
 unknown_father__f. chiloensis_ettersburg 20_father,不明,,,placeholder (unknown parent),,,True
@@ -1242,7 +1273,6 @@ unknown_father__madame lebreton,不明,,,placeholder (unknown parent),,,True
 unknown_father__markee,不明,,,placeholder (unknown parent),,,True
 unknown_father__marmolada,不明,,,placeholder (unknown parent),,,True
 unknown_father__marshall,不明,,,placeholder (unknown parent),,,True
-unknown_father__martondam,不明,,,placeholder (unknown parent),,,True
 unknown_father__merton princess,不明,,,placeholder (unknown parent),,,True
 unknown_father__methven scarlet,不明,,,placeholder (unknown parent),,,True
 unknown_father__middlefield,不明,,,placeholder (unknown parent),,,True
@@ -1253,6 +1283,7 @@ unknown_father__morioka20go,不明,,,placeholder (unknown parent),,,True
 unknown_father__neunan,不明,,,placeholder (unknown parent),,,True
 unknown_father__new jersey scarlet,不明,,,placeholder (unknown parent),,,True
 unknown_father__nich ohmer,不明,,,placeholder (unknown parent),,,True
+unknown_father__nurit,不明,,,placeholder (unknown parent),,,True
 unknown_father__oishisikinari2go,不明,,,placeholder (unknown parent),,,True
 unknown_father__onebor,不明,,,placeholder (unknown parent),,,True
 unknown_father__portia,不明,,,placeholder (unknown parent),,,True
@@ -1286,8 +1317,10 @@ unknown_mother__232_nama_father,不明,,,placeholder (unknown parent),,,True
 unknown_mother__85.24_1_lincoln_father,不明,,,placeholder (unknown parent),,,True
 unknown_mother__85_20_arena_mother,不明,,,placeholder (unknown parent),,,True
 unknown_mother__86_037_aires_mother,不明,,,placeholder (unknown parent),,,True
+unknown_mother__86_061_tudnew_father,不明,,,placeholder (unknown parent),,,True
 unknown_mother__86_096_aires_father,不明,,,placeholder (unknown parent),,,True
 unknown_mother__86_175_arena_father,不明,,,placeholder (unknown parent),,,True
+unknown_mother__86_184_cartuno_mother,不明,,,placeholder (unknown parent),,,True
 unknown_mother__8821_11,不明,,,placeholder (unknown parent),,,True
 unknown_mother__88_011_30_alinta_mother,不明,,,placeholder (unknown parent),,,True
 unknown_mother__88_011_30_nonda_mother,不明,,,placeholder (unknown parent),,,True
@@ -1308,7 +1341,11 @@ unknown_mother__Cal. 37.20_45,不明,,,placeholder (unknown parent),,,True
 unknown_mother__Cal. 39.117_4,不明,,,placeholder (unknown parent),,,True
 unknown_mother__Cal. 39.82_19,不明,,,placeholder (unknown parent),,,True
 unknown_mother__Cal. 46.5_1,不明,,,placeholder (unknown parent),,,True
+unknown_mother__Cal. 66.96_101,不明,,,placeholder (unknown parent),,,True
 unknown_mother__D8_4_A65_mother,不明,,,placeholder (unknown parent),,,True
+unknown_mother__EM1267_ken muir_father,不明,,,placeholder (unknown parent),,,True
+unknown_mother__EM1326_EM1696_mother,不明,,,placeholder (unknown parent),,,True
+unknown_mother__FIN005_50,不明,,,placeholder (unknown parent),,,True
 unknown_mother__Florida 69_266,不明,,,placeholder (unknown parent),,,True
 unknown_mother__HKW_02,不明,,,placeholder (unknown parent),,,True
 unknown_mother__K6_san miguel_father,不明,,,placeholder (unknown parent),,,True
@@ -1324,13 +1361,15 @@ unknown_mother__banner,不明,,,placeholder (unknown parent),,,True
 unknown_mother__belmont,不明,,,placeholder (unknown parent),,,True
 unknown_mother__benitaki,不明,,,placeholder (unknown parent),,,True
 unknown_mother__berumare,不明,,,placeholder (unknown parent),,,True
-unknown_mother__bogota,不明,,,placeholder (unknown parent),,,True
+unknown_mother__bowa,不明,,,placeholder (unknown parent),,,True
 unknown_mother__british queen,不明,,,placeholder (unknown parent),,,True
 unknown_mother__bubach,不明,,,placeholder (unknown parent),,,True
+unknown_mother__burgundy,不明,,,placeholder (unknown parent),,,True
 unknown_mother__capt. jack,不明,,,placeholder (unknown parent),,,True
 unknown_mother__chesapeake,不明,,,placeholder (unknown parent),,,True
 unknown_mother__clark,不明,,,placeholder (unknown parent),,,True
 unknown_mother__crimson monarch,不明,,,placeholder (unknown parent),,,True
+unknown_mother__dover A,不明,,,placeholder (unknown parent),,,True
 unknown_mother__etter_seedling,不明,,,placeholder (unknown parent),,,True
 unknown_mother__euresko,不明,,,placeholder (unknown parent),,,True
 unknown_mother__f. chiloensis_US_OR 828_mother,不明,,,placeholder (unknown parent),,,True
@@ -1362,7 +1401,6 @@ unknown_mother__kurumesokusei3go,不明,,,placeholder (unknown parent),,,True
 unknown_mother__kuwanshie,不明,,,placeholder (unknown parent),,,True
 unknown_mother__markee,不明,,,placeholder (unknown parent),,,True
 unknown_mother__marshall,不明,,,placeholder (unknown parent),,,True
-unknown_mother__martondam,不明,,,placeholder (unknown parent),,,True
 unknown_mother__middlefield,不明,,,placeholder (unknown parent),,,True
 unknown_mother__miranshie,不明,,,placeholder (unknown parent),,,True
 unknown_mother__missionary,不明,,,placeholder (unknown parent),,,True
@@ -1370,6 +1408,7 @@ unknown_mother__mitsuru,不明,,,placeholder (unknown parent),,,True
 unknown_mother__miyazaki,不明,,,placeholder (unknown parent),,,True
 unknown_mother__morioka20go,不明,,,placeholder (unknown parent),,,True
 unknown_mother__new jersey scarlet,不明,,,placeholder (unknown parent),,,True
+unknown_mother__nurit,不明,,,placeholder (unknown parent),,,True
 unknown_mother__oishisikinari2go,不明,,,placeholder (unknown parent),,,True
 unknown_mother__onebor,不明,,,placeholder (unknown parent),,,True
 unknown_mother__rosie,不明,,,placeholder (unknown parent),,,True

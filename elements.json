@@ -1741,8 +1741,8 @@
   },
   {
     "data": {
-      "id": "albriton",
-      "label": "Albriton",
+      "id": "albritton",
+      "label": "Albritton",
       "year": "",
       "institute": "",
       "notes": "",
@@ -2069,7 +2069,7 @@
       "label": "Brighton",
       "year": "",
       "institute": "",
-      "notes": "",
+      "notes": "父母が逆の報告もあり（https://www.vitis-vea.de/volltext/W0%2026%202320.pdf）",
       "sources": "",
       "db_registration_date": "2025/12/27",
       "placeholder": false
@@ -5083,18 +5083,6 @@
       "institute": "",
       "notes": "片親はBubachまたはPresident Wilderではないかという意見がある。偶発実生との意見もある。1890年に生じ, 1893年に発表。",
       "sources": "",
-      "db_registration_date": "2025/12/30",
-      "placeholder": false
-    }
-  },
-  {
-    "data": {
-      "id": "martondam",
-      "label": "マートンダム",
-      "year": "",
-      "institute": "",
-      "notes": "情報を募集しています。",
-      "sources": "Merton Dawnという品種が存在するようであるが、これと同一であるかは不明。",
       "db_registration_date": "2025/12/30",
       "placeholder": false
     }
@@ -9673,6 +9661,18 @@
   },
   {
     "data": {
+      "id": "EM1267_ken muir_father",
+      "label": "EM1267",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
       "id": "EM1696",
       "label": "EM1696",
       "year": "",
@@ -9680,6 +9680,18 @@
       "notes": "",
       "sources": "",
       "db_registration_date": "2026/12/27",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "EM1326_EM1696_mother",
+      "label": "EM1326",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
       "placeholder": false
     }
   },
@@ -12193,6 +12205,42 @@
   },
   {
     "data": {
+      "id": "86_061_tudnew_father",
+      "label": "86_061",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "86_184_cartuno_mother",
+      "label": "86_184",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "86_175_arena_father",
+      "label": "86_175",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
       "id": "elsanta",
       "label": "Elsanta",
       "year": "",
@@ -12253,14 +12301,290 @@
   },
   {
     "data": {
-      "id": "00_16_2",
-      "label": "00_16_2",
+      "id": "aac dynamik",
+      "label": "AAC Dynamik",
       "year": "",
       "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "FIN005_50",
+      "label": "FIN005_50",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "red rio",
+      "label": "Red Rio",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "red merlin",
+      "label": "Red Merlin",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Sweet Charlie",
+      "label": "sweet charlie",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Dorit",
+      "label": "dorit",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "dover A",
+      "label": "Dover A",
+      "year": "",
+      "institute": "",
+      "notes": "Doverと同一であるかは不明",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "nurit",
+      "label": "Nurit",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "aptos",
+      "label": "Aptos",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Cal. 65.63_601",
+      "label": "Cal. 65.63_601",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "elvira",
+      "label": "Elvira",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "vola",
+      "label": "Vola",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "hecker",
+      "label": "Hecker",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Cal. 66.96_101",
+      "label": "Cal. 66.96_101",
+      "year": "",
+      "institute": "",
+      "notes": "子房親は「self」という表記がされており、何の自殖であるかが不明である。",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "northland",
+      "label": "Northland",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "burgundy",
+      "label": "Burgundy",
+      "year": "",
+      "institute": "",
+      "notes": "同名の品種が存在し、混同のため親不明とする。",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "scott",
+      "label": "Scott",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "vista",
+      "label": "Vista",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "tago",
+      "label": "Tago",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "bowa",
+      "label": "Bowa",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "glasa",
+      "label": "Glasa",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "empire",
+      "label": "Empire",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "sunrise",
+      "label": "Sunrise",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "stelemaster",
+      "label": "Stelemaster",
+      "year": "",
+      "institute": "",
+      "notes": "",
       "sources": "",
       "db_registration_date": "",
-      "placeholder": true
+      "placeholder": false
     }
   },
   {
@@ -12279,30 +12603,6 @@
     "data": {
       "id": "08a05_07",
       "label": "08a05_07",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "86_061_tudnew_father",
-      "label": "86_061_tudnew_father",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "86_184_cartuno_mother",
-      "label": "86_184_cartuno_mother",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -12625,30 +12925,6 @@
   },
   {
     "data": {
-      "id": "EM1267_ken muir_father",
-      "label": "EM1267_ken muir_father",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "EM1326_EM1696_mother",
-      "label": "EM1326_EM1696_mother",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "EM606_EM1033_father",
       "label": "EM606_EM1033_father",
       "year": "",
@@ -12829,6 +13105,18 @@
   },
   {
     "data": {
+      "id": "Md 683",
+      "label": "Md 683",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "N.Y. 1221",
       "label": "N.Y. 1221",
       "year": "",
@@ -12913,6 +13201,18 @@
   },
   {
     "data": {
+      "id": "US 4152",
+      "label": "US 4152",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "US_OR 18",
       "label": "US_OR 18",
       "year": "",
@@ -12937,8 +13237,8 @@
   },
   {
     "data": {
-      "id": "albritton",
-      "label": "albritton",
+      "id": "Zb. 53. 116",
+      "label": "Zb. 53. 116",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -12963,18 +13263,6 @@
     "data": {
       "id": "allstar",
       "label": "allstar",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "aptos",
-      "label": "aptos",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13057,6 +13345,30 @@
   },
   {
     "data": {
+      "id": "dorit",
+      "label": "dorit",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "dresden",
+      "label": "dresden",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "earlinglow",
       "label": "earlinglow",
       "year": "",
@@ -13071,18 +13383,6 @@
     "data": {
       "id": "elan",
       "label": "elan",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "elvira",
-      "label": "elvira",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13381,18 +13681,6 @@
   },
   {
     "data": {
-      "id": "myoho",
-      "label": "myoho",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "ogallala",
       "label": "ogallala",
       "year": "",
@@ -13609,8 +13897,8 @@
   },
   {
     "data": {
-      "id": "sunrise",
-      "label": "sunrise",
+      "id": "sweet charlie",
+      "label": "sweet charlie",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13789,6 +14077,18 @@
   },
   {
     "data": {
+      "id": "unknown_father__86_061_tudnew_father",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_father__86_096_aires_father",
       "label": "不明",
       "year": "",
@@ -13802,6 +14102,18 @@
   {
     "data": {
       "id": "unknown_father__86_175_arena_father",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__86_184_cartuno_mother",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14053,6 +14365,42 @@
   },
   {
     "data": {
+      "id": "unknown_father__EM1267_ken muir_father",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__EM1326_EM1696_mother",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__FIN005_50",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_father__FL 83_1452",
       "label": "不明",
       "year": "",
@@ -14257,7 +14605,7 @@
   },
   {
     "data": {
-      "id": "unknown_father__bogota",
+      "id": "unknown_father__bowa",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14282,6 +14630,18 @@
   {
     "data": {
       "id": "unknown_father__bubach",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__burgundy",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14366,6 +14726,18 @@
   {
     "data": {
       "id": "unknown_father__cumberland triumph",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__dover A",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14893,18 +15265,6 @@
   },
   {
     "data": {
-      "id": "unknown_father__martondam",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_father__merton princess",
       "label": "不明",
       "year": "",
@@ -15014,6 +15374,18 @@
   {
     "data": {
       "id": "unknown_father__nich ohmer",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__nurit",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15421,6 +15793,18 @@
   },
   {
     "data": {
+      "id": "unknown_mother__86_061_tudnew_father",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_mother__86_096_aires_father",
       "label": "不明",
       "year": "",
@@ -15434,6 +15818,18 @@
   {
     "data": {
       "id": "unknown_mother__86_175_arena_father",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__86_184_cartuno_mother",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15685,7 +16081,55 @@
   },
   {
     "data": {
+      "id": "unknown_mother__Cal. 66.96_101",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_mother__D8_4_A65_mother",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__EM1267_ken muir_father",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__EM1326_EM1696_mother",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__FIN005_50",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15877,7 +16321,7 @@
   },
   {
     "data": {
-      "id": "unknown_mother__bogota",
+      "id": "unknown_mother__bowa",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15902,6 +16346,18 @@
   {
     "data": {
       "id": "unknown_mother__bubach",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__burgundy",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15950,6 +16406,18 @@
   {
     "data": {
       "id": "unknown_mother__crimson monarch",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__dover A",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -16333,18 +16801,6 @@
   },
   {
     "data": {
-      "id": "unknown_mother__martondam",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_mother__middlefield",
       "label": "不明",
       "year": "",
@@ -16418,6 +16874,18 @@
   {
     "data": {
       "id": "unknown_mother__new jersey scarlet",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__nurit",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -17509,7 +17977,7 @@
   },
   {
     "data": {
-      "source": "albriton",
+      "source": "albritton",
       "target": "77_36",
       "role": "father",
       "source_id": "沖村・五十嵐(1997; https://agriknowledge.affrc.go.jp/RN/2010560635)"
@@ -17565,7 +18033,7 @@
   },
   {
     "data": {
-      "source": "albriton",
+      "source": "albritton",
       "target": "89_81_69",
       "role": "mother",
       "source_id": "菅原・丸山(2006; https://agriknowledge.affrc.go.jp/RN/2010814069.pdf)"
@@ -19070,7 +19538,7 @@
   {
     "data": {
       "source": "US_NC_1065",
-      "target": "albriton",
+      "target": "albritton",
       "role": "mother",
       "source_id": "Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
     }
@@ -19078,7 +19546,7 @@
   {
     "data": {
       "source": "US_NC_1053",
-      "target": "albriton",
+      "target": "albritton",
       "role": "father",
       "source_id": "Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
     }
@@ -23517,22 +23985,6 @@
   },
   {
     "data": {
-      "source": "unknown_mother__martondam",
-      "target": "martondam",
-      "role": "mother",
-      "source_id": ""
-    }
-  },
-  {
-    "data": {
-      "source": "unknown_father__martondam",
-      "target": "martondam",
-      "role": "father",
-      "source_id": ""
-    }
-  },
-  {
-    "data": {
       "source": "U.S.D.A.634",
       "target": "massey",
       "role": "mother",
@@ -23669,7 +24121,7 @@
   },
   {
     "data": {
-      "source": "myoho",
+      "source": "hokowase",
       "target": "meiho",
       "role": "father",
       "source_id": "https://dl.ndl.go.jp/pid/12640401/1/55"
@@ -26701,7 +27153,7 @@
   },
   {
     "data": {
-      "source": "00_16_2",
+      "source": "00_16_2_tochigisozai2go_mother",
       "target": "tochigisozai2go",
       "role": "mother",
       "source_id": "https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf"
@@ -29629,6 +30081,22 @@
   },
   {
     "data": {
+      "source": "unknown_mother__EM1267_ken muir_father",
+      "target": "EM1267_ken muir_father",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__EM1267_ken muir_father",
+      "target": "EM1267_ken muir_father",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
       "source": "EM1326_EM1696_mother",
       "target": "EM1696",
       "role": "mother",
@@ -29641,6 +30109,22 @@
       "target": "EM1696",
       "role": "father",
       "source_id": "https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__EM1326_EM1696_mother",
+      "target": "EM1326_EM1696_mother",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__EM1326_EM1696_mother",
+      "target": "EM1326_EM1696_mother",
+      "role": "father",
+      "source_id": ""
     }
   },
   {
@@ -31101,18 +31585,18 @@
   },
   {
     "data": {
-      "source": "unknown_mother__bogota",
+      "source": "Zb. 53. 116",
       "target": "bogota",
       "role": "mother",
-      "source_id": ""
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
     }
   },
   {
     "data": {
-      "source": "unknown_father__bogota",
+      "source": "tago",
       "target": "bogota",
       "role": "father",
-      "source_id": ""
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
     }
   },
   {
@@ -32989,6 +33473,38 @@
   },
   {
     "data": {
+      "source": "unknown_mother__86_061_tudnew_father",
+      "target": "86_061_tudnew_father",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__86_061_tudnew_father",
+      "target": "86_061_tudnew_father",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__86_184_cartuno_mother",
+      "target": "86_184_cartuno_mother",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__86_184_cartuno_mother",
+      "target": "86_184_cartuno_mother",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
       "source": "holiday",
       "target": "elsanta",
       "role": "mother",
@@ -33065,6 +33581,390 @@
       "target": "shikinari",
       "role": "father",
       "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "FIN005_50",
+      "target": "aac dynamik",
+      "role": "mother",
+      "source_id": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/str/app00011534e.shtml?utm_source=chatgpt.com"
+    }
+  },
+  {
+    "data": {
+      "source": "albion",
+      "target": "aac dynamik",
+      "role": "father",
+      "source_id": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/str/app00011534e.shtml?utm_source=chatgpt.com"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__FIN005_50",
+      "target": "FIN005_50",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__FIN005_50",
+      "target": "FIN005_50",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "albion",
+      "target": "red rio",
+      "role": "mother",
+      "source_id": "https://www.ipaustralia.gov.au/tools-and-research/professional-resources/ip-rights-journals/~/-/media/Project/IPA/IPAustralia/PDF/PBR-Journals/Volume-35-Number-2.pdf?rev=e6847fa96d2a437b979c90f41c844f4#page=110"
+    }
+  },
+  {
+    "data": {
+      "source": "red merlin",
+      "target": "red rio",
+      "role": "father",
+      "source_id": "https://www.ipaustralia.gov.au/tools-and-research/professional-resources/ip-rights-journals/~/-/media/Project/IPA/IPAustralia/PDF/PBR-Journals/Volume-35-Number-2.pdf?rev=e6847fa96d2a437b979c90f41c844f4#page=110"
+    }
+  },
+  {
+    "data": {
+      "source": "sweet charlie",
+      "target": "red merlin",
+      "role": "mother",
+      "source_id": "https://patents.google.com/patent/US20140096295P1/en"
+    }
+  },
+  {
+    "data": {
+      "source": "dorit",
+      "target": "red merlin",
+      "role": "father",
+      "source_id": "https://patents.google.com/patent/US20140096295P1/en"
+    }
+  },
+  {
+    "data": {
+      "source": "FL 80_456",
+      "target": "Sweet Charlie",
+      "role": "mother",
+      "source_id": "https://journals.ashs.org/view/journals/hortsci/32/6/article-p1132.xml"
+    }
+  },
+  {
+    "data": {
+      "source": "pajaro",
+      "target": "Sweet Charlie",
+      "role": "father",
+      "source_id": "https://journals.ashs.org/view/journals/hortsci/32/6/article-p1132.xml"
+    }
+  },
+  {
+    "data": {
+      "source": "dover A",
+      "target": "Dorit",
+      "role": "mother",
+      "source_id": "https://patents.google.com/patent/USPP7869P/en"
+    }
+  },
+  {
+    "data": {
+      "source": "nurit",
+      "target": "Dorit",
+      "role": "father",
+      "source_id": "https://patents.google.com/patent/USPP7869P/en"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__dover A",
+      "target": "dover A",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__dover A",
+      "target": "dover A",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__nurit",
+      "target": "nurit",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__nurit",
+      "target": "nurit",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "tufts",
+      "target": "aptos",
+      "role": "mother",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 65.63_601",
+      "target": "aptos",
+      "role": "father",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "sequoia",
+      "target": "Cal. 65.63_601",
+      "role": "mother",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 58.45_11",
+      "target": "Cal. 65.63_601",
+      "role": "father",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "gorella",
+      "target": "elvira",
+      "role": "mother",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "vola",
+      "target": "elvira",
+      "role": "father",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "bowa",
+      "target": "vola",
+      "role": "mother",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "empire",
+      "target": "vola",
+      "role": "father",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 65.65_601",
+      "target": "hecker",
+      "role": "mother",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 66.96_101",
+      "target": "hecker",
+      "role": "father",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__Cal. 66.96_101",
+      "target": "Cal. 66.96_101",
+      "role": "mother",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 42.8_16",
+      "target": "Cal. 66.96_101",
+      "role": "father",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "burgundy",
+      "target": "northland",
+      "role": "mother",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "northland",
+      "role": "father",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__burgundy",
+      "target": "burgundy",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__burgundy",
+      "target": "burgundy",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "sunrise",
+      "target": "scott",
+      "role": "mother",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "tioga",
+      "target": "scott",
+      "role": "father",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "albritton",
+      "target": "vista",
+      "role": "mother",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "tufts",
+      "target": "vista",
+      "role": "father",
+      "source_id": "https://www.vitis-vea.de/volltext/W0%2026%202320.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "gorella",
+      "target": "tago",
+      "role": "mother",
+      "source_id": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1446571&utm_source=chatgpt.com"
+    }
+  },
+  {
+    "data": {
+      "source": "talisman",
+      "target": "tago",
+      "role": "father",
+      "source_id": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1446571&utm_source=chatgpt.com"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__bowa",
+      "target": "bowa",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology、p.289"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__bowa",
+      "target": "bowa",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology、p.289"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "glasa",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology、p.289"
+    }
+  },
+  {
+    "data": {
+      "source": "deutsch evern",
+      "target": "glasa",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology、p.289"
+    }
+  },
+  {
+    "data": {
+      "source": "dresden",
+      "target": "empire",
+      "role": "mother",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/9/94/Allen%27s_1953_book_of_berries_%28IA_allens1953bookof19alle%29.pdf#page=9"
+    }
+  },
+  {
+    "data": {
+      "source": "sparkle",
+      "target": "empire",
+      "role": "father",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/9/94/Allen%27s_1953_book_of_berries_%28IA_allens1953bookof19alle%29.pdf#page=9"
+    }
+  },
+  {
+    "data": {
+      "source": "US 4152",
+      "target": "sunrise",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology"
+    }
+  },
+  {
+    "data": {
+      "source": "stelemaster",
+      "target": "sunrise",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology"
+    }
+  },
+  {
+    "data": {
+      "source": "fairland",
+      "target": "stelemaster",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology 152"
+    }
+  },
+  {
+    "data": {
+      "source": "Md 683",
+      "target": "stelemaster",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology 152"
     }
   }
 ]

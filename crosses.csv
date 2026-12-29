@@ -92,14 +92,14 @@ sachinoka,7_3_1_kotoka_mother,mother,西本ら(2010; https://agriknowledge.affrc
 69_1320,71_189,mother,Howard and Albregts (1980; https://journals.ashs.org/hort/hort/published/rest/pdf-watermark/v1/journals/hortsci/15/4/article-p540.pdf/watermark-pdf/)
 tioga,71_189,father,Howard and Albregts (1980; https://journals.ashs.org/hort/hort/published/rest/pdf-watermark/v1/journals/hortsci/15/4/article-p540.pdf/watermark-pdf/)
 huxley,77_36,mother,沖村・五十嵐(1997; https://agriknowledge.affrc.go.jp/RN/2010560635)
-albriton,77_36,father,沖村・五十嵐(1997; https://agriknowledge.affrc.go.jp/RN/2010560635)
+albritton,77_36,father,沖村・五十嵐(1997; https://agriknowledge.affrc.go.jp/RN/2010560635)
 hokowase,8267_01,mother,曽根ら(2017; https://cir.nii.ac.jp/crid/1390009224870840448)
 meiho,8267_01,father,曽根ら(2017; https://cir.nii.ac.jp/crid/1390009224870840448)
 florida693,83118_41,mother,曽根ら(2017; https://cir.nii.ac.jp/crid/1390009224870840448)
 hinomine,83118_41,father,曽根ら(2017; https://cir.nii.ac.jp/crid/1390009224870840448)
 unknown_mother__8821_11,8821_11,mother,鮫島ら(2002; https://agriknowledge.affrc.go.jp/RN/2010652151)
 unknown_father__8821_11,8821_11,father,鮫島ら(2002; https://agriknowledge.affrc.go.jp/RN/2010652151)
-albriton,89_81_69,mother,菅原・丸山(2006; https://agriknowledge.affrc.go.jp/RN/2010814069.pdf)
+albritton,89_81_69,mother,菅原・丸山(2006; https://agriknowledge.affrc.go.jp/RN/2010814069.pdf)
 donner,89_81_69,father,菅原・丸山(2006; https://agriknowledge.affrc.go.jp/RN/2010814069.pdf)
 haruyoi,89_96_61,mother,菅原・丸山(2006; https://agriknowledge.affrc.go.jp/RN/2010814069.pdf)
 morioka20go,89_96_61,father,菅原・丸山(2006; https://agriknowledge.affrc.go.jp/RN/2010814069.pdf)
@@ -287,8 +287,8 @@ fukuba,hottawanda,mother,https://agriknowledge.affrc.go.jp/RN/2010401651.pdf
 shikinari,hottawanda,father,https://agriknowledge.affrc.go.jp/RN/2010401651.pdf
 diamante,albion,mother,USPP16228P3(https://patents.google.com/patent/USPP16228P3/en)
 Cal. 94.16_1,albion,father,USPP16228P3(https://patents.google.com/patent/USPP16228P3/en)
-US_NC_1065,albriton,mother,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
-US_NC_1053,albriton,father,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
+US_NC_1065,albritton,mother,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
+US_NC_1053,albritton,father,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
 nouhime,amaekubo,mother,農研機構ホームページ(https://www.naro.go.jp/project/results/4th_laboratory/karc/2017/karc17_s18.html)
 sagahonoka,amaekubo,father,農研機構ホームページ(https://www.naro.go.jp/project/results/4th_laboratory/karc/2017/karc17_s18.html)
 tochiotome,amaotome,mother,伊藤・松澤(2008; https://agriknowledge.affrc.go.jp/RN/2030761969)
@@ -845,8 +845,6 @@ fairmore,marion bell,mother,"Darrow(1966; https://archive.org/details/strawberry
 fairmore,marion bell,father,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
 unknown_mother__marshall,marshall,mother,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV), https://archive.org/details/smallfruitsofnew00hedr/page/654/mode/2up"
 unknown_father__marshall,marshall,father,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV), https://archive.org/details/smallfruitsofnew00hedr/page/654/mode/2up"
-unknown_mother__martondam,martondam,mother,
-unknown_father__martondam,martondam,father,
 U.S.D.A.634,massey,mother,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
 blakemore,massey,father,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
 blakemore,Md_US_1972,mother,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
@@ -864,7 +862,7 @@ MDUS 3364,MDUS 4258,father,Draper et al.(1981; https://journals.ashs.org/view/jo
 toyonoka_aiberry_megumi_mother,megumi,mother,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=10246&LANGUAGE=Japanese)
 toyonoka,megumi,father,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=10246&LANGUAGE=Japanese)
 harunoka,meiho,mother,https://dl.ndl.go.jp/pid/12640401/1/55
-myoho,meiho,father,https://dl.ndl.go.jp/pid/12640401/1/55
+hokowase,meiho,father,https://dl.ndl.go.jp/pid/12640401/1/55
 meiho,meiho_(hokowase_reiko),mother,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=9921&LANGUAGE=Japanese)
 hokowase_reiko,meiho_(hokowase_reiko),father,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=9921&LANGUAGE=Japanese)
 meiho,meiho_reiko,mother,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=1980&LANGUAGE=Japanese)
@@ -1243,7 +1241,7 @@ tochigi32go,tochigii37go,mother,大橋ら(2020; https://cir.nii.ac.jp/crid/15242
 09_48_5,tochigii37go,father,大橋ら(2020; https://cir.nii.ac.jp/crid/1524232505154686592)
 wadahatsukoi_mishokeito,tochigiiW1go,mother,鶴見ら(2020; https://agriknowledge.affrc.go.jp/RN/2010935163)
 09_52_1,tochigiiW1go,father,鶴見ら(2020; https://agriknowledge.affrc.go.jp/RN/2010935163)
-00_16_2,tochigisozai2go,mother,https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf
+00_16_2_tochigisozai2go_mother,tochigisozai2go,mother,https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf
 kurume58go,tochigisozai2go,father,https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf
 unknown_mother__00_16_2_tochigisozai2go_mother,00_16_2_tochigisozai2go_mother,mother,https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf
 unknown_father__00_16_2_tochigisozai2go_mother,00_16_2_tochigisozai2go_mother,father,https://www.agrinet.pref.tochigi.lg.jp/nousi/seikasyu/seika31/sep_031_2_07.pdf
@@ -1609,8 +1607,12 @@ alice,EM1033_elegance_father,mother,https://centaur.reading.ac.uk/66695/1/190268
 EM606_EM1033_father,EM1033_elegance_father,father,https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23
 EM834_elegance_mother,ken muir,mother,https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf
 EM1267_ken muir_father,ken muir,father,https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf
+unknown_mother__EM1267_ken muir_father,EM1267_ken muir_father,mother,
+unknown_father__EM1267_ken muir_father,EM1267_ken muir_father,father,
 EM1326_EM1696_mother,EM1696,mother,https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf
 EM1033_elegance_father,EM1696,father,https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf
+unknown_mother__EM1326_EM1696_mother,EM1326_EM1696_mother,mother,
+unknown_father__EM1326_EM1696_mother,EM1326_EM1696_mother,father,
 SDBL101,vibrant,mother,https://www.actahort.org/books/1049/1049_35.htm
 EM881_vibrant_father,vibrant,father,https://www.actahort.org/books/1049/1049_35.htm
 unknown_mother__SDBL101,SDBL101,mother,https://www.actahort.org/books/1049/1049_36.htm
@@ -1793,8 +1795,8 @@ holiday,K79_4_K86_19_father,mother,HORTSCIENCE 45(4):663?665. 2010.
 K72_9_K79_4_father,K79_4_K86_19_father,father,HORTSCIENCE 45(4):663?665. 2010.
 bounty,K72_9_K79_4_father,mother,HORTSCIENCE 45(4):663?665. 2010.
 micmac,K72_9_K79_4_father,father,HORTSCIENCE 45(4):663?665. 2010.
-unknown_mother__bogota,bogota,mother,
-unknown_father__bogota,bogota,father,
+Zb. 53. 116,bogota,mother,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+tago,bogota,father,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
 tioga,micmac,mother,Can. J. Plant Sci. 58: 903-904 (1978)
 K61_87_micmac_father,micmac,father,Can. J. Plant Sci. 58: 903-904 (1978)
 guardsman,K61_87_micmac_father,mother,Can. J. Plant Sci. 58: 903-904 (1978)
@@ -2029,6 +2031,10 @@ unknown_father__11268_01,11268_01,father,https://jataff.or.jp/books/order/journa
 86_189_cartres_father,cartres,father,https://patents.justia.com/patent/PP8622
 86_184_cartuno_mother,cartuno,mother,https://patents.justia.com/patent/PP8623
 86_175_arena_father,cartuno,father,https://patents.justia.com/patent/PP8623
+unknown_mother__86_061_tudnew_father,86_061_tudnew_father,mother,
+unknown_father__86_061_tudnew_father,86_061_tudnew_father,father,
+unknown_mother__86_184_cartuno_mother,86_184_cartuno_mother,mother,
+unknown_father__86_184_cartuno_mother,86_184_cartuno_mother,father,
 holiday,elsanta,mother,https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23
 gorrela,elsanta,father,https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23
 allstar,eros,mother,https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23
@@ -2039,3 +2045,51 @@ kitaekubo,kitanosachi,mother,https://www.hro.or.jp/upload/15469/41all.pdf#page=8
 sachinoka,kitanosachi,father,https://www.hro.or.jp/upload/15469/41all.pdf#page=88
 unknown_mother__shikinari,shikinari,mother,
 unknown_father__shikinari,shikinari,father,
+FIN005_50,aac dynamik,mother,https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/str/app00011534e.shtml?utm_source=chatgpt.com
+albion,aac dynamik,father,https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/str/app00011534e.shtml?utm_source=chatgpt.com
+unknown_mother__FIN005_50,FIN005_50,mother,
+unknown_father__FIN005_50,FIN005_50,father,
+albion,red rio,mother,https://www.ipaustralia.gov.au/tools-and-research/professional-resources/ip-rights-journals/~/-/media/Project/IPA/IPAustralia/PDF/PBR-Journals/Volume-35-Number-2.pdf?rev=e6847fa96d2a437b979c90f41c844f4#page=110
+red merlin,red rio,father,https://www.ipaustralia.gov.au/tools-and-research/professional-resources/ip-rights-journals/~/-/media/Project/IPA/IPAustralia/PDF/PBR-Journals/Volume-35-Number-2.pdf?rev=e6847fa96d2a437b979c90f41c844f4#page=110
+sweet charlie,red merlin,mother,https://patents.google.com/patent/US20140096295P1/en
+dorit,red merlin,father,https://patents.google.com/patent/US20140096295P1/en
+FL 80_456,Sweet Charlie,mother,https://journals.ashs.org/view/journals/hortsci/32/6/article-p1132.xml
+pajaro,Sweet Charlie,father,https://journals.ashs.org/view/journals/hortsci/32/6/article-p1132.xml
+dover A,Dorit,mother,https://patents.google.com/patent/USPP7869P/en
+nurit,Dorit,father,https://patents.google.com/patent/USPP7869P/en
+unknown_mother__dover A,dover A,mother,
+unknown_father__dover A,dover A,father,
+unknown_mother__nurit,nurit,mother,
+unknown_father__nurit,nurit,father,
+tufts,aptos,mother,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+Cal. 65.63_601,aptos,father,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+sequoia,Cal. 65.63_601,mother,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+Cal. 58.45_11,Cal. 65.63_601,father,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+gorella,elvira,mother,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+vola,elvira,father,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+bowa,vola,mother,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+empire,vola,father,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+Cal. 65.65_601,hecker,mother,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+Cal. 66.96_101,hecker,father,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+unknown_mother__Cal. 66.96_101,Cal. 66.96_101,mother,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+Cal. 42.8_16,Cal. 66.96_101,father,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+burgundy,northland,mother,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+howard 17,northland,father,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+unknown_mother__burgundy,burgundy,mother,
+unknown_father__burgundy,burgundy,father,
+sunrise,scott,mother,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+tioga,scott,father,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+albritton,vista,mother,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+tufts,vista,father,https://www.vitis-vea.de/volltext/W0%2026%202320.pdf
+gorella,tago,mother,https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1446571&utm_source=chatgpt.com
+talisman,tago,father,https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1446571&utm_source=chatgpt.com
+unknown_mother__bowa,bowa,mother,"Darrow（1966）The Strawberry: History, Breeding and Physiology、p.289"
+unknown_father__bowa,bowa,father,"Darrow（1966）The Strawberry: History, Breeding and Physiology、p.289"
+howard 17,glasa,mother,"Darrow（1966）The Strawberry: History, Breeding and Physiology、p.289"
+deutsch evern,glasa,father,"Darrow（1966）The Strawberry: History, Breeding and Physiology、p.289"
+dresden,empire,mother,https://upload.wikimedia.org/wikipedia/commons/9/94/Allen%27s_1953_book_of_berries_%28IA_allens1953bookof19alle%29.pdf#page=9
+sparkle,empire,father,https://upload.wikimedia.org/wikipedia/commons/9/94/Allen%27s_1953_book_of_berries_%28IA_allens1953bookof19alle%29.pdf#page=9
+US 4152,sunrise,mother,"Darrow（1966）The Strawberry: History, Breeding and Physiology"
+stelemaster,sunrise,father,"Darrow（1966）The Strawberry: History, Breeding and Physiology"
+fairland,stelemaster,mother,"Darrow（1966）The Strawberry: History, Breeding and Physiology 152"
+Md 683,stelemaster,father,"Darrow（1966）The Strawberry: History, Breeding and Physiology 152"

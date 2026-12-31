@@ -2297,7 +2297,7 @@
       "label": "Cal. 39.117_4",
       "year": "",
       "institute": "",
-      "notes": "cupertinoの姉妹であるらしい。",
+      "notes": "",
       "sources": "",
       "db_registration_date": "2025/12/29",
       "placeholder": false
@@ -2306,7 +2306,7 @@
   {
     "data": {
       "id": "Cal. 39.82_19",
-      "label": "Cal. 39.82_19",
+      "label": "Cal. 39.82_19（Cal. 794_19）",
       "year": "",
       "institute": "",
       "notes": "祖先には次の系統が含まれているという: US 543, US 634, NY 634 Banner, Blakemore, Narcissa, Nich Ohmer",
@@ -2852,6 +2852,30 @@
       "notes": "",
       "sources": "",
       "db_registration_date": "2025/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "1_3713_cyclone_mother",
+      "label": "1_3713",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "68_3702_cyclone_father",
+      "label": "68_3702",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
       "placeholder": false
     }
   },
@@ -5905,7 +5929,7 @@
   },
   {
     "data": {
-      "id": "oishisikinari",
+      "id": "oishishikinari",
       "label": "大石四季成",
       "year": "",
       "institute": "",
@@ -5917,7 +5941,7 @@
   },
   {
     "data": {
-      "id": "oishisikinari1go",
+      "id": "oishishikinari1go",
       "label": "大石四季成1号",
       "year": "",
       "institute": "",
@@ -5929,7 +5953,7 @@
   },
   {
     "data": {
-      "id": "oishisikinari2go",
+      "id": "oishishikinari2go",
       "label": "大石四季成2号",
       "year": "",
       "institute": "",
@@ -7387,7 +7411,7 @@
       "institute": "",
       "notes": "",
       "sources": "",
-      "db_registration_date": "",
+      "db_registration_date": "2026/12/28",
       "placeholder": false
     }
   },
@@ -7399,7 +7423,7 @@
       "institute": "",
       "notes": "",
       "sources": "",
-      "db_registration_date": "",
+      "db_registration_date": "2026/12/28",
       "placeholder": false
     }
   },
@@ -9644,6 +9668,18 @@
       "notes": "",
       "sources": "",
       "db_registration_date": "2026/4/11",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "EM606_EM1033_father",
+      "label": "EM606",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/29",
       "placeholder": false
     }
   },
@@ -12769,6 +12805,1194 @@
   },
   {
     "data": {
+      "id": "cheyenne 1",
+      "label": "Cheyenne 1",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "campbell",
+      "label": "Campbell",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "cupetino",
+      "label": "Cupertino",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Cal. 611.4",
+      "label": "Cal. 611.4",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Cal. 168.3",
+      "label": "Cal. 168.3",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Cal. 186.1",
+      "label": "Cal. 186.1",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Cal. 7.9a",
+      "label": "Cal. 7.9a",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Cal. 86.5",
+      "label": "Cal. 86.5",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "eden",
+      "label": "Eden",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "fletcher",
+      "label": "Fletcher",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "frontenac",
+      "label": "Frontenac",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "fairpeake_dresden_frontenac_father",
+      "label": "fairpeake×dresden",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "great bay",
+      "label": "Great Bay",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "grenadier",
+      "label": "Grenadier",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "hebron",
+      "label": "Hebron",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "P8B_H14B",
+      "label": "P8B×H14B",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "C8C",
+      "label": "C8C",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "C8B",
+      "label": "C8B",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "C8A",
+      "label": "C8A",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "P8B",
+      "label": "P8B",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "P8A",
+      "label": "P8A",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "H14B",
+      "label": "H14B",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "H14A",
+      "label": "H14A",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "howe",
+      "label": "Howe",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "red sugar_howard 17_howe_mother",
+      "label": "Red sugar×Howard 17",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "willard_santiago de chile_howe_father",
+      "label": "Willard×Santiago de chile",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "july morn",
+      "label": "July Morn",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "NJ_5",
+      "label": "NJ_5",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Institute X2",
+      "label": "Institute X2",
+      "year": "",
+      "institute": "",
+      "notes": "農研機構は花粉親をCal. 794_19と記す。Pajaroの子房親の子房親に同一者が登場するが（https://www.cyberfruit.info/book-poster/scientific-posters/cle%20des%20champs.pdf）、別資料ではCal. 39.82-19との表記もある。このため、Cal. 794_19はCal. 39.82-19と同一とみなして登録する。",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Institute Z4",
+      "label": "Institute Z4",
+      "year": "",
+      "institute": "",
+      "notes": "U.S.D.A.634, U.S.D.A.543を祖先に含む。",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Cal. 800_13",
+      "label": "Cal. 800_13",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Cal. 814_6",
+      "label": "Cal. 814_6",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "lustre",
+      "label": "Lustre",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "#3001",
+      "label": "#3001",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "#3700",
+      "label": "#3700",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "mildred felten",
+      "label": "Mildred Felten",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "ogallala",
+      "label": "Ogallala",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "rockhill_cheyenne 3_ogallala_mother",
+      "label": "rockhill×cheyenne 3",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "midland_cheyenne 2_ogallala_father",
+      "label": "midland×cheyenne 2",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "cheyenne 3",
+      "label": "Cheyenne 3",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "cheyenne 2",
+      "label": "Cheyenne 2",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "fragaria ovalis_A36979",
+      "label": "Fragaria ovalis (A36979)",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "fairfax_fragaria ovaris_cheyenne 3_grandfather",
+      "label": "Fairfax×Fragaria ovalis",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "fragaria ovaris_cheyenne 3_grandfather",
+      "label": "Fragaria ovalis (from Rocky Mountain)",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "parker",
+      "label": "Parker",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "radiance",
+      "label": "Radiance",
+      "year": "",
+      "institute": "",
+      "notes": "Darrow（1966）p.254およびhttps://www.ars-grin.gov/npgs/pi_books/scans/pi200pt2.pdf?#page=181の間に花粉親の相違があるため、不明とする。",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "riogrande",
+      "label": "Riogrande",
+      "year": "",
+      "institute": "",
+      "notes": "花粉親はEttersburg 80の可能性がある。",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "shelton",
+      "label": "Shelton",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "(C×M)10",
+      "label": "(C×M)10",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "(P8B×H14B)2",
+      "label": "(P8B×H14B)2",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "simcoe",
+      "label": "Simcoe",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "red sugar_howard 17_simcoe_mother",
+      "label": "Red sugar×Howard 17",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "delecto_cassandra_simcoe_father",
+      "label": "Delecto×Cassandra",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "starkrimson",
+      "label": "Starkrimson",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "strafford",
+      "label": "Strafford",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "simcoe_catskill_strafford_mother",
+      "label": "simcoe_catskill_strafford_mother",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "tupper_fairfax_strafford_mother",
+      "label": "tupper_fairfax_strafford_mother",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "tennessean",
+      "label": "Tennessean",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "tenn_230",
+      "label": "Tenn-230",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "trumpeter",
+      "label": "Trumpeter",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "howard 17 selfed_trumpeter_father",
+      "label": "Howard 17 selfed",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "utah shipper",
+      "label": "Utah Shipper",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "xenion",
+      "label": "Xenion",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "wiltguard",
+      "label": "Wiltguard",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "wisconsin 214",
+      "label": "Wisconsin 214",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "wisconsin 7128",
+      "label": "Wisconsin 7128",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "wisconsin 78",
+      "label": "Wisconsin 78",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "wisconsin 134",
+      "label": "Wisconsin 134",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "wisconsin queen",
+      "label": "Wisconsin Queen",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "spangsbjerg ydun",
+      "label": "Spangsbjerg Ydun",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "spangsbjerg 7551",
+      "label": "Spangsbjerg 7551 (Mangfold)",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "spangsbjerg freja",
+      "label": "Spangsbjerg Freja",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "spangsbjerg rubin",
+      "label": "Spangsbjerg Rubin",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "spate von leopoldshall",
+      "label": "Spate von Leopoldshall",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/30",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "rockhill",
+      "label": "Rockhill",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "beaver",
+      "label": "Beaver",
+      "year": "",
+      "institute": "",
+      "notes": "花粉親はBurrillの可能性がある。",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "erie",
+      "label": "Erie",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "starbright",
+      "label": "Starbright",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "red sugar",
+      "label": "Red Sugar",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "willard",
+      "label": "Willard",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "santiago de chilie",
+      "label": "Santiago de Chilie",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "mastodon",
+      "label": "Mastodon(everbear)",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "kellogg's marvel",
+      "label": "Kellogg's Marvel",
+      "year": "",
+      "institute": "",
+      "notes": "おそらくはSenator Dunlap×Warfield",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "kellogg's prize",
+      "label": "Kellogg's Prize",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "sparta",
+      "label": "Sparta",
+      "year": "",
+      "institute": "",
+      "notes": "自然交雑のため、親は反対である可能性がある。",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "delecto",
+      "label": "Delecto",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "cassandra",
+      "label": "Cassandra",
+      "year": "",
+      "institute": "",
+      "notes": "Bubachの実生",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "tupper",
+      "label": "Tupper",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "lindalicious",
+      "label": "Lindalicious",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "corvallis",
+      "label": "Corvallis",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "vanguard",
+      "label": "Vanguard",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "camden",
+      "label": "Camden",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "cato",
+      "label": "Cato",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "clermont",
+      "label": "Clermont",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "culver",
+      "label": "Culver",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "gem",
+      "label": "Gem(everbear)",
+      "year": "",
+      "institute": "",
+      "notes": "Progressiveの実生. 1933年発表の品種. 1911年発表の同名別品種が存在する.",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "etterberg 124",
+      "label": "Etterberg 124",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "pocomoke",
+      "label": "Pokomoke",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
+      "id": "Early Ozark",
+      "label": "early ozark",
+      "year": "",
+      "institute": "",
+      "notes": "",
+      "sources": "",
+      "db_registration_date": "2026/12/31",
+      "placeholder": false
+    }
+  },
+  {
+    "data": {
       "id": "00_25_1",
       "label": "00_25_1",
       "year": "",
@@ -12865,6 +14089,18 @@
   },
   {
     "data": {
+      "id": "Cal. 468.4",
+      "label": "Cal. 468.4",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "Cal. 53.10_2(complex hybrid)",
       "label": "Cal. 53.10_2(complex hybrid)",
       "year": "",
@@ -12879,6 +14115,18 @@
     "data": {
       "id": "Cal. 59.51_11",
       "label": "Cal. 59.51_11",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "Cal. 638_45",
+      "label": "Cal. 638_45",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13093,18 +14341,6 @@
   },
   {
     "data": {
-      "id": "EM606_EM1033_father",
-      "label": "EM606_EM1033_father",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "F. virginiana glauca (wild, Utah)",
       "label": "F. virginiana glauca (wild, Utah)",
       "year": "",
@@ -13189,8 +14425,8 @@
   },
   {
     "data": {
-      "id": "ITA80-52-1",
-      "label": "ITA80-52-1",
+      "id": "Fragaria ovalis",
+      "label": "Fragaria ovalis",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13201,8 +14437,8 @@
   },
   {
     "data": {
-      "id": "Institute X2",
-      "label": "Institute X2",
+      "id": "ITA80-52-1",
+      "label": "ITA80-52-1",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13549,6 +14785,18 @@
   },
   {
     "data": {
+      "id": "comet",
+      "label": "comet",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "dresden",
       "label": "dresden",
       "year": "",
@@ -13561,8 +14809,20 @@
   },
   {
     "data": {
-      "id": "earlinglow",
-      "label": "earlinglow",
+      "id": "early jersey giant",
+      "label": "early jersey giant",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "early ozark",
+      "label": "early ozark",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13587,6 +14847,18 @@
     "data": {
       "id": "ettersburg",
       "label": "ettersburg",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "ettersburg 214",
+      "label": "ettersburg 214",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13825,6 +15097,18 @@
   },
   {
     "data": {
+      "id": "marvel",
+      "label": "marvel",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "merrimack",
       "label": "merrimack",
       "year": "",
@@ -13849,20 +15133,8 @@
   },
   {
     "data": {
-      "id": "ogallala",
-      "label": "ogallala",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "oishishikinari2go",
-      "label": "oishishikinari2go",
+      "id": "montana",
+      "label": "montana",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -13875,18 +15147,6 @@
     "data": {
       "id": "palmyre",
       "label": "palmyre",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "parker",
-      "label": "parker",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -14005,6 +15265,18 @@
   },
   {
     "data": {
+      "id": "santiago de chile",
+      "label": "santiago de chile",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "scotland BK_46",
       "label": "scotland BK_46",
       "year": "",
@@ -14019,18 +15291,6 @@
     "data": {
       "id": "spotlight",
       "label": "spotlight",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "starbright",
-      "label": "starbright",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -14067,6 +15327,18 @@
     "data": {
       "id": "tamella",
       "label": "tamella",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "tenn_586",
+      "label": "tenn_586",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -14473,18 +15745,6 @@
   },
   {
     "data": {
-      "id": "unknown_father__Cal. 39.117_4",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_father__Cal. 39.82_19",
       "label": "不明",
       "year": "",
@@ -14498,6 +15758,30 @@
   {
     "data": {
       "id": "unknown_father__Cal. 46.5_1",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__Cal. 800_13",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__Cal. 814_6",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14534,6 +15818,18 @@
   {
     "data": {
       "id": "unknown_father__EM1326_EM1696_mother",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__EM606_EM1033_father",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -14737,6 +16033,18 @@
   },
   {
     "data": {
+      "id": "unknown_father__beaver",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_father__belmont",
       "label": "不明",
       "year": "",
@@ -14821,6 +16129,18 @@
   },
   {
     "data": {
+      "id": "unknown_father__cassandra",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_father__chesapeake",
       "label": "不明",
       "year": "",
@@ -14893,6 +16213,18 @@
   },
   {
     "data": {
+      "id": "unknown_father__delecto",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_father__dover A",
       "label": "不明",
       "year": "",
@@ -14906,6 +16238,18 @@
   {
     "data": {
       "id": "unknown_father__etter_seedling",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__etterberg 124",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15050,6 +16394,42 @@
   {
     "data": {
       "id": "unknown_father__florida ninety",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__fragaria ovalis_A36979",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__fragaria ovaris_cheyenne 3_grandfather",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__gem",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15277,6 +16657,30 @@
   },
   {
     "data": {
+      "id": "unknown_father__kellogg's marvel",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__kellogg's prize",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_father__kiharu",
       "label": "不明",
       "year": "",
@@ -15362,6 +16766,18 @@
   {
     "data": {
       "id": "unknown_father__kurumesokusei3go",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__lindalicious",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15553,7 +16969,7 @@
   },
   {
     "data": {
-      "id": "unknown_father__oishisikinari2go",
+      "id": "unknown_father__oishishikinari2go",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15566,6 +16982,18 @@
   {
     "data": {
       "id": "unknown_father__onebor",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__pocomoke",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15602,6 +17030,30 @@
   {
     "data": {
       "id": "unknown_father__prinz julius ernst",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__radiance",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__riogrande",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15650,6 +17102,18 @@
   {
     "data": {
       "id": "unknown_father__roter elefant",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__santiago de chilie",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15710,6 +17174,18 @@
   {
     "data": {
       "id": "unknown_father__shizuoka4go",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__spate von leopoldshall",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -15818,6 +17294,18 @@
   {
     "data": {
       "id": "unknown_father__washington",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_father__willard",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -16213,18 +17701,6 @@
   },
   {
     "data": {
-      "id": "unknown_mother__Cal. 39.117_4",
-      "label": "不明",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
       "id": "unknown_mother__Cal. 39.82_19",
       "label": "不明",
       "year": "",
@@ -16261,6 +17737,30 @@
   },
   {
     "data": {
+      "id": "unknown_mother__Cal. 800_13",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__Cal. 814_6",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_mother__D8_4_A65_mother",
       "label": "不明",
       "year": "",
@@ -16286,6 +17786,18 @@
   {
     "data": {
       "id": "unknown_mother__EM1326_EM1696_mother",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__EM606_EM1033_father",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -16585,6 +18097,18 @@
   },
   {
     "data": {
+      "id": "unknown_mother__delecto",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_mother__dover A",
       "label": "不明",
       "year": "",
@@ -16598,6 +18122,18 @@
   {
     "data": {
       "id": "unknown_mother__etter_seedling",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__etterberg 124",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -16729,6 +18265,30 @@
   },
   {
     "data": {
+      "id": "unknown_mother__fragaria ovalis_A36979",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__fragaria ovaris_cheyenne 3_grandfather",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_mother__hoko_oishikinari1go_father",
       "label": "不明",
       "year": "",
@@ -16826,6 +18386,30 @@
   {
     "data": {
       "id": "unknown_mother__kei56_tomehoppe_mother",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__kellogg's marvel",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__kellogg's prize",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -17065,7 +18649,7 @@
   },
   {
     "data": {
-      "id": "unknown_mother__oishisikinari2go",
+      "id": "unknown_mother__oishishikinari2go",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -17078,6 +18662,18 @@
   {
     "data": {
       "id": "unknown_mother__onebor",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__pocomoke",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -17102,6 +18698,18 @@
   {
     "data": {
       "id": "unknown_mother__roter elefant",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "unknown_mother__santiago de chilie",
       "label": "不明",
       "year": "",
       "institute": "",
@@ -17257,6 +18865,18 @@
   },
   {
     "data": {
+      "id": "unknown_mother__willard",
+      "label": "不明",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (unknown parent)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
       "id": "unknown_mother__wilson",
       "label": "不明",
       "year": "",
@@ -17298,18 +18918,6 @@
       "year": "",
       "institute": "",
       "notes": "placeholder (unknown parent)",
-      "sources": "",
-      "db_registration_date": "",
-      "placeholder": true
-    }
-  },
-  {
-    "data": {
-      "id": "utah shipper",
-      "label": "utah shipper",
-      "year": "",
-      "institute": "",
-      "notes": "placeholder (parent not yet registered in master)",
       "sources": "",
       "db_registration_date": "",
       "placeholder": true
@@ -17391,6 +18999,18 @@
     "data": {
       "id": "william belt",
       "label": "william belt",
+      "year": "",
+      "institute": "",
+      "notes": "placeholder (parent not yet registered in master)",
+      "sources": "",
+      "db_registration_date": "",
+      "placeholder": true
+    }
+  },
+  {
+    "data": {
+      "id": "wisconsin_6_2",
+      "label": "wisconsin_6_2",
       "year": "",
       "institute": "",
       "notes": "placeholder (parent not yet registered in master)",
@@ -20441,7 +22061,7 @@
   },
   {
     "data": {
-      "source": "unknown_mother__Cal. 39.117_4",
+      "source": "Cal. 611.4",
       "target": "Cal. 39.117_4",
       "role": "mother",
       "source_id": "https://californiaagriculture.org/article/113346-new-strawberry-varieties-fresno-torrey-wiltguard-for-california-growing-areas"
@@ -20449,7 +22069,7 @@
   },
   {
     "data": {
-      "source": "unknown_father__Cal. 39.117_4",
+      "source": "Cal. 468.4",
       "target": "Cal. 39.117_4",
       "role": "father",
       "source_id": "https://californiaagriculture.org/article/113346-new-strawberry-varieties-fresno-torrey-wiltguard-for-california-growing-areas"
@@ -20969,7 +22589,7 @@
   },
   {
     "data": {
-      "source": "oishisikinari",
+      "source": "oishishikinari",
       "target": "celine",
       "role": "mother",
       "source_id": "登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=3754&LANGUAGE=Japanese)"
@@ -21177,7 +22797,7 @@
   },
   {
     "data": {
-      "source": "crescent",
+      "source": "1_3713_cyclone_mother",
       "target": "cyclone",
       "role": "mother",
       "source_id": "Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
@@ -21185,10 +22805,42 @@
   },
   {
     "data": {
-      "source": "cumberland triumph",
+      "source": "68_3702_cyclone_father",
       "target": "cyclone",
       "role": "father",
       "source_id": "Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)"
+    }
+  },
+  {
+    "data": {
+      "source": "rockhill",
+      "target": "1_3713_cyclone_mother",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "rockhill",
+      "target": "1_3713_cyclone_mother",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "beaver",
+      "target": "68_3702_cyclone_father",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology"
+    }
+  },
+  {
+    "data": {
+      "source": "dorsett",
+      "target": "68_3702_cyclone_father",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology"
     }
   },
   {
@@ -21609,7 +23261,7 @@
   },
   {
     "data": {
-      "source": "oishisikinari",
+      "source": "oishishikinari",
       "target": "everberry",
       "role": "mother",
       "source_id": "五十嵐ら(1994; https://agriknowledge.affrc.go.jp/RN/2010502006)"
@@ -24577,7 +26229,7 @@
   },
   {
     "data": {
-      "source": "oishisikinari",
+      "source": "oishishikinari",
       "target": "miyoshi",
       "role": "father",
       "source_id": "川下(1988; https://agriknowledge.affrc.go.jp/RN/2010400184)"
@@ -25242,15 +26894,15 @@
   {
     "data": {
       "source": "Institute X2",
-      "target": "oishisikinari",
+      "target": "oishishikinari",
       "role": "mother",
       "source_id": "高橋(2006; https://agriknowledge.affrc.go.jp/RN/2010731078)"
     }
   },
   {
     "data": {
-      "source": "oishisikinari1go",
-      "target": "oishisikinari",
+      "source": "oishishikinari1go",
+      "target": "oishishikinari",
       "role": "father",
       "source_id": "高橋(2006; https://agriknowledge.affrc.go.jp/RN/2010731078)"
     }
@@ -25258,7 +26910,7 @@
   {
     "data": {
       "source": "crimson monarch",
-      "target": "oishisikinari1go",
+      "target": "oishishikinari1go",
       "role": "mother",
       "source_id": "高橋(2006; https://agriknowledge.affrc.go.jp/RN/2010731078)"
     }
@@ -25266,23 +26918,23 @@
   {
     "data": {
       "source": "hoko_oishikinari1go_father",
-      "target": "oishisikinari1go",
+      "target": "oishishikinari1go",
       "role": "father",
       "source_id": "高橋(2006; https://agriknowledge.affrc.go.jp/RN/2010731078)"
     }
   },
   {
     "data": {
-      "source": "unknown_mother__oishisikinari2go",
-      "target": "oishisikinari2go",
+      "source": "unknown_mother__oishishikinari2go",
+      "target": "oishishikinari2go",
       "role": "mother",
       "source_id": ""
     }
   },
   {
     "data": {
-      "source": "unknown_father__oishisikinari2go",
-      "target": "oishisikinari2go",
+      "source": "unknown_father__oishishikinari2go",
+      "target": "oishishikinari2go",
       "role": "father",
       "source_id": ""
     }
@@ -25545,7 +27197,7 @@
   },
   {
     "data": {
-      "source": "oishisikinari2go",
+      "source": "oishishikinari2go",
       "target": "pechika",
       "role": "mother",
       "source_id": "登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=4293&LANGUAGE=Japanese)"
@@ -30233,6 +31885,22 @@
   },
   {
     "data": {
+      "source": "unknown_mother__EM606_EM1033_father",
+      "target": "EM606_EM1033_father",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__EM606_EM1033_father",
+      "target": "EM606_EM1033_father",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
       "source": "EM834_elegance_mother",
       "target": "ken muir",
       "role": "mother",
@@ -31825,7 +33493,7 @@
   },
   {
     "data": {
-      "source": "earlinglow",
+      "source": "earliglow",
       "target": "annapolis",
       "role": "father",
       "source_id": "https://patents.google.com/patent/USPP11110P/en"
@@ -34373,6 +36041,1590 @@
       "target": "revada",
       "role": "father",
       "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 152"
+    }
+  },
+  {
+    "data": {
+      "source": "dorsett",
+      "target": "cheyenne 1",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "Fragaria ovalis",
+      "target": "cheyenne 1",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 177.21",
+      "target": "campbell",
+      "role": "mother",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 103.22",
+      "target": "campbell",
+      "role": "father",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 611.4",
+      "target": "cupetino",
+      "role": "mother",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 468.4",
+      "target": "cupetino",
+      "role": "father",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 168.3",
+      "target": "Cal. 611.4",
+      "role": "mother",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 186.1",
+      "target": "Cal. 611.4",
+      "role": "father",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 103.22",
+      "target": "Cal. 168.3",
+      "role": "mother",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 86.6",
+      "target": "Cal. 168.3",
+      "role": "father",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 7.9a",
+      "target": "Cal. 186.1",
+      "role": "mother",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 86.5",
+      "target": "Cal. 186.1",
+      "role": "father",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "blakemore",
+      "target": "Cal. 7.9a",
+      "role": "mother",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "nich ohmer",
+      "target": "Cal. 7.9a",
+      "role": "father",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. Z11",
+      "target": "Cal. 86.5",
+      "role": "mother",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "U.S.D.A.634",
+      "target": "Cal. 86.5",
+      "role": "father",
+      "source_id": "https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "dresden",
+      "target": "eden",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "eden",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "midland",
+      "target": "fletcher",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "suwannee",
+      "target": "fletcher",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "erie",
+      "target": "frontenac",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "fairpeake_dresden_frontenac_father",
+      "target": "frontenac",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "fairpeake",
+      "target": "fairpeake_dresden_frontenac_father",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "dresden",
+      "target": "fairpeake_dresden_frontenac_father",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "simcoe",
+      "target": "great bay",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "catskill",
+      "target": "great bay",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "valentine",
+      "target": "grenadier",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "grenadier",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "C8C",
+      "target": "hebron",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "P8B_H14B",
+      "target": "hebron",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "P8B",
+      "target": "P8B_H14B",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "H14B",
+      "target": "P8B_H14B",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "C8B",
+      "target": "C8C",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "C8B",
+      "target": "C8C",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "C8A",
+      "target": "C8B",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "C8A",
+      "target": "C8B",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "chesapeake",
+      "target": "C8A",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "chesapeake",
+      "target": "C8A",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "P8A",
+      "target": "P8B",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "P8A",
+      "target": "P8B",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "progressive",
+      "target": "P8A",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "progressive",
+      "target": "P8A",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "H14A",
+      "target": "H14B",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "H14A",
+      "target": "H14B",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "H14A",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "H14A",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "red sugar_howard 17_howe_mother",
+      "target": "howe",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "willard_santiago de chile_howe_father",
+      "target": "howe",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "red sugar",
+      "target": "red sugar_howard 17_howe_mother",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "red sugar_howard 17_howe_mother",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "willard",
+      "target": "willard_santiago de chile_howe_father",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "santiago de chile",
+      "target": "willard_santiago de chile_howe_father",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "redheart",
+      "target": "july morn",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "NJ_5",
+      "target": "july morn",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "mastodon",
+      "target": "NJ_5",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "NJ_5",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 638_45",
+      "target": "Institute X2",
+      "role": "mother",
+      "source_id": "https://www.naro.go.jp/org/tarc/to-noken/DB/DATA/007/007-158.pdf?#page=2"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 39.82_19",
+      "target": "Institute X2",
+      "role": "father",
+      "source_id": "https://www.naro.go.jp/org/tarc/to-noken/DB/DATA/007/007-158.pdf?#page=2"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 800_13",
+      "target": "Institute Z4",
+      "role": "mother",
+      "source_id": "https://www.naro.go.jp/org/tarc/to-noken/DB/DATA/007/007-158.pdf?#page=2"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 814_6",
+      "target": "Institute Z4",
+      "role": "father",
+      "source_id": "https://www.naro.go.jp/org/tarc/to-noken/DB/DATA/007/007-158.pdf?#page=2"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__Cal. 800_13",
+      "target": "Cal. 800_13",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__Cal. 800_13",
+      "target": "Cal. 800_13",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__Cal. 814_6",
+      "target": "Cal. 814_6",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__Cal. 814_6",
+      "target": "Cal. 814_6",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "#3001",
+      "target": "lustre",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "#3700",
+      "target": "lustre",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "#3001",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "marvel",
+      "target": "#3001",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "#3001",
+      "target": "#3700",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "#3700",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "mildred felten",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "#3001",
+      "target": "mildred felten",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 404"
+    }
+  },
+  {
+    "data": {
+      "source": "rockhill_cheyenne 3_ogallala_mother",
+      "target": "ogallala",
+      "role": "mother",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "midland_cheyenne 2_ogallala_father",
+      "target": "ogallala",
+      "role": "father",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "rockhill",
+      "target": "rockhill_cheyenne 3_ogallala_mother",
+      "role": "mother",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "cheyenne 3",
+      "target": "rockhill_cheyenne 3_ogallala_mother",
+      "role": "father",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "midland",
+      "target": "midland_cheyenne 2_ogallala_father",
+      "role": "mother",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "cheyenne 2",
+      "target": "midland_cheyenne 2_ogallala_father",
+      "role": "father",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "cheyenne 3",
+      "role": "mother",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax_fragaria ovaris_cheyenne 3_grandfather",
+      "target": "cheyenne 3",
+      "role": "father",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "fragaria ovalis_A36979",
+      "target": "cheyenne 2",
+      "role": "mother",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "cheyenne 2",
+      "role": "father",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__fragaria ovalis_A36979",
+      "target": "fragaria ovalis_A36979",
+      "role": "mother",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__fragaria ovalis_A36979",
+      "target": "fragaria ovalis_A36979",
+      "role": "father",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "fairfax_fragaria ovaris_cheyenne 3_grandfather",
+      "role": "mother",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "fragaria ovaris_cheyenne 3_grandfather",
+      "target": "fairfax_fragaria ovaris_cheyenne 3_grandfather",
+      "role": "father",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__fragaria ovaris_cheyenne 3_grandfather",
+      "target": "fragaria ovaris_cheyenne 3_grandfather",
+      "role": "mother",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__fragaria ovaris_cheyenne 3_grandfather",
+      "target": "fragaria ovaris_cheyenne 3_grandfather",
+      "role": "father",
+      "source_id": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist"
+    }
+  },
+  {
+    "data": {
+      "source": "blakemore",
+      "target": "parker",
+      "role": "mother",
+      "source_id": "https://www.ars-grin.gov/npgs/pi_books/scans/pi200pt2.pdf?#page=181"
+    }
+  },
+  {
+    "data": {
+      "source": "sparta",
+      "target": "parker",
+      "role": "father",
+      "source_id": "https://www.ars-grin.gov/npgs/pi_books/scans/pi200pt2.pdf?#page=181"
+    }
+  },
+  {
+    "data": {
+      "source": "montana",
+      "target": "radiance",
+      "role": "mother",
+      "source_id": "https://www.ars-grin.gov/npgs/pi_books/scans/pi200pt2.pdf?#page=181"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__radiance",
+      "target": "radiance",
+      "role": "father",
+      "source_id": "https://www.ars-grin.gov/npgs/pi_books/scans/pi200pt2.pdf?#page=181"
+    }
+  },
+  {
+    "data": {
+      "source": "blakemore",
+      "target": "riogrande",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__riogrande",
+      "target": "riogrande",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "(C×M)10",
+      "target": "shelton",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "(P8B×H14B)2",
+      "target": "shelton",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "chesapeake",
+      "target": "(C×M)10",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "marshall",
+      "target": "(C×M)10",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "P8B",
+      "target": "(P8B×H14B)2",
+      "role": "mother",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "H14B",
+      "target": "(P8B×H14B)2",
+      "role": "father",
+      "source_id": "https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8"
+    }
+  },
+  {
+    "data": {
+      "source": "red sugar_howard 17_simcoe_mother",
+      "target": "simcoe",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "delecto_cassandra_simcoe_father",
+      "target": "simcoe",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "red sugar",
+      "target": "red sugar_howard 17_simcoe_mother",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "red sugar_howard 17_simcoe_mother",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "delecto",
+      "target": "delecto_cassandra_simcoe_father",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "cassandra",
+      "target": "delecto_cassandra_simcoe_father",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "midland",
+      "target": "starkrimson",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "fairpeake",
+      "target": "starkrimson",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "simcoe_catskill_strafford_mother",
+      "target": "strafford",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "tupper_fairfax_strafford_mother",
+      "target": "strafford",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "simcoe",
+      "target": "simcoe_catskill_strafford_mother",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "catskill",
+      "target": "simcoe_catskill_strafford_mother",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "tupper",
+      "target": "tupper_fairfax_strafford_mother",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "tupper_fairfax_strafford_mother",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "tenn_230",
+      "target": "tennessean",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "tenn_586",
+      "target": "tennessean",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "missionary",
+      "target": "tenn_230",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "tenn_230",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "burgundy",
+      "target": "trumpeter",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17 selfed_trumpeter_father",
+      "target": "trumpeter",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "howard 17 selfed_trumpeter_father",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "howard 17 selfed_trumpeter_father",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "lindalicious",
+      "target": "utah shipper",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "catskill",
+      "target": "utah shipper",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "deutsch evern",
+      "target": "xenion",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "valentine",
+      "target": "xenion",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 405"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 39.117_4",
+      "target": "wiltguard",
+      "role": "mother",
+      "source_id": "https://californiaagriculture.org/article/113346-new-strawberry-varieties-fresno-torrey-wiltguard-for-california-growing-areas.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "Cal. 39.96_18",
+      "target": "wiltguard",
+      "role": "father",
+      "source_id": "https://californiaagriculture.org/article/113346-new-strawberry-varieties-fresno-torrey-wiltguard-for-california-growing-areas.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "corvallis",
+      "target": "wisconsin 214",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 252"
+    }
+  },
+  {
+    "data": {
+      "source": "wisconsin 7128",
+      "target": "wisconsin 214",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 252"
+    }
+  },
+  {
+    "data": {
+      "source": "wisconsin 78",
+      "target": "wisconsin 7128",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 252"
+    }
+  },
+  {
+    "data": {
+      "source": "wisconsin 134",
+      "target": "wisconsin 7128",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 252"
+    }
+  },
+  {
+    "data": {
+      "source": "beaver",
+      "target": "wisconsin 78",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 252"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "wisconsin 78",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 252"
+    }
+  },
+  {
+    "data": {
+      "source": "vanguard",
+      "target": "wisconsin 134",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 252"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "wisconsin 134",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 252"
+    }
+  },
+  {
+    "data": {
+      "source": "wisconsin 214",
+      "target": "wisconsin queen",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 252"
+    }
+  },
+  {
+    "data": {
+      "source": "wisconsin_6_2",
+      "target": "wisconsin queen",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 252"
+    }
+  },
+  {
+    "data": {
+      "source": "spangsbjerg 7551",
+      "target": "spangsbjerg ydun",
+      "role": "mother",
+      "source_id": "https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21"
+    }
+  },
+  {
+    "data": {
+      "source": "culver",
+      "target": "spangsbjerg ydun",
+      "role": "father",
+      "source_id": "https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21"
+    }
+  },
+  {
+    "data": {
+      "source": "spate von leopoldshall",
+      "target": "spangsbjerg 7551",
+      "role": "mother",
+      "source_id": "https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21"
+    }
+  },
+  {
+    "data": {
+      "source": "deutsch evern",
+      "target": "spangsbjerg 7551",
+      "role": "father",
+      "source_id": "https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21"
+    }
+  },
+  {
+    "data": {
+      "source": "spangsbjerg 7551",
+      "target": "spangsbjerg freja",
+      "role": "mother",
+      "source_id": "https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21"
+    }
+  },
+  {
+    "data": {
+      "source": "culver",
+      "target": "spangsbjerg freja",
+      "role": "father",
+      "source_id": "https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21"
+    }
+  },
+  {
+    "data": {
+      "source": "spangsbjerg 7551",
+      "target": "spangsbjerg rubin",
+      "role": "mother",
+      "source_id": "https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21"
+    }
+  },
+  {
+    "data": {
+      "source": "culver",
+      "target": "spangsbjerg rubin",
+      "role": "father",
+      "source_id": "https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21"
+    }
+  },
+  {
+    "data": {
+      "source": "comet",
+      "target": "spate von leopoldshall",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 419"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__spate von leopoldshall",
+      "target": "spate von leopoldshall",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 419"
+    }
+  },
+  {
+    "data": {
+      "source": "early jersey giant",
+      "target": "rockhill",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 169"
+    }
+  },
+  {
+    "data": {
+      "source": "progressive",
+      "target": "rockhill",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 169"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "beaver",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 402"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__beaver",
+      "target": "beaver",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 402"
+    }
+  },
+  {
+    "data": {
+      "source": "sparkle",
+      "target": "erie",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 402"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "erie",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 402"
+    }
+  },
+  {
+    "data": {
+      "source": "chesapeake",
+      "target": "starbright",
+      "role": "mother",
+      "source_id": "https://journal.americanpomological.org/index.php/jofaps/article/view/486/490"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "starbright",
+      "role": "father",
+      "source_id": "https://journal.americanpomological.org/index.php/jofaps/article/view/486/490"
+    }
+  },
+  {
+    "data": {
+      "source": "chesapeake",
+      "target": "red sugar",
+      "role": "mother",
+      "source_id": "https://journal.americanpomological.org/index.php/jofaps/article/view/486/490"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "red sugar",
+      "role": "father",
+      "source_id": "https://journal.americanpomological.org/index.php/jofaps/article/view/486/490"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__willard",
+      "target": "willard",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__willard",
+      "target": "willard",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__santiago de chilie",
+      "target": "santiago de chilie",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__santiago de chilie",
+      "target": "santiago de chilie",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "kellogg's prize",
+      "target": "mastodon",
+      "role": "mother",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 169"
+    }
+  },
+  {
+    "data": {
+      "source": "superb",
+      "target": "mastodon",
+      "role": "father",
+      "source_id": "Darrow（1966）The Strawberry: History, Breeding and Physiology, 169"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__kellogg's marvel",
+      "target": "kellogg's marvel",
+      "role": "mother",
+      "source_id": "https://www.gutenberg.org/ebooks/57123"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__kellogg's marvel",
+      "target": "kellogg's marvel",
+      "role": "father",
+      "source_id": "https://www.gutenberg.org/ebooks/57123"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__kellogg's prize",
+      "target": "kellogg's prize",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__kellogg's prize",
+      "target": "kellogg's prize",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "sparta",
+      "role": "mother",
+      "source_id": "https://www.mhs.mb.ca/docs/prairiegarden/1957PrairieGarden.pdf?#page=45"
+    }
+  },
+  {
+    "data": {
+      "source": "gem",
+      "target": "sparta",
+      "role": "father",
+      "source_id": "https://www.mhs.mb.ca/docs/prairiegarden/1957PrairieGarden.pdf?#page=45"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__delecto",
+      "target": "delecto",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__delecto",
+      "target": "delecto",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "bubach",
+      "target": "cassandra",
+      "role": "mother",
+      "source_id": "https://publications.gc.ca/collections/collection_2016/aac-aafc/agrhist/A12-2-80-1929-eng.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__cassandra",
+      "target": "cassandra",
+      "role": "father",
+      "source_id": "https://publications.gc.ca/collections/collection_2016/aac-aafc/agrhist/A12-2-80-1929-eng.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "ettersburg 214",
+      "target": "tupper",
+      "role": "mother",
+      "source_id": "https://publications.gc.ca/collections/collection_2015/aac-aafc/A43-621-1951-eng.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "cassandra",
+      "target": "tupper",
+      "role": "father",
+      "source_id": "https://publications.gc.ca/collections/collection_2015/aac-aafc/A43-621-1951-eng.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "fairfax",
+      "target": "lindalicious",
+      "role": "mother",
+      "source_id": "https://www.researchgate.net/publication/403961938_Fairfax_Strawberry-Its_Origin_and_Use_in_Breeding"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__lindalicious",
+      "target": "lindalicious",
+      "role": "father",
+      "source_id": "https://www.researchgate.net/publication/403961938_Fairfax_Strawberry-Its_Origin_and_Use_in_Breeding"
+    }
+  },
+  {
+    "data": {
+      "source": "ettersburg 121",
+      "target": "corvallis",
+      "role": "mother",
+      "source_id": "https://oregonnews.uoregon.edu/lccn/sn90066132/1930-12-29/ed-1/seq-8"
+    }
+  },
+  {
+    "data": {
+      "source": "marshall",
+      "target": "corvallis",
+      "role": "father",
+      "source_id": "https://oregonnews.uoregon.edu/lccn/sn90066132/1930-12-29/ed-1/seq-8"
+    }
+  },
+  {
+    "data": {
+      "source": "pocomoke",
+      "target": "vanguard",
+      "role": "mother",
+      "source_id": "https://publications.gc.ca/collections/collection_2024/aac-aafc/A51-49-1926-eng.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "early ozark",
+      "target": "vanguard",
+      "role": "father",
+      "source_id": "https://publications.gc.ca/collections/collection_2024/aac-aafc/A51-49-1926-eng.pdf"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "camden",
+      "role": "mother",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22"
+    }
+  },
+  {
+    "data": {
+      "source": "marshall",
+      "target": "camden",
+      "role": "father",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "cato",
+      "role": "mother",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22"
+    }
+  },
+  {
+    "data": {
+      "source": "marshall",
+      "target": "cato",
+      "role": "father",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "clermont",
+      "role": "mother",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22"
+    }
+  },
+  {
+    "data": {
+      "source": "marshall",
+      "target": "clermont",
+      "role": "father",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22"
+    }
+  },
+  {
+    "data": {
+      "source": "howard 17",
+      "target": "culver",
+      "role": "mother",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22"
+    }
+  },
+  {
+    "data": {
+      "source": "marshall",
+      "target": "culver",
+      "role": "father",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22"
+    }
+  },
+  {
+    "data": {
+      "source": "progressive",
+      "target": "gem",
+      "role": "mother",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_strawberry_and_its_cultivation_in_Canada_%28IA_strawberryitscul00davi%29.pdf?#page=36"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__gem",
+      "target": "gem",
+      "role": "father",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_strawberry_and_its_cultivation_in_Canada_%28IA_strawberryitscul00davi%29.pdf?#page=36"
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__etterberg 124",
+      "target": "etterberg 124",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__etterberg 124",
+      "target": "etterberg 124",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_mother__pocomoke",
+      "target": "pocomoke",
+      "role": "mother",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "unknown_father__pocomoke",
+      "target": "pocomoke",
+      "role": "father",
+      "source_id": ""
+    }
+  },
+  {
+    "data": {
+      "source": "excelsior",
+      "target": "Early Ozark",
+      "role": "mother",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Flansburgh%27s_1913_catalog_-_strawberry_plants_and_other_small_fruits_%28IA_CAT31293871%29.pdf#page=18"
+    }
+  },
+  {
+    "data": {
+      "source": "aroma",
+      "target": "Early Ozark",
+      "role": "father",
+      "source_id": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Flansburgh%27s_1913_catalog_-_strawberry_plants_and_other_small_fruits_%28IA_CAT31293871%29.pdf#page=18"
     }
   }
 ]

@@ -192,8 +192,8 @@ Cal. 35.107_2,Cal. 35.107_2,,,unknown,unknown,"Blakemore, Nich Ohmer, Redheart, 
 Cal. 36.48_1,Cal. 36.48_1,,,unknown,unknown,"Blakemore, Nich Ohmer, Redheart, Ruby, B.H. 14, N.Y. 4626, U.S.D.A. 543, U.S.D.A. 634を祖先に含む。",,https://californiaagriculture.org/article/113346-new-strawberry-varieties-fresno-torrey-wiltguard-for-california-growing-areas,2025/12/29
 Cal. 37.20_45,Cal. 37.20_45,,,unknown,unknown,親にDriscoll J-6があることは分かっているが、詳細が不明。,,https://www.ars-grin.gov/npgs/pi_books/scans/pi200pt2.pdf,2025/12/29
 Cal. 370.14,Cal. 370.14,,,Cal. 720,Cal. 177.21,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
-Cal. 39.117_4,Cal. 39.117_4,,,unknown,unknown,cupertinoの姉妹であるらしい。,,https://californiaagriculture.org/article/113346-new-strawberry-varieties-fresno-torrey-wiltguard-for-california-growing-areas,2025/12/29
-Cal. 39.82_19,Cal. 39.82_19,,,unknown,unknown,"祖先には次の系統が含まれているという: US 543, US 634, NY 634 Banner, Blakemore, Narcissa, Nich Ohmer",,Bringhurst and Voth(1980; https://doaj.org/article/032f658f41154ef68fdb18f1a2257cbf),2025/12/27
+Cal. 39.117_4,Cal. 39.117_4,,,Cal. 611.4,Cal. 468.4,,,https://californiaagriculture.org/article/113346-new-strawberry-varieties-fresno-torrey-wiltguard-for-california-growing-areas,2025/12/29
+Cal. 39.82_19,Cal. 39.82_19（Cal. 794_19）,,,unknown,unknown,"祖先には次の系統が含まれているという: US 543, US 634, NY 634 Banner, Blakemore, Narcissa, Nich Ohmer",,Bringhurst and Voth(1980; https://doaj.org/article/032f658f41154ef68fdb18f1a2257cbf),2025/12/27
 Cal. 39.96_18,Cal. 39.96_18,,,Cal. 35.107_2,Cal. 36.48_1,,,https://californiaagriculture.org/article/113346-new-strawberry-varieties-fresno-torrey-wiltguard-for-california-growing-areas,2025/12/29
 Cal. 42.8_16,Cal. 42.8_16,,,sierra,Cal. 752.23,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
 Cal. 46.5_1,Cal. 46.5_1,,,unknown,unknown,情報を募集しています。,,,2025/12/27
@@ -225,7 +225,7 @@ Cal. Z9,Cal. Z9,,,banner,fendalcino,,,Harold(1945; https://dp.la/item/0d4891030c
 cambridge favourite,Cambridge Favourite,,,etter_seedling_avant tout,blakemore,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, 16章)",2025/12/30
 capt. jack,Capt. Jack,,,unknown,unknown,Wilson seedlingの提案有。,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
 catskill,Catskill,,,marshall,howard 17,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
-celine,セリーヌ,1993,株式会社ホーブ(北海道),oishisikinari,kaho,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=3754&LANGUAGE=Japanese,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=3754&LANGUAGE=Japanese),2025/12/27
+celine,セリーヌ,1993,株式会社ホーブ(北海道),oishishikinari,kaho,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=3754&LANGUAGE=Japanese,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=3754&LANGUAGE=Japanese),2025/12/27
 celine_mishokeito,セリーヌ実生系統,,,celine,celine,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=15007&LANGUAGE=Japanese,植木ら(2007; https://agriknowledge.affrc.go.jp/RN/2010740533),2025/12/27
 chandler,Chandler,1984,,douglas,Cal. 72.361_105,,https://patents.google.com/patent/USPP5262P/en,Brooks and Olmo(1984; https://journals.ashs.org/view/journals/hortsci/19/3/article-p359.xml),2025/12/28
 chibaS4go,千葉S4号(チーバベリー),2015,千葉県,02_19_chibaS4go_mother,tochiotome,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=24428&LANGUAGE=Japanese,前田ら(2014; https://cir.nii.ac.jp/crid/1050282813729222272),2025/12/28
@@ -238,7 +238,9 @@ crescent,Crescent,,,hovey,new jersey scarlet,,,"Darrow(1966; https://archive.org
 crimson monarch,Crimson Monarch,,,unknown,unknown,,,,2025/12/28
 cruz,Cruz,,,Cal. 37.20_45,sequoia,,,https://www.ars-grin.gov/npgs/pi_books/scans/pi210.pdf?utm_source=chatgpt.com,2025/12/27
 cumberland triumph,Cumberland Triumph,,,green prolific,unknown,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
-cyclone,Cyclone,,,crescent,cumberland triumph,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
+cyclone,Cyclone,,,1_3713_cyclone_mother,68_3702_cyclone_father,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
+1_3713_cyclone_mother,1_3713,,,rockhill,rockhill,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 152",2026/12/30
+68_3702_cyclone_father,68_3702,,,beaver,dorsett,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology",2026/12/30
 D_40_47_1_12_father,D_40,,,donner,hokowase,,,峯岸ら(1994; https://agriknowledge.affrc.go.jp/RN/2010530665),2025/12/26
 D8_04,D8_04,,,dover,83118_41,,,曽根ら(2017; https://cir.nii.ac.jp/crid/1390009224870840448),2025/12/26
 D8_4_A65_mother,D8_5,,,unknown,unknown,,,岡_2018,2025/12/24
@@ -265,7 +267,7 @@ ettersburg 20,Ettersburg 20,,,rose etterburg,f. chiloensis_ettersburg 20_father,
 ettersburg 80,Ettersburg 80,,,rose etterburg_unknown_seedling,ettersburg 20,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
 ettersburg_mishokeito,Ettersburg実生系統,,,ettersburg,ettersburg,Ettersburgは系統群の名称で、具体的な系統名は分かりませんでした。情報を募集しています。,,北海道立総合研究機構(https://www.hro.or.jp/agricultural/center/result/kenkyuseika/gaiyosho/S48gaiyo/1972068.htm),2025/12/29
 euresko,Euresko,,,unknown,ettersburg 20,"母本はCheasapeakeかRose Ettersburg, 父本はEttersburg 20ではないかという意見がある。",,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
-everberry,エバーベリー,1991,独立行政法人農業・食品産業技術総合研究機構,oishisikinari,haruyoi,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=2884&LANGUAGE=Japanese,五十嵐ら(1994; https://agriknowledge.affrc.go.jp/RN/2010502006),2025/12/27
+everberry,エバーベリー,1991,独立行政法人農業・食品産業技術総合研究機構,oishishikinari,haruyoi,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=2884&LANGUAGE=Japanese,五十嵐ら(1994; https://agriknowledge.affrc.go.jp/RN/2010502006),2025/12/27
 f. chiloensis_ettersburg 20_father,Fragaria chiloensis,,,unknown,unknown,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
 f. chiloensis_father_U.S.D.A.836,Fragaria chiloensis,,,unknown,unknown,エクアドルのambato産とのこと,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
 f. chiloensis_mother_US_Oreg.812,Fragaria chiloensis,,,unknown,unknown,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
@@ -452,7 +454,7 @@ miyagiVS1go,みやぎVS1号,1998,宮城県,pajaro,morioka16go,,https://www.hinshu2.maff
 miyazaki,宮崎,,,unknown,unknown,情報を募集しています,,,2025/12/24
 miyazaki_the sun_benizuru_mother,宮崎×The sun,,,miyazaki,the sun,同じ組み合わせの久留米と同一であるかは不明。ここでは別物として扱った。,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, 16章)",2025/12/30
 miyazakinatsuharuka,みやざきなつはるか,2010,宮崎県,01_23_4,sweetcharmy,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=19203&LANGUAGE=Japanese,野崎(2011; https://agriknowledge.affrc.go.jp/RN/2010811032),2025/12/26
-miyoshi,みよし,1987,徳島県,himesodachi,oishisikinari,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=1324&LANGUAGE=Japanese,川下(1988; https://agriknowledge.affrc.go.jp/RN/2010400184),2025/12/27
+miyoshi,みよし,1987,徳島県,himesodachi,oishishikinari,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=1324&LANGUAGE=Japanese,川下(1988; https://agriknowledge.affrc.go.jp/RN/2010400184),2025/12/27
 miyoshi_kurume48go,みよし×久留米48号,,,miyoshi,kurume48go,,,徳島県(https://www.pref.tokushima.lg.jp/file/attachment/432003.pdf),2025/12/29
 miyoshi_misyokeito,みよし実生系統,,,miyoshi,miyoshi,,,徳島県(https://www.pref.tokushima.lg.jp/file/attachment/432003.pdf),2025/12/29
 miyoshi_summerberry,みよし×サマーベリー,,,miyoshi,summerberry,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=12574&LANGUAGE=Japanese,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=12574&LANGUAGE=Japanese),2025/12/27
@@ -495,9 +497,9 @@ nyoho_shizutakara,女峰×しずたから,,,nyoho,shizutakara,,,鹿野ら(2006; https://ag
 nyoho_summerberry,女峰×サマーベリー,,,nyoho,summerberry,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=12574&LANGUAGE=Japanese,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=12574&LANGUAGE=Japanese),2025/12/27
 nyoho_syuko,女峰×秀紅,,,nyoho,syuko,,,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=7089&LANGUAGE=Japanese),2025/12/30
 oicberry,おいCベリー,2012,国立研究開発法人農業・食品産業技術総合研究機構?,9505_05,sachinoka,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=22113&LANGUAGE=Japanese,曽根ら(2017; https://cir.nii.ac.jp/crid/1390009224870840448),2025/12/26
-oishisikinari,大石四季成,,,Institute X2,oishisikinari1go,,,高橋(2006; https://agriknowledge.affrc.go.jp/RN/2010731078),2025/12/27
-oishisikinari1go,大石四季成1号,,,crimson monarch,hoko_oishikinari1go_father,,,高橋(2006; https://agriknowledge.affrc.go.jp/RN/2010731078),2025/12/27
-oishisikinari2go,大石四季成2号,,,unknown,unknown,情報を募集しています,,,2025/12/27
+oishishikinari,大石四季成,,,Institute X2,oishishikinari1go,,,高橋(2006; https://agriknowledge.affrc.go.jp/RN/2010731078),2025/12/27
+oishishikinari1go,大石四季成1号,,,crimson monarch,hoko_oishikinari1go_father,,,高橋(2006; https://agriknowledge.affrc.go.jp/RN/2010731078),2025/12/27
+oishishikinari2go,大石四季成2号,,,unknown,unknown,情報を募集しています,,,2025/12/27
 oita3go,大分3号,,,sagahonoka,tochiotome,,,佐藤ら(2011; https://agriknowledge.affrc.go.jp/RN/2030831504.pdf),2025/12/29
 oita6go,大分6号(ベリーツ),2021,大分県,oita3go,kaorino,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=28275&LANGUAGE=Japanese,池永ら(2020;https://pref.oita.jp/uploaded/attachment/2181600.pdf),2025/12/29
 okimi,おおきみ,2011,"
@@ -515,7 +517,7 @@ pajaro_misho_kodai,Pajaro実生後代系統,,,pajaro,pajaro,,,,2026/1/1
 pan american,Pan American,,,bubach,van deman,Bismarck の枝変わり。Bismarckと同じ親であるとして記載。,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
 pathfinder,Pathfinder,,,howard 17,aberdeen,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
 peastro,ピーストロ,2001,愛知県,akanekko_aiberry,rindamore_toyonoka,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=8946&LANGUAGE=Japanese,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=8946&LANGUAGE=Japanese),2025/12/27
-pechika,ペチカ,1995,株式会社ホーブ(北海道),oishisikinari2go,summerberry,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=4293&LANGUAGE=Japanese,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=4293&LANGUAGE=Japanese),2025/12/27
+pechika,ペチカ,1995,株式会社ホーブ(北海道),oishishikinari2go,summerberry,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=4293&LANGUAGE=Japanese,登録品種データベース(https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=4293&LANGUAGE=Japanese),2025/12/27
 pickerproof,Pickerproof,,,lulu,hoffman,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
 pocahontas,Pocahontas,,,tennessee shipper,midland,,,"Darrow(1966; https://archive.org/details/strawberryhistor00darr/page/n525/mode/1up, IV)",2025/12/30
 porichigo,ぽりっちご,2024,国立研究開発法人農業・食品産業技術総合研究機構,08a05_07,sachinoka,,https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=30608&LANGUAGE=Japanese,農研機構ホームページ(https://www.naro.go.jp/collab/breed/0300/0301/143048.html),2025/12/31
@@ -620,8 +622,8 @@ the sun,The sun(ザサン),,,unknown,unknown,情報を募集しています。,,,2025/12/24
 tioga,Tioga,,,Cal. 42.8_16,lassen,,,https://californiaagriculture.org/api/v1/articles/113055-tioga-a-new-california-strawberry.pdf,2025/12/29
 tochigi20go,栃木20号,,,98_28_2,94_2_8,,,重野ら(2015; https://agriknowledge.affrc.go.jp/RN/2030900718),2025/12/26
 tochigi21go,栃木21号,,,99_33_2,akihime,,,,2025/12/25
-tochigi24go,栃木24号,,,97_77_1,tonehoppe,,,,
-tochigi25go,栃木25号,,,tochigi24go,00_25_1,,,,
+tochigi24go,栃木24号,,,97_77_1,tonehoppe,,,,2026/12/28
+tochigi25go,栃木25号,,,tochigi24go,00_25_1,,,,2026/12/28
 tochigi26go,栃木26号,,,unknown,unknown,"情報を募集しています。栃の峰, No221, No227, とちおとめを素材に育成されたとのこと(鶴見ら, 2020; https://agriknowledge.affrc.go.jp/RN/2010935163)。",,,2025/12/25
 tochigi32go,栃木32号,,,tochigi21go,amaotome,,,大橋ら(2020; https://cir.nii.ac.jp/crid/1524232505154686592),2025/12/25
 tochigii27go,栃木i27号(スカイベリー),2014,栃木県,00_24_1,tochigi20go,商標名: スカイベリー(https://www.pref.tochigi.lg.jp/g61/hinsyu/tochigii27.html),https://www.hinshu2.maff.go.jp/vips/cmm/apCMM112.aspx?TOUROKU_NO=23749&LANGUAGE=Japanese,重野ら(2015; https://agriknowledge.affrc.go.jp/RN/2030900718),2025/12/26
@@ -809,6 +811,7 @@ gaviota,Gaviota,1998,University of California,Cal. 87.112_6,Cal. 88.270_1,,USPP1
 elegance,Elegance,,,EM834_elegance_mother,EM1033_elegance_father,,,https://www.actahort.org/books/1049/1049_32.htm,2026/4/11
 EM834_elegance_mother,EM834,,,honeoye,ITA80-52-1,,,https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23,2026/4/11
 EM1033_elegance_father,EM1033,,,alice,EM606_EM1033_father,,,https://centaur.reading.ac.uk/66695/1/19026818_Anatnaviciute_thesis.pdf#page=23,2026/4/11
+EM606_EM1033_father,EM606,,,unknown,unknown,,,,2026/12/29
 ken muir,Ken Muir,,,EM834_elegance_mother,EM1267_ken muir_father,,,https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf,2026/12/27
 EM1267_ken muir_father,EM1267,,,unknown,unknown,,,,2026/12/29
 EM1696,EM1696,,,EM1326_EM1696_mother,EM1033_elegance_father,,,https://www.sscr.org.uk/sites/www.sscr.org.uk/files/soft%20fruit/Strawberry_Breeding_EMR.pdf,2026/12/27
@@ -908,7 +911,7 @@ bogota,Bogota,,,Zb. 53. 116,tago,,,https://www.vitis-vea.de/volltext/W0%2026%202
 micmac,Micmac,,,tioga,K61_87_micmac_father,,,Can. J. Plant Sci. 58: 903-904 (1978),2026/4/16
 K61_87_micmac_father,K61_87,,,guardsman,guardsman,,,Can. J. Plant Sci. 58: 903-904 (1978),2026/4/16
 cavendish,Cavendish,1999,Agriculture and Agri-Food Canada,glooscap,annapolis,,USPP11110P(https://patents.google.com/patent/USPP11110P/en),https://patents.google.com/patent/USPP11110P/en,2026/4/16
-annapolis,Annapolis,,,K74_5_annapolis_mother,earlinglow,,,https://patents.google.com/patent/USPP11110P/en,2026/4/16
+annapolis,Annapolis,,,K74_5_annapolis_mother,earliglow,,,https://patents.google.com/patent/USPP11110P/en,2026/4/16
 K74_5_annapolis_mother,K74_5,,,micmac,raritan,,,https://patents.google.com/patent/USPP11110P/en,2026/4/16
 jessie,Jessie,,,sharpless,miner,,,https://archive.org/details/smallfruitsofnew00hedr/page/626/mode/2up,2026/4/17
 st williams,St. Williams,,,guardsman,V6747R_6,,,Can. J. plant Sci. 73: 297-300 (1993),2026/4/17
@@ -1070,3 +1073,102 @@ juspa,Juspa,,,jucunda,sparkle,,,"Darrow（1966）The Strawberry: History, Breeding
 fulton,Fulton,,,starbright,pathfinder,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 152",2026/12/29
 midway,Midway,,,dixieland,temple,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 152",2026/12/29
 revada,Revada,,,ada herzberg,auchincruive climax,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 152",2026/12/29
+cheyenne 1,Cheyenne 1,,,dorsett,Fragaria ovalis,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+campbell,Campbell,,,Cal. 177.21,Cal. 103.22,,,https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf,2026/12/30
+cupetino,Cupertino,,,Cal. 611.4,Cal. 468.4,,,https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf,2026/12/30
+Cal. 611.4,Cal. 611.4,,,Cal. 168.3,Cal. 186.1,,,https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf,2026/12/30
+Cal. 168.3,Cal. 168.3,,,Cal. 103.22,Cal. 86.6,,,https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf,2026/12/30
+Cal. 186.1,Cal. 186.1,,,Cal. 7.9a,Cal. 86.5,,,https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf,2026/12/30
+Cal. 7.9a,Cal. 7.9a,,,blakemore,nich ohmer,,,https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf,2026/12/30
+Cal. 86.5,Cal. 86.5,,,Cal. Z11,U.S.D.A.634,,,https://www.survivorlibrary.com/library/breeding_and_testing_strawberry_varieties_1949.pdf,2026/12/30
+eden,Eden,,,dresden,fairfax,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+fletcher,Fletcher,,,midland,suwannee,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+frontenac,Frontenac,,,erie,fairpeake_dresden_frontenac_father,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+fairpeake_dresden_frontenac_father,fairpeake×dresden,,,fairpeake,dresden,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+great bay,Great Bay,,,simcoe,catskill,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+grenadier,Grenadier,,,valentine,fairfax,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+hebron,Hebron,,,C8C,P8B_H14B,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+P8B_H14B,P8B×H14B,,,P8B,H14B,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+C8C,C8C,,,C8B,C8B,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+C8B,C8B,,,C8A,C8A,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+C8A,C8A,,,chesapeake,chesapeake,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+P8B,P8B,,,P8A,P8A,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+P8A,P8A,,,progressive,progressive,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+H14B,H14B,,,H14A,H14A,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+H14A,H14A,,,howard 17,howard 17,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+howe,Howe,,,red sugar_howard 17_howe_mother,willard_santiago de chile_howe_father,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+red sugar_howard 17_howe_mother,Red sugar×Howard 17,,,red sugar,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+willard_santiago de chile_howe_father,Willard×Santiago de chile,,,willard,santiago de chile,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+july morn,July Morn,,,redheart,NJ_5,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+NJ_5,NJ_5,,,mastodon,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+Institute X2,Institute X2,,,Cal. 638_45,Cal. 39.82_19,農研機構は花粉親をCal. 794_19と記す。Pajaroの子房親の子房親に同一者が登場するが（https://www.cyberfruit.info/book-poster/scientific-posters/cle%20des%20champs.pdf）、別資料ではCal. 39.82-19との表記もある。このため、Cal. 794_19はCal. 39.82-19と同一とみなして登録する。,,https://www.naro.go.jp/org/tarc/to-noken/DB/DATA/007/007-158.pdf?#page=2,2026/12/30
+Institute Z4,Institute Z4,,,Cal. 800_13,Cal. 814_6,"U.S.D.A.634, U.S.D.A.543を祖先に含む。",,https://www.naro.go.jp/org/tarc/to-noken/DB/DATA/007/007-158.pdf?#page=2,2026/12/30
+Cal. 800_13,Cal. 800_13,,,unknown,unknown,,,,2026/12/30
+Cal. 814_6,Cal. 814_6,,,unknown,unknown,,,,2026/12/30
+lustre,Lustre,,,#3001,#3700,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+#3001,#3001,,,howard 17,marvel,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+#3700,#3700,,,#3001,fairfax,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+mildred felten,Mildred Felten,,,fairfax,#3001,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 404",2026/12/30
+ogallala,Ogallala,,,rockhill_cheyenne 3_ogallala_mother,midland_cheyenne 2_ogallala_father,,,https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist,2026/12/30
+rockhill_cheyenne 3_ogallala_mother,rockhill×cheyenne 3,,,rockhill,cheyenne 3,,,https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist,2026/12/30
+midland_cheyenne 2_ogallala_father,midland×cheyenne 2,,,midland,cheyenne 2,,,https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist,2026/12/30
+cheyenne 3,Cheyenne 3,,,fairfax,fairfax_fragaria ovaris_cheyenne 3_grandfather,,,https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist,2026/12/30
+cheyenne 2,Cheyenne 2,,,fragaria ovalis_A36979,fairfax,,,https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist,2026/12/30
+fragaria ovalis_A36979,Fragaria ovalis (A36979),,,unknown,unknown,,,https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist,2026/12/30
+fairfax_fragaria ovaris_cheyenne 3_grandfather,Fairfax×Fragaria ovalis,,,fairfax,fragaria ovaris_cheyenne 3_grandfather,,,https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist,2026/12/30
+fragaria ovaris_cheyenne 3_grandfather,Fragaria ovalis (from Rocky Mountain),,,unknown,unknown,,,https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4433&context=extensionhist,2026/12/30
+parker,Parker,,,blakemore,sparta,,,https://www.ars-grin.gov/npgs/pi_books/scans/pi200pt2.pdf?#page=181,2026/12/30
+radiance,Radiance,,,montana,unknown,Darrow（1966）p.254およびhttps://www.ars-grin.gov/npgs/pi_books/scans/pi200pt2.pdf?#page=181の間に花粉親の相違があるため、不明とする。,,https://www.ars-grin.gov/npgs/pi_books/scans/pi200pt2.pdf?#page=181,2026/12/30
+riogrande,Riogrande,,,blakemore,unknown,花粉親はEttersburg 80の可能性がある。,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+shelton,Shelton,,,(C×M)10,(P8B×H14B)2,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+(C×M)10,(C×M)10,,,chesapeake,marshall,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+(P8B×H14B)2,(P8B×H14B)2,,,P8B,H14B,,,https://portal.ct.gov/-/media/CAES/DOCUMENTS/Publications/Bulletins/B435pdf#page=8,2026/12/30
+simcoe,Simcoe,,,red sugar_howard 17_simcoe_mother,delecto_cassandra_simcoe_father,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+red sugar_howard 17_simcoe_mother,Red sugar×Howard 17,,,red sugar,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+delecto_cassandra_simcoe_father,Delecto×Cassandra,,,delecto,cassandra,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+starkrimson,Starkrimson,,,midland,fairpeake,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+strafford,Strafford,,,simcoe_catskill_strafford_mother,tupper_fairfax_strafford_mother,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+simcoe_catskill_strafford_mother,simcoe_catskill_strafford_mother,,,simcoe,catskill,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+tupper_fairfax_strafford_mother,tupper_fairfax_strafford_mother,,,tupper,fairfax,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+tennessean,Tennessean,,,tenn_230,tenn_586,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+tenn_230,Tenn-230,,,missionary,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+trumpeter,Trumpeter,,,burgundy,howard 17 selfed_trumpeter_father,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+howard 17 selfed_trumpeter_father,Howard 17 selfed,,,howard 17,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+utah shipper,Utah Shipper,,,lindalicious,catskill,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+xenion,Xenion,,,deutsch evern,valentine,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 405",2026/12/30
+wiltguard,Wiltguard,,,Cal. 39.117_4,Cal. 39.96_18,,,https://californiaagriculture.org/article/113346-new-strawberry-varieties-fresno-torrey-wiltguard-for-california-growing-areas.pdf,2026/12/30
+wisconsin 214,Wisconsin 214,,,corvallis,wisconsin 7128,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 252",2026/12/30
+wisconsin 7128,Wisconsin 7128,,,wisconsin 78,wisconsin 134,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 252",2026/12/30
+wisconsin 78,Wisconsin 78,,,beaver,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 252",2026/12/30
+wisconsin 134,Wisconsin 134,,,vanguard,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 252",2026/12/30
+wisconsin queen,Wisconsin Queen,,,wisconsin 214,wisconsin_6_2,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 252",2026/12/30
+spangsbjerg ydun,Spangsbjerg Ydun,,,spangsbjerg 7551,culver,,,https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21,2026/12/30
+spangsbjerg 7551,Spangsbjerg 7551 (Mangfold),,,spate von leopoldshall,deutsch evern,,,https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21,2026/12/30
+spangsbjerg freja,Spangsbjerg Freja,,,spangsbjerg 7551,culver,,,https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21,2026/12/30
+spangsbjerg rubin,Spangsbjerg Rubin,,,spangsbjerg 7551,culver,,,https://dcapub.au.dk/pub/planteavl_52_539.pdf?#page=21,2026/12/30
+spate von leopoldshall,Spate von Leopoldshall,,,comet,unknown,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 419",2026/12/30
+rockhill,Rockhill,,,early jersey giant,progressive,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 169",2026/12/31
+beaver,Beaver,,,howard 17,unknown,花粉親はBurrillの可能性がある。,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+erie,Erie,,,sparkle,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+starbright,Starbright,,,chesapeake,fairfax,,,https://journal.americanpomological.org/index.php/jofaps/article/view/486/490,2026/12/31
+red sugar,Red Sugar,,,chesapeake,fairfax,,,https://journal.americanpomological.org/index.php/jofaps/article/view/486/490,2026/12/31
+willard,Willard,,,unknown,unknown,,,,2026/12/31
+santiago de chilie,Santiago de Chilie,,,unknown,unknown,,,,2026/12/31
+mastodon,Mastodon(everbear),,,kellogg's prize,superb,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 169",2026/12/31
+kellogg's marvel,Kellogg's Marvel,,,unknown,unknown,おそらくはSenator Dunlap×Warfield,,https://www.gutenberg.org/ebooks/57123,2026/12/31
+kellogg's prize,Kellogg's Prize,,,unknown,unknown,,,,2026/12/31
+sparta,Sparta,,,fairfax,gem,自然交雑のため、親は反対である可能性がある。,,https://www.mhs.mb.ca/docs/prairiegarden/1957PrairieGarden.pdf?#page=45,2026/12/31
+delecto,Delecto,,,unknown,unknown,,,,2026/12/31
+cassandra,Cassandra,,,bubach,unknown,Bubachの実生,,https://publications.gc.ca/collections/collection_2016/aac-aafc/agrhist/A12-2-80-1929-eng.pdf,2026/12/31
+tupper,Tupper,,,ettersburg 214,cassandra,,,https://publications.gc.ca/collections/collection_2015/aac-aafc/A43-621-1951-eng.pdf,2026/12/31
+lindalicious,Lindalicious,,,fairfax,unknown,,,https://www.researchgate.net/publication/403961938_Fairfax_Strawberry-Its_Origin_and_Use_in_Breeding,2026/12/31
+corvallis,Corvallis,,,ettersburg 121,marshall,,,https://oregonnews.uoregon.edu/lccn/sn90066132/1930-12-29/ed-1/seq-8,2026/12/31
+vanguard,Vanguard,,,pocomoke,early ozark,,,https://publications.gc.ca/collections/collection_2024/aac-aafc/A51-49-1926-eng.pdf,2026/12/31
+camden,Camden,,,howard 17,marshall,,,https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22,2026/12/31
+cato,Cato,,,howard 17,marshall,,,https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22,2026/12/31
+clermont,Clermont,,,howard 17,marshall,,,https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22,2026/12/31
+culver,Culver,,,howard 17,marshall,,,https://upload.wikimedia.org/wikipedia/commons/e/e8/Catalog_of_new_fruits_mostly_originated_at_the_New_York_State_Agricultural_Experiment_Station%2C_1937-38_-_New_York_State_Fruit_Testing_Cooperative_Association._%28IA_CAT31351603%29.pdf#page=22,2026/12/31
+gem,Gem(everbear),,,progressive,unknown,Progressiveの実生. 1933年発表の品種. 1911年発表の同名別品種が存在する.,,https://upload.wikimedia.org/wikipedia/commons/d/d2/The_strawberry_and_its_cultivation_in_Canada_%28IA_strawberryitscul00davi%29.pdf?#page=36,2026/12/31
+etterberg 124,Etterberg 124,,,unknown,unknown,,,,2026/12/31
+pocomoke,Pokomoke,,,unknown,unknown,,,,2026/12/31
+Early Ozark,early ozark,,,excelsior,aroma,,,https://upload.wikimedia.org/wikipedia/commons/7/7c/Flansburgh%27s_1913_catalog_-_strawberry_plants_and_other_small_fruits_%28IA_CAT31293871%29.pdf#page=18,2026/12/31

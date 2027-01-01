@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8" />
-  <meta name="pedigree-build" content="ogp-credit-v1">
+  <meta name="pedigree-build" content="ogp-credit-ga4-events-v1">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <title>いちご品種 家系図 | Strawberry Pedigree</title>
@@ -958,6 +958,11 @@ function initWelcomeGuide(){
   if(!skipNext) openGuide(true);
 }
 
+// GA4の計測は表示・保存の動作を妨げない。
+function trackPedigreeEvent(name, params){
+  try{ if(typeof gtag==='function')gtag('event',name,params); }catch(_){}
+}
+
 function captureGraphPng(){
   if(!cy || layoutBusy || !cy.nodes().length || document.getElementById('saveMainPng').disabled) return null;
   const blob=cy.png({output:'blob',bg:'#ffffff',full:false,maxWidth:4096,maxHeight:4096});
@@ -978,6 +983,7 @@ async function saveMainGraphPng(){
       credited=true;
     }catch(err){console.warn('出典欄の追加に失敗しました。元のPNGを保存します。',err);}
     downloadGraphPng(image);
+    trackPedigreeEvent('download_png',{page_type:'main',capture_scope:'viewport'});
     notice.textContent=credited?'出典付きPNG保存を開始しました':'出典欄を追加できなかったため、元のPNGを保存しました';
   }catch(err){notice.textContent='画像の保存に失敗しました。表示範囲を調整してお試しください。';console.error(err);}
   finally{pngExportBusy=false;}

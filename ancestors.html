@@ -11,7 +11,7 @@
   </script>
 
   <meta charset="utf-8" />
-  <meta name="pedigree-build" content="ogp-credit-ga4-v1">
+  <meta name="pedigree-build" content="ogp-credit-ga4-events-v1">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>いちご品種 家系図（祖先のみ表示） | Strawberry Pedigree</title>
   <meta name="description" content="品種名と世代数を指定して、その品種の祖先だけを表示します。青線：父本, 赤線：母本" />
@@ -193,6 +193,14 @@
   let graphReady = false;
   let renderedLabel = '';
   let renderedDepth = 0;
+  let renderedIncludeUnknown = false;
+  let lastTrackedRenderToken = 0;
+
+// GA4の計測は表示・保存の動作を妨げない。
+function trackPedigreeEvent(name, params){
+  try{ if(typeof gtag==='function')gtag('event',name,params); }catch(_){}
+}
+
 
   const UNKNOWN_LABELS = new Set(['unknown', '不明', 'n/a', 'nan']);
 
@@ -210,7 +218,9 @@
     const blob = cy.png({output:'blob', bg:'#ffffff', full, maxWidth:4096, maxHeight:4096});
     if (!(blob instanceof Blob) || !blob.size) throw new Error('PNGを生成できませんでした');
     const part = renderedLabel.replace(/[^\p{L}\p{N}_-]+/gu,'_').slice(0,60) || '品種';
-    return {blob,name:'祖先家系図_' + part + '_' + renderedDepth + '代前_' + (full?'全体':'表示範囲') + '.png'};
+    return {blob,name:'祖先家系図_' + part + '_' + renderedDepth + '代前_' + (full?'全体':'表示範囲') + '.png',
+      analytics:{page_type:'ancestors',cultivar_name:renderedLabel,generation_depth:String(renderedDepth),
+        include_unknown:renderedIncludeUnknown?'yes':'no',capture_scope:full?'full':'viewport'}};
   }
   async function saveGraphPng(){
   if(pngExportBusy)return;
@@ -226,6 +236,7 @@
       credited=true;
     }catch(err){console.warn('出典欄の追加に失敗しました。元のPNGを保存します。',err);}
     downloadGraphPng(image);
+    trackPedigreeEvent('download_png',image.analytics);
     notice.textContent=credited?'出典付きPNG保存を開始しました':'出典欄を追加できなかったため、元のPNGを保存しました';
   }catch(err){notice.textContent='画像の保存に失敗しました。表示範囲を調整してお試しください。';console.error(err);}
   finally{pngExportBusy=false;}
@@ -239,11 +250,13 @@
     return new URL(location.href).searchParams.get(name);
   }
 
-  function setParam(name, value) {
-    const u = new URL(location.href);
-    if (!value) u.searchParams.delete(name);
-    else u.searchParams.set(name, value);
-    history.replaceState({}, '', u.toString());
+  // 1回の表示操作でURLを3度書き換えず、GA4の履歴変更による過剰計測を抑える。
+  function setAncestorParams(label,depth,includeUnknown) {
+    const u=new URL(location.href);
+    u.searchParams.set('name',label);
+    u.searchParams.set('n',String(depth));
+    u.searchParams.set('u',includeUnknown?'1':'0');
+    if(u.toString()!==location.href)history.replaceState({},'',u.toString());
   }
 
   function parseElements(elements) {
@@ -416,7 +429,7 @@ function collectAncestors(startId, depthN, includeUnknown) {
     const myToken = ++renderToken;
     setGraphReady(false);
     document.getElementById('pngNotice').textContent='';
-    setParam('name',label); setParam('n',depth); setParam('u',includeUnknown?'1':'0');
+    setAncestorParams(label,depth,includeUnknown);
     setBadge('描画中…');
     document.getElementById('graphTitle').textContent=label+' の祖先';
     document.getElementById('emptyGraph').hidden=true;
@@ -437,9 +450,14 @@ function collectAncestors(startId, depthN, includeUnknown) {
             padding:40,animate:true,animationDuration:400,fit:true,
             stop:()=>{
               if(myToken!==renderToken)return;
-              renderedLabel=label; renderedDepth=depth;
+              renderedLabel=label; renderedDepth=depth; renderedIncludeUnknown=includeUnknown;
               setBadge(depth+'代前・'+cy.nodes().size()+'品種');
               setGraphReady(true);
+              if(lastTrackedRenderToken!==myToken){
+                lastTrackedRenderToken=myToken;
+                trackPedigreeEvent('view_ancestors',{page_type:'ancestors',cultivar_name:label,
+                  generation_depth:String(depth),include_unknown:includeUnknown?'yes':'no'});
+              }
             }
           });
           currentLayout.run();

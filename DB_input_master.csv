@@ -951,7 +951,7 @@ clark_f. ovalis_US_OR 1579_mother,Clark×Fragaria ovalis,,,clark,f. ovalis_clark
 f. ovalis_clark_f. ovalis_US_OR 1579_mother_father,Fragaria ovalis,,,unknown,unknown,,,HORTSCIENCE 9(3):244?245. 1974.,2026/4/18
 blakemore_marshall_US_OR 1579_father,Blakemore×Marshall,,,blakemore,marshall,,,HORTSCIENCE 9(3):244?245. 1974.,2026/4/18
 US_OR 319,US_OR 319,,,redheart,ettersburg 121_marshall_US_OR 319_father,,,HORTSCIENCE 9(3):244?245. 1974.,2026/4/18
-ettersburg 121_marshall_US_OR 319_father,Ettersburg 121_marshall_US_OR 319_father,,,ettersburg 121,marshall,,,HORTSCIENCE 9(3):244?245. 1974.,2026/4/18
+ettersburg 121_marshall_US_OR 319_father,Ettersburg 121×Marshall,,,ettersburg 121,marshall,,,HORTSCIENCE 9(3):244?245. 1974.,2026/4/18
 columbia,Columbia,,,WSU 157,WSU 175,,,HORTSCIENCE 9(3):244?245. 1974.,2026/4/18
 WSU 157,WSU 157,,,US_OR 828,US_OR 1149,,,HORTSCIENCE 9(3):244?245. 1974.,2026/4/18
 US_OR 828,US_OR 828,,,f. chiloensis_US_OR 828_mother,fairfax,,,HORTSCIENCE 9(3):244?245. 1974.,2026/4/18
@@ -1171,4 +1171,67 @@ culver,Culver,,,howard 17,marshall,,,https://upload.wikimedia.org/wikipedia/comm
 gem,Gem(everbear),,,progressive,unknown,Progressiveの実生. 1933年発表の品種. 1911年発表の同名別品種が存在する.,,https://upload.wikimedia.org/wikipedia/commons/d/d2/The_strawberry_and_its_cultivation_in_Canada_%28IA_strawberryitscul00davi%29.pdf?#page=36,2026/12/31
 etterberg 124,Etterberg 124,,,unknown,unknown,,,,2026/12/31
 pocomoke,Pokomoke,,,unknown,unknown,,,,2026/12/31
-Early Ozark,early ozark,,,excelsior,aroma,,,https://upload.wikimedia.org/wikipedia/commons/7/7c/Flansburgh%27s_1913_catalog_-_strawberry_plants_and_other_small_fruits_%28IA_CAT31293871%29.pdf#page=18,2026/12/31
+early ozark,Early Ozark,,,excelsior,aroma,,,https://upload.wikimedia.org/wikipedia/commons/7/7c/Flansburgh%27s_1913_catalog_-_strawberry_plants_and_other_small_fruits_%28IA_CAT31293871%29.pdf#page=18,2026/12/31
+caledonia,Caledonia,,,marshall,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+adirondack,Adirondack,,,fairfax,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+bellmar,Bellmar,,,missionary,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+dresden,Dresden,,,beacon,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+dry weather,Dry Weather,,,americus,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+earlee,Earlee,,,howard 17,unknown,花粉親は無名とのこと。,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+earlimore,Earlimore,,,SYS305-46,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+SYS305-46,SYS305-46,,,campbell,campbell,,,https://conservancy.umn.edu/items/cc309fa1-eb47-4849-81a0-38e6408bffc5,2026/12/31
+essex,Essex,,,howard 17,deutsch evern,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+howard supreme,Howard Supreme,,,howard 103,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+jumbo,Jumbo,,,bedarena ,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+mackenzie,Mackenzie,,,excelsior,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+majestic,Majestic,,,howard 17,unknown,Howard 17の実生,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+nectarena,Nectarena,,,howard 17,bedarena,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+northstar,Northstar,,,howard 17,redheart,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+O.A.C.,O.A.C.,,,parsons,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+red gold,Red Gold,,,howard 17,unknown,花粉親はeverbearer.,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+tennessee supreme,Tennessee Supreme,,,missionary,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+valentine,Valentine,,,howard 17,vanguard,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+sharon,Sharon (Wisconsin 537),,,corvallis,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+alamo,Alamo,,,blakemore,unknown,花粉親はEttersburg 80の可能性がある。,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+blaze,Blaze,,,simco_catskill_blaze_mother,progressive_howard 17_blaze_father,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+simco_catskill_blaze_mother,Simco×Catskill,,,simco,catskinn,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+progressive_howard 17_blaze_father,Progressive×Howard 17,,,progressive,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+branford,Branford,,,kalicene_howard 17_branford_mother,progressive_howard 17_branford_father,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+kalicene_howard 17_branford_mother,Kalicene×Howard 17,,,kalicene,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+progressive_howard 17_branford_father,Progressive×Howard 17,,,progressive,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2026/12/31
+bristol,Bristol,,,chesapeake_marshall_bristol_mother,progressive_howard 17_bistol_father,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2027/1/1
+chesapeake_marshall_bristol_mother,Chesapeake×Marshall,,,chesapeake,marshall,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2027/1/1
+progressive_howard 17_bistol_father,Progressive×Howard 17,,,progressive,howard 17,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 402",2027/1/1
+cambridge early pine,Cambridge Early Pine,,,34_4_5,blakemore,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 266",2027/1/1
+cambridge aristocrat,Cambridge Aristocrat,,,fairmore,ealy cambridge,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 266",2027/1/1
+cambridge epicure,Cambridge Epicure,,,ealy cambridge,euresko_etterburg 121_cambridge epicure_father,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 266",2027/1/1
+euresko_etterburg 121_cambridge epicure_father,Euresko×Etterburg 121,,,euresko,etterburg 121,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 266",2027/1/1
+cambridge forerunner,Cambridge Forerunner,,,ealy cambridge,bellmar,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 266",2027/1/1
+cambridge late pine,Cambridge Late Pine,,,34_4_5,fairfax,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 266",2027/1/1
+cambridge reaguard,Cambridge Rearguard,,,34_4_5,northstar,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 266",2027/1/1
+cambridge regent,Cambridge Regent,,,fairmore,royal sovereign,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 266",2027/1/1
+cambridge sentry,Cambridge Sentry,,,dorsett,ealy cambridge,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 266",2027/1/1
+cambridge rival,Cambridge Rival,,,dorsett,ealy cambridge,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 403",2027/1/1
+canall,Canall,,,catskill,golden gate,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 403",2027/1/1
+beacon,Beacon,,,president,marshall,,,https://www.biodiversitylibrary.org/item/30382#page/548/mode/1up,2027/1/1
+americus,Americus,,,pan american,louis gauthier,,,https://upload.wikimedia.org/wikipedia/commons/5/51/1913_strawberries_and_other_fruit_plants_%28IA_CAT31293780%29.pdf#page=15,2027/1/1
+bedarena,Bedarena,,,Point Arena Beach Strawberry,bedewood,,,https://upload.wikimedia.org/wikipedia/commons/6/64/Ettersburg_strawberries_-_origin_and_history_(description_and_prices)_-_Albert_F._Etter._(IA_CAT31321682).pdf,2027/1/1
+parsons,Parsons,,,unknown,unknown,,,,2027/1/1
+arapahoe,Arapahoe,,,cheyenne 1_selection 430-2_arapahoe_mother,rockhill_cheyenne 3_father,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 171",2027/1/1
+cheyenne 1_selection 430_2,Cheyenne 1×Selection 430_2,,,cheyenne 1,selection 430_2,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 171",2027/1/1
+rockhill_cheyenne 3,Rockhill×Cheyenne 3,,,rockhill,cheyenne 3,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 171",2027/1/1
+selection 430_2,Selection 430_2,,,fragaria ovalis_fairfax_selection 430_2_mother,fairfax,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 171",2027/1/1
+fragaria ovalis_fairfax_selection 430_2_mother,Fragaria ovalis×Fairfax,,,fragaria ovalis_selection 430_2_grandmother,,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 171",2027/1/1
+fragaria ovalis_selection 430_2_grandmother,Fragaria ovalis,,,unknown,unknown,,,,2027/1/1
+red rich,Red Rich,,,rockhill,fairfax,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 171",2027/1/1
+ozark beauty,Ozark Beauty,,,red rich,twentieth century,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 171",2027/1/1
+geneva,Geneva,,,NY_316,red rich,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 171",2027/1/1
+NY_316,NY_316,,,streamliner,fairfax,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 171",2027/1/1
+twentieth century,Twentieth Century,,,berri supreme,rockhill,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 171",2027/1/1
+kalicene,Kalicene,,,unknown,trebla,子房親はEttersburg 216 または Ettersburg 121．,,"https://www.chathamapples.com/SmallFruitsNY/Strawberries.htm?utm_source=chatgpt.com#:~:text=apex%3B%20good%3B%20late.-,Kalicene,-.%201.%20Am.%20Pom",2027/1/1
+trebla,Trebla,,,ettersburg 114,ettersburg 84,,,"https://www.chathamapples.com/SmallFruitsNY/Strawberries.htm?utm_source=chatgpt.com#Trebla:~:text=9%2C%20and%2020.-,Trebla,-.%201.%20Etter%20Cat",2027/1/1
+early cambridge,Early Cambridge,,,ekey,royal sovereign,,,"Darrow（1966）The Strawberry: History, Breeding and Physiology, 264",2027/1/1
+bellmar,Bellmar,,,missionary,howard 17,,,"https://upload.wikimedia.org/wikipedia/commons/f/f9/The_Bellmar,_Southland,_and_Redheart_strawberries_(IA_bellmarsouthland171darr).pdf",2027/1/1
+northstar,Northstar,,,howard 17,redheart,,,https://upload.wikimedia.org/wikipedia/commons/3/32/Rayner%27s_berry_book_for_1940_%28IA_raynersberrybook1940rayn%29.pdf,2027/1/1
+louis gauthier,Louis Gauthier,,,la belle de meaux,unknown,花粉親はLebreton's Margueriteに似た無名品種であるとのこと。,,https://upload.wikimedia.org/wikipedia/commons/f/f3/New_twice_bearing_French_strawberry_%28IA_CAT31291961%29.pdf#page=4,2027/1/1
+la belle de meaux,La Belle de Meaux,,,unknown,unknown,Alpine strawberry系,,https://ressources.semencespaysannes.org/docs/vilmppotagere_igname.si.pdf#page=17,2027/1/1
